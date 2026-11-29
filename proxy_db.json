@@ -2902,6 +2902,14 @@
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
       {
+        "id": "https://www.glasgowlive.co.uk/news/people-who-drive-electric-cars-34982421",
+        "title": "People who drive electric cars could face extra costs at home",
+        "link": "https://www.glasgowlive.co.uk/news/people-who-drive-electric-cars-34982421",
+        "description": "Home charging costs in the UK could rise from January 2027, analysis shows",
+        "published": "Sun, 29 Nov 2026 12:19:15 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/news/article34982420.ece/ALTERNATES/s98/0_Owners-of-larger-battery-models-could-see-the-cost-increase-by-almost-\u00a39.jpg"
+      },
+      {
         "id": "https://news.stv.tv/?p=540414",
         "title": "Weather warning extended and 13 flood alerts issued as heavy rain to hit Scotland",
         "link": "https://news.stv.tv/west-central/weather-warning-extended-and-13-flood-alerts-issued-as-heavy-rain-to-hit-scotland",
@@ -2956,14 +2964,6 @@
         "description": "The 25-year-old was seriously hurt on Edinburgh Road",
         "published": "Sat, 28 Nov 2026 14:08:17 +0000",
         "image_url": "https://news.stv.tv/wp-content/uploads/2026/11/89e6221ce867410b4c25b1e37dfd1747-1795874743.jpg"
-      },
-      {
-        "id": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-hit-heavy-rain-met-34980246",
-        "title": "Glasgow to be hit with heavy rain as Met Office yellow weather warning issued",
-        "link": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-hit-heavy-rain-met-34980246",
-        "description": "From 3am on Monday, November 30 until 12 on Tuesday, December 1, heavy rain will impact road and travel arrangements throughout the city",
-        "published": "Sat, 28 Nov 2026 12:09:35 +0000",
-        "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article34541144.ece/ALTERNATES/s98/0_gettyimages-2195007511-594x594.jpg"
       },
       {
         "id": "https://www.glasgowlive.co.uk/whats-on/visited-north-pole-one-day-34978869",
@@ -3062,7 +3062,7 @@
         "image_url": "https://news.stv.tv/wp-content/uploads/2026/10/02f9b3c950b05cfd3b6cf18ba585b6b5-1793468469-1200x720.jpeg"
       }
     ],
-    "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    "image_url": "https://runabc.co.uk/images/site/runabc-Scotland.png"
   },
   "glasgow_live_ai_filtered": {
     "title": "Glasgow Live",
