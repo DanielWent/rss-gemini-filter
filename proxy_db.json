@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o#4",
+        "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
+        "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
+        "description": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
+        "published": "Sun, 29 Nov 2026 22:13:29 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o#4",
         "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
         "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
@@ -227,14 +235,6 @@
         "description": "Daily pill daraxonrasib appears to shrink and possibly even eliminate tumours in some patients with one of the deadliest cancers.",
         "published": "Fri, 20 Nov 2026 00:08:22 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ca3/live/9b3a4680-e445-11f1-9192-3924a59e54c7.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c3x29ggenz12o#1",
-        "title": "Anthropic becomes one of world's most valuable public companies in stock market debut",
-        "link": "https://www.bbc.co.uk/news/articles/c3x29ggenz12o?at_medium=RSS&at_campaign=rss",
-        "description": "Anthropic is the first purely AI company to be publicly listed, creating a test for the entire industry.",
-        "published": "Thu, 19 Nov 2026 21:38:42 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b7d/live/94082910-e452-11f1-a094-5fdc692f3e33.jpg"
       },
       {
         "id": "https://www.bbc.co.uk/news/articles/ckq6eyrzrzy5o#4",
