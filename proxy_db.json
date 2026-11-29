@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1795965021560297",
+        "title": "Thousands take part in city 10k event",
+        "link": "https://www.bbc.co.uk/news/articles/c5m2lzdggd97o?at_medium=RSS&at_campaign=rss",
+        "description": "Runners brave the cold November weather for the return of the Leeds Abbey Dash 10K race.",
+        "published": "Sun, 29 Nov 2026 15:00:57 +0100",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9700/live/58b4c480-ebf6-11f1-a13d-afbe46c7013a.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo#2",
         "title": "How gamers are using AI and leaked files to clone Grand Theft Auto 6",
         "link": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
@@ -3070,7 +3078,7 @@
         "image_url": "https://news.stv.tv/wp-content/uploads/2026/10/02f9b3c950b05cfd3b6cf18ba585b6b5-1793468469-1200x720.jpeg"
       }
     ],
-    "image_url": "https://runabc.co.uk/images/site/runabc-Scotland.png"
+    "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
   },
   "glasgow_live_ai_filtered": {
     "title": "Glasgow Live",
