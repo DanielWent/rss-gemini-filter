@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo#1",
+        "title": "'Slopaganda' named Oxford word of the year 2026",
+        "link": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
+        "description": "It describes low quality propaganda produced using AI and distributed online, said Oxford University Press.",
+        "published": "Mon, 30 Nov 2026 22:02:59 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8081/live/d00c02b0-ece5-11f1-bea7-dbdff43ac2cf.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o#1",
         "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
         "link": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "Brad Smith calls for global rules on AI, and says the UK is in the \"best position\" to lead the charge.",
         "published": "Sun, 11 Oct 2026 23:07:35 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc1a/live/a75b5120-c40b-11f1-9a39-31b474234113.jpg"
-      },
-      {
-        "id": "1791720614221102",
-        "title": "Homes and bridges swept away as fresh floods hit Nepal",
-        "link": "https://www.bbc.co.uk/news/articles/ck86zppejjw3o?at_medium=RSS&at_campaign=rss",
-        "description": "Nepal is still trying to recover from catastrophic floods that hit less than two months ago, leaving thousands dead and missing.",
-        "published": "Sun, 11 Oct 2026 14:03:52 +0200",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cf2/live/9cbf47b0-c56b-11f1-9a39-31b474234113.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
@@ -2965,6 +2965,14 @@
     "icon_url": "https://lincoln149.alwaysdata.net/favicon.ico",
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
+      {
+        "id": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o#0",
+        "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
+        "link": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
+        "description": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual general meeting were \"twisted\".",
+        "published": "Mon, 30 Nov 2026 20:06:34 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcf3/live/b7a22490-ecf7-11f1-acab-11ae6ecdc5c2.jpg"
+      },
       {
         "id": "https://www.bbc.co.uk/news/articles/cm5y1l42kr96o#0",
         "title": "Teenager stabbed during altercation with man at Greenock taxi rank",
