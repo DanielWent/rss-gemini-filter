@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1796034011952781",
+        "title": "Powerful Alaska earthquake prompts brief tsunami warning",
+        "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
+        "description": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
+        "published": "Mon, 30 Nov 2026 10:52:09 +0100",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e0a/live/cc649670-eca1-11f1-b49d-d3d9eece4b14.jpg"
+      },
+      {
         "id": "1796029534683121",
         "title": "Sawe's sub-two-hour marathon wins moment of year",
         "link": "https://www.bbc.co.uk/sport/athletics/articles/cje39x7y57n2o?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "Double Olympic champion Eliud Kipchoge says \"his body is still peaking\" after winning the Melbourne Marathon in a course record time at the age of 41.",
         "published": "Sun, 11 Oct 2026 08:19:52 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd9d/live/26fc84c0-c543-11f1-b4f1-2359026a88ee.jpg"
-      },
-      {
-        "id": "1791707111046521",
-        "title": "Lost monastery masonry may have been reused for hospital's drain",
-        "link": "https://www.bbc.co.uk/news/articles/cmeq395p331no?at_medium=RSS&at_campaign=rss",
-        "description": "Archaeologists hope to uncover more fragments of the medieval site in Perth.",
-        "published": "Sun, 11 Oct 2026 10:05:38 +0200",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b37/live/ec2bb310-c3e5-11f1-badc-154546719036.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
@@ -2949,6 +2949,22 @@
     "icon_url": "https://lincoln149.alwaysdata.net/favicon.ico",
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
+      {
+        "id": "9381543",
+        "title": "Celtic issue statement on alleged racism incident as club vow to provide winger with \u2018care and support\u2019",
+        "link": "https://www.glasgowworld.com/sport/football/celtic/celtic-issue-statement-on-alleged-racism-incident-at-hearts-as-club-vow-to-provide-star-with-care-and-support-9381543",
+        "description": "<p>Player says incident at Tynecastle has \u2018no place\u2019 in society</p>",
+        "published": "Mon, 30 Nov 2026 09:58:23 GMT",
+        "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/11/30/9/13/GettyImages-2307382692.jpeg?width=1200&auto=webp&trim=0%2C11%2C7%2C0"
+      },
+      {
+        "id": "https://www.glasgowlive.co.uk/news/glasgow-news/vulnerable-man-who-disappeared-glasgow-34984779",
+        "title": "Vulnerable man who disappeared from Glasgow hospital found 'safe and well' in Ireland",
+        "link": "https://www.glasgowlive.co.uk/news/glasgow-news/vulnerable-man-who-disappeared-glasgow-34984779",
+        "description": "Ross Sadler's family said they can \"finally breathe again\" having found the missing man after frantically searching for four days.",
+        "published": "Mon, 30 Nov 2026 09:54:54 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article34975040.ece/ALTERNATES/s98/0_74e28f5a-f72f-4ab1-9b23-833d19988c06jpeg.jpg"
+      },
       {
         "id": "https://www.glasgowlive.co.uk/news/glasgow-news/teen-arrested-after-woman-struck-34984432",
         "title": "Teen arrested after woman 'struck by car' and left seriously injured in Cumbernauld",
