@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cke893p1zz86o#1",
+        "title": "Restrict sale of smart glasses 'before it's too late', say Lib Dems",
+        "link": "https://www.bbc.co.uk/news/articles/cke893p1zz86o?at_medium=RSS&at_campaign=rss",
+        "description": "The party argues smart glasses should only be sold to blind or partially sighted people.",
+        "published": "Mon, 30 Nov 2026 00:11:14 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b6/live/05815dc0-ea55-11f1-b220-b9f21129b546.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o#4",
         "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
         "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
