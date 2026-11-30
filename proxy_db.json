@@ -2942,6 +2942,14 @@
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
       {
+        "id": "https://www.glasgowlive.co.uk/news/glasgow-news/funding-grants-up-5000-made-34978111",
+        "title": "Funding grants of up to \u00a35000 to be made available to prevent flooding across Glasgow",
+        "link": "https://www.glasgowlive.co.uk/news/glasgow-news/funding-grants-up-5000-made-34978111",
+        "description": "Funding will be made available from the \u00a3850,000 to the scheme from the Scottish Government to manage flood risks across the city.",
+        "published": "Mon, 30 Nov 2026 07:23:25 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article34814354.ece/ALTERNATES/s98/0_a82-floodingjfif.jpg"
+      },
+      {
         "id": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-dpd-franchise-worker-forced-34977372",
         "title": "Glasgow DPD franchise worker 'forced to drive dodgy vans before being refused payment\u2019",
         "link": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-dpd-franchise-worker-forced-34977372",
@@ -3166,7 +3174,7 @@
         "image_url": "https://news.stv.tv/wp-content/uploads/2026/10/02f9b3c950b05cfd3b6cf18ba585b6b5-1793468469-1200x720.jpeg"
       }
     ],
-    "image_url": "https://runabc.co.uk/images/site/runabc-Scotland.png"
+    "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
   },
   "glasgow_live_ai_filtered": {
     "title": "Glasgow Live",
