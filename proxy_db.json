@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o#1",
+        "title": "Burnham warns AI reaching a 'tipping point' as he calls for new safeguards",
+        "link": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+        "description": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.",
+        "published": "Mon, 30 Nov 2026 18:23:32 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3679/live/bf6494c0-ece2-11f1-99a1-253766e7ad8b.jpg"
+      },
+      {
         "id": "1796034011952781",
         "title": "Powerful Alaska earthquake prompts brief tsunami warning",
         "link": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "Nepal is still trying to recover from catastrophic floods that hit less than two months ago, leaving thousands dead and missing.",
         "published": "Sun, 11 Oct 2026 14:03:52 +0200",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cf2/live/9cbf47b0-c56b-11f1-9a39-31b474234113.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/sport/athletics/articles/cm4g102vr5q8o#9",
-        "title": "Kipchoge, 41, breaks course record at Melbourne Marathon",
-        "link": "https://www.bbc.co.uk/sport/athletics/articles/cm4g102vr5q8o?at_medium=RSS&at_campaign=rss",
-        "description": "Double Olympic champion Eliud Kipchoge says \"his body is still peaking\" after winning the Melbourne Marathon in a course record time at the age of 41.",
-        "published": "Sun, 11 Oct 2026 08:19:52 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd9d/live/26fc84c0-c543-11f1-b4f1-2359026a88ee.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
