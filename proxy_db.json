@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/c6y80vl349zko#1",
+        "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+        "description": "It says the results do not have consequences for today\u2019s security systems but raise questions about the future of online security.",
+        "published": "Tue, 01 Dec 2026 08:40:34 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo#1",
         "title": "Met Office issues amber weather warning as heavy rain could bring floods to parts of UK",
         "link": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "The deaths include two women found drowned in a cellar in the Bouches-du-Rh\u00f4ne region.",
         "published": "Thu, 22 Oct 2026 11:23:16 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba84/live/388ad750-cdf9-11f1-9a39-31b474234113.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c3qjnwye0ep5o#1",
-        "title": "What is PHP and why did it spark an international cyber-security alert?",
-        "link": "https://www.bbc.co.uk/news/articles/c3qjnwye0ep5o?at_medium=RSS&at_campaign=rss",
-        "description": "AI uncovered long-hidden programming flaws, triggering a rare global cyber-security response.",
-        "published": "Thu, 22 Oct 2026 06:24:59 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f65f/live/a84db480-cddc-11f1-bc2e-018d645d8d21.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
@@ -1352,6 +1352,14 @@
     "link": "https://the5krunner.com",
     "description": "AI Filtered The 5k Runner Sports Tech Updates.",
     "articles": [
+      {
+        "id": "https://the5krunner.com/?p=148275",
+        "title": "Amazfit and COROS are Strava\u2019s fastest-growing watches",
+        "link": "https://the5krunner.com/2026/12/01/quick-read-strava-year-in-sport/",
+        "description": "<p><img alt=\"Amazfit and COROS are Strava&#8217;s fastest-growing watches\" class=\"attachment-large size-large\" height=\"624\" src=\"https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/12/https___images.secure.ctfassets.net_wad4jonn1ykp_1geF789uzo66OncuCmgsCN_d3db1a46b191f9b45640b0c91257196e_YIS26_Press_Hero_English_US1.jpg/w=1110,h=624\" style=\"height: auto;\" width=\"1110\" /></p>\n<p>Phone recording rose to 78% of users, so value brands are chasing newcomers who start without a wearable. Strength training is now the third most popular activity on the app.</p>\n<p>Read the full post at <a href=\"https://the5krunner.com/2026/12/01/quick-read-strava-year-in-sport/\">Amazfit and COROS are Strava&#8217;s fastest-growing watches</a>. <a href=\"https://the5krunner.com\">the5krunner</a> is an independent endurance sports technology publication by tfk, with in-depth reviews of GPS watches, fitness trackers and cycling computers since 2010.</p>\n<p>If you use the5krunner professionally or find it valuable, please <a href=\"https://the5krunner.com/subscribe/\">support the site</a> (removes ads).</p>\n<p><a href=\"https://the5krunner.com/login/\">Supporter Login</a></p>\n<a href=\"https://the5krunner.com/rss-check-7h2k/\" rel=\"nofollow\"></a>",
+        "published": "Tue, 01 Dec 2026 09:10:55 +0000",
+        "image_url": "https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/12/https___images.secure.ctfassets.net_wad4jonn1ykp_1geF789uzo66OncuCmgsCN_d3db1a46b191f9b45640b0c91257196e_YIS26_Press_Hero_English_US1.jpg/w=1110,h=624"
+      },
       {
         "id": "https://the5krunner.com/?p=148268",
         "title": "#7 Legal Files: Week Ending 1 December 2026",
@@ -2966,6 +2974,22 @@
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
       {
+        "id": "9384267",
+        "title": "The Strokes at Glasgow Green: Indie rock legends announce huge Glasgow show - how to get tickets",
+        "link": "https://www.glasgowworld.com/news/the-strokes-at-glasgow-green-indie-rock-legends-announce-huge-glasgow-show-how-to-get-tickets-9384267",
+        "description": "<p>Indie rock legends set for Glasgow Green date in 2027</p>",
+        "published": "Tue, 01 Dec 2026 09:26:59 GMT",
+        "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/01/9/59/Strokes.png?width=1200&auto=webp&trim=0%2C2%2C1%2C0"
+      },
+      {
+        "id": "https://news.stv.tv/?p=540633",
+        "title": "Major road in Kilmarnock shut due to flooding as heavy rain sweeps across Scotland",
+        "link": "https://news.stv.tv/west-central/major-road-in-kilmarnock-shut-due-to-flooding-as-heavy-rain-sweeps-across-scotland",
+        "description": "The A77 at the Bellfield Interchange is closed",
+        "published": "Tue, 01 Dec 2026 09:17:08 +0000",
+        "image_url": "https://news.stv.tv/wp-content/uploads/2026/12/4b42d16acc5e978d5a4e753d25e31a3b-1796115821.jpg"
+      },
+      {
         "id": "9383721",
         "title": "Ex Rangers coach suffers brutal axing just weeks earning a prestigious award as club issue 35-word statement",
         "link": "https://www.glasgowworld.com/sport/football/rangers/ex-rangers-coach-suffers-brutal-axing-just-weeks-earning-a-prestigious-award-as-club-issue-35-word-statement-9383721",
@@ -3052,22 +3076,6 @@
         "description": "<p>Glasgow\u2019s new year celebration of great music grows</p>",
         "published": "Mon, 30 Nov 2026 13:21:06 GMT",
         "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/03/13/23/cs-bf5756fd-596b-4057-ad26-6e01f505ad95.jpg?width=1200&auto=webp&crop=3%3A2"
-      },
-      {
-        "id": "9382441",
-        "title": "Glasgow weather warning: Glasgow rail line closed due to heavy flooding after Met Office issues yellow warning",
-        "link": "https://www.glasgowworld.com/news/glasgow-weather-warning-flooding-closes-glasgow-rail-line-due-to-heavy-rainfall-9382441",
-        "description": "<p>Travellers between Glasgow Central and Kilmarnock could cancellations, delays or revised timetables.</p>",
-        "published": "Mon, 30 Nov 2026 12:28:57 GMT",
-        "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOmIwODBhOWI2LTIzOTItNGE0MC1iNDRjLWQ1YjRiNTg2NWIwMDplZjZkYTVjYi03NGUyLTRkMTItOTJhNi1lYzU4OGU4YmU3YzA=.jpg?width=1200&auto=webp&crop=3%3A2"
-      },
-      {
-        "id": "https://www.glasgowlive.co.uk/news/glasgow-news/flood-alert-place-greater-glasgow-34985949",
-        "title": "Flood alert in place for Greater Glasgow as severe rain batters west of Scotland",
-        "link": "https://www.glasgowlive.co.uk/news/glasgow-news/flood-alert-place-greater-glasgow-34985949",
-        "description": "SEPA has issued a Flood Alert for West Central Scotland, covering much of Greater Glasgow.",
-        "published": "Mon, 30 Nov 2026 12:24:41 +0000",
-        "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article34986058.ece/ALTERNATES/s98/1_flooding.jpg"
       },
       {
         "id": "https://news.stv.tv/?p=540496",
