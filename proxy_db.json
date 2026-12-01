@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1796142931700172",
+        "title": "Weather warning as heavy rain and flooding hits Wales",
+        "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+        "description": "An amber weather warning is in place from 21:00 GMT on Tuesday until midday on Wednesday.",
+        "published": "Tue, 01 Dec 2026 17:33:15 +0100",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e99e/live/0bdb6ad0-eda2-11f1-b42b-bf3e2a1d8570.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/c6y80vl349zko#1",
         "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
         "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "Ruti Aga tried to explain a positive test for a banned substance with a fake prescription from a non-existent clinic.",
         "published": "Thu, 22 Oct 2026 20:25:41 +0200",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1e/live/ebe84ff0-ce42-11f1-a86f-f78305ec9987.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cm5ynl4v4wgwo#4",
-        "title": "At least four dead after storm brings flooding to southern France",
-        "link": "https://www.bbc.co.uk/news/articles/cm5ynl4v4wgwo?at_medium=RSS&at_campaign=rss",
-        "description": "The deaths include two women found drowned in a cellar in the Bouches-du-Rh\u00f4ne region.",
-        "published": "Thu, 22 Oct 2026 11:23:16 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba84/live/388ad750-cdf9-11f1-9a39-31b474234113.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
@@ -2989,6 +2989,22 @@
     "icon_url": "https://lincoln149.alwaysdata.net/favicon.ico",
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
+      {
+        "id": "9384881",
+        "title": "8 key takeaways from Celtic AGM as board face shareholder anger over Desmond, recruitment and club direction",
+        "link": "https://www.glasgowworld.com/sport/football/celtic/8-key-takeaways-from-celtic-agm-as-board-face-shareholder-anger-over-desmond-recruitment-and-club-direction-9384881",
+        "description": "<p>All eyes were on Celtic Park this afternoon as the club held their AGM</p>",
+        "published": "Tue, 01 Dec 2026 17:00:25 GMT",
+        "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/01/12/2026_12_01_12_30_21_835_stts-01-12-2026-celtic%2520agm-sco-007.JPG?width=1200&auto=webp&crop=3%3A2"
+      },
+      {
+        "id": "https://www.glasgowlive.co.uk/news/glasgow-news/dad-lanarkshire-student-found-dead-34994440",
+        "title": "Dad of Lanarkshire student found dead after tragic spiking 'prank' fighting for new laws",
+        "link": "https://www.glasgowlive.co.uk/news/glasgow-news/dad-lanarkshire-student-found-dead-34994440",
+        "description": "Greg Mackie died in a suspected drink-spiking incident at just 18 years old.",
+        "published": "Tue, 1 Dec 2026 16:25:27 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article34994979.ece/ALTERNATES/s98/0_download-10.png"
+      },
       {
         "id": "https://news.stv.tv/?p=540737",
         "title": "Police scour 23,000 hours of CCTV connected to Lambhill shooting as woman remains in serious condition",
