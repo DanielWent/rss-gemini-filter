@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/c6930d1k8735o#5",
+        "title": "Wales braces for weather warning as heavy rain and flooding hits",
+        "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
+        "description": "Residents have begun preparing ahead of an amber weather warning which will begin at 21:00 GMT.",
+        "published": "Tue, 01 Dec 2026 18:38:02 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e99e/live/0bdb6ad0-eda2-11f1-b42b-bf3e2a1d8570.jpg"
+      },
+      {
         "id": "1796142931700172",
         "title": "Weather warning as heavy rain and flooding hits Wales",
         "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "The quake hit a mountainous, sparsely-populated region in north-eastern Tibet.",
         "published": "Fri, 23 Oct 2026 01:22:45 +0200",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bb/live/35523df0-ce6f-11f1-a64c-550be9e3c66b.jpg"
-      },
-      {
-        "id": "1792695422180473",
-        "title": "Aga banned for fake prescription from family member",
-        "link": "https://www.bbc.co.uk/sport/athletics/articles/ckm23eqy595zo?at_medium=RSS&at_campaign=rss",
-        "description": "Ruti Aga tried to explain a positive test for a banned substance with a fake prescription from a non-existent clinic.",
-        "published": "Thu, 22 Oct 2026 20:25:41 +0200",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1e/live/ebe84ff0-ce42-11f1-a86f-f78305ec9987.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
@@ -2997,6 +2997,22 @@
     "icon_url": "https://lincoln149.alwaysdata.net/favicon.ico",
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
+      {
+        "id": "https://news.stv.tv/?p=540812",
+        "title": "A83 Rest and Be Thankful diversion route closed due to further \u2018hillside movement\u2019",
+        "link": "https://news.stv.tv/west-central/a83-rest-and-be-thankful-diversion-route-closed-due-to-further-hillside-movement",
+        "description": "Bear Scotland confirmed the situation would be reviewed on Wednesday",
+        "published": "Tue, 01 Dec 2026 20:42:20 +0000",
+        "image_url": "https://news.stv.tv/wp-content/uploads/2026/12/e8e031eb0c782b4dc8da83396f3cb279-1796157579-1280x720.jpeg"
+      },
+      {
+        "id": "9384961",
+        "title": "Martin O\u2019Neill addresses Celtic AGM fallout, Haissem Hassan situation and director of football debate",
+        "link": "https://www.glasgowworld.com/sport/football/celtic/martin-oneill-addresses-celtic-agm-fallout-haissem-hassan-situation-director-of-football-debate-9384961",
+        "description": "<p>Hoops manager tackles three major talking points ahead of Wednesday's trip to Dundee</p>",
+        "published": "Tue, 01 Dec 2026 20:00:08 GMT",
+        "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/01/16/17/GettyImages-2304126718.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
+      },
       {
         "id": "https://news.stv.tv/?p=540767",
         "title": "Decision postponed\u00a0on plans to covert Hyndland church into restaurant and bar",
