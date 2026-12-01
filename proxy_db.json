@@ -5,6 +5,22 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo#1",
+        "title": "Met Office issues amber weather warning as heavy rain could bring floods to parts of UK",
+        "link": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss",
+        "description": "Heavy rain is expected to bring flooding and travel disruption across the UK on Tuesday and Wednesday. An amber weather warning has been issued for parts of South Wales.",
+        "published": "Tue, 01 Dec 2026 00:13:15 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36cd/live/3ce1bc50-ed1c-11f1-a07b-076357835428.jpg"
+      },
+      {
+        "id": "https://www.bbc.co.uk/news/articles/cmlywr43871do#2",
+        "title": "How gaming chip maker Nvidia became an AI giant worth trillions \u2013 in charts",
+        "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+        "description": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+        "published": "Tue, 01 Dec 2026 00:04:39 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5c2/live/d50bf7b0-ecf5-11f1-99a1-253766e7ad8b.png"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo#1",
         "title": "'Slopaganda' named Oxford word of the year 2026",
         "link": "https://www.bbc.co.uk/news/articles/c6rrgeevnw8lo?at_medium=RSS&at_campaign=rss",
@@ -787,22 +803,6 @@
         "description": "AI uncovered long-hidden programming flaws, triggering a rare global cyber-security response.",
         "published": "Thu, 22 Oct 2026 06:24:59 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f65f/live/a84db480-cddc-11f1-bc2e-018d645d8d21.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cr78pe09y05xo#4",
-        "title": "AI minister warns 'likely' UK's cyber defences will be breached",
-        "link": "https://www.bbc.co.uk/news/articles/cr78pe09y05xo?at_medium=RSS&at_campaign=rss",
-        "description": "Kanishka Narayan said the government will use advanced AI to strengthen the UK against cyber attacks.",
-        "published": "Mon, 12 Oct 2026 12:11:41 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02d7/live/ff638950-c62c-11f1-af2e-773141c7e84a.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c6rmy7zmvx3lo#2",
-        "title": "AI is less regulated than milk, says Microsoft president",
-        "link": "https://www.bbc.co.uk/news/articles/c6rmy7zmvx3lo?at_medium=RSS&at_campaign=rss",
-        "description": "Brad Smith calls for global rules on AI, and says the UK is in the \"best position\" to lead the charge.",
-        "published": "Sun, 11 Oct 2026 23:07:35 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc1a/live/a75b5120-c40b-11f1-9a39-31b474234113.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
