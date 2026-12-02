@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1796196619211961",
+        "title": "Institute unsure it can give $1m prize to academic who relied on AI for maths breakthrough",
+        "link": "https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss",
+        "description": "Levent Alp\u00f6ge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
+        "published": "Wed, 02 Dec 2026 08:15:18 +0100",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/c6930d1k8735o#5",
         "title": "Wales braces for weather warning as heavy rain and flooding hits",
         "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
@@ -2997,6 +3005,22 @@
     "icon_url": "https://lincoln149.alwaysdata.net/favicon.ico",
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
+      {
+        "id": "9386303",
+        "title": "Scottish government must build 15,000 social homes to deal with homelessness",
+        "link": "https://www.glasgowworld.com/news/15000-social-homes-needed-for-homelessness-fix-says-leading-charity-9386303",
+        "description": "<p>Housing emergency remains in Glasgow with thousands of people waiting to be housed</p>",
+        "published": "Wed, 02 Dec 2026 07:30:40 GMT",
+        "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/10/28/11/cs-3866cf4f-a882-4702-a521-e1ea37cf3325.jpg?width=1200&auto=webp&crop=3%3A2"
+      },
+      {
+        "id": "https://www.glasgowlive.co.uk/whats-on/international-sensation-dopamine-land-set-34996204",
+        "title": "International sensation Dopamine Land set to arrive in Glasgow",
+        "link": "https://www.glasgowlive.co.uk/whats-on/international-sensation-dopamine-land-set-34996204",
+        "description": "\"With a fantastic location on Buchanan Street, we knew Dopamine Land would be right at home here.\u201d",
+        "published": "Wed, 2 Dec 2026 07:29:02 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article34996293.ece/ALTERNATES/s98/0_CR-DL-SMN-LK-EuphoriaGrove-P1-3x2-MCO-All_dip32x.jpg"
+      },
       {
         "id": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-decision-restaurant-bar-plan-34995060",
         "title": "Glasgow decision on restaurant and bar plan for A-listed church put on hold for site visit",
