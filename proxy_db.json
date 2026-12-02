@@ -13,28 +13,12 @@
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e99e/live/0bdb6ad0-eda2-11f1-b42b-bf3e2a1d8570.jpg"
       },
       {
-        "id": "1796142931700172",
-        "title": "Weather warning as heavy rain and flooding hits Wales",
-        "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
-        "description": "An amber weather warning is in place from 21:00 GMT on Tuesday until midday on Wednesday.",
-        "published": "Tue, 01 Dec 2026 17:33:15 +0100",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e99e/live/0bdb6ad0-eda2-11f1-b42b-bf3e2a1d8570.jpg"
-      },
-      {
         "id": "https://www.bbc.co.uk/news/articles/c6y80vl349zko#1",
         "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
         "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
         "description": "It says the results do not have consequences for today\u2019s security systems but raise questions about the future of online security.",
         "published": "Tue, 01 Dec 2026 08:40:34 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7586/live/0cd05a20-ed4a-11f1-a094-5fdc692f3e33.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo#1",
-        "title": "Met Office issues amber weather warning as heavy rain could bring floods to parts of UK",
-        "link": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss",
-        "description": "Heavy rain is expected to bring flooding and travel disruption across the UK on Tuesday and Wednesday. An amber weather warning has been issued for parts of South Wales.",
-        "published": "Tue, 01 Dec 2026 00:13:15 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36cd/live/3ce1bc50-ed1c-11f1-a07b-076357835428.jpg"
       },
       {
         "id": "https://www.bbc.co.uk/news/articles/cmlywr43871do#2",
@@ -699,14 +683,6 @@
         "description": "Renfrewshire Council said \"predicted tide levels\" for the storm did not meet the threshold needed to use the flood barriers.",
         "published": "Mon, 26 Oct 2026 18:58:20 +0100",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/947c/live/9f83a100-d162-11f1-87df-afb7a168a1f2.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cqkgl8rlmvn2o#4",
-        "title": "Tributes paid to man killed by falling tree in Storm Boelo",
-        "link": "https://www.bbc.co.uk/news/articles/cqkgl8rlmvn2o?at_medium=RSS&at_campaign=rss",
-        "description": "Richard Baines was the long-serving curator of Logan Botanic Garden near Stranraer.",
-        "published": "Mon, 26 Oct 2026 16:11:15 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a656/live/fdb75c70-d14f-11f1-9eb5-811878e0f07d.jpg"
       },
       {
         "id": "https://www.bbc.co.uk/news/articles/c6rmyl0kxyxjo#4",
@@ -3022,6 +2998,14 @@
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
       {
+        "id": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-decision-restaurant-bar-plan-34995060",
+        "title": "Glasgow decision on restaurant and bar plan for A-listed church put on hold for site visit",
+        "link": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-decision-restaurant-bar-plan-34995060",
+        "description": "There have been 155 objections but planners have recommended approval.",
+        "published": "Wed, 2 Dec 2026 07:11:23 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article34978376.ece/ALTERNATES/s98/0_church.png"
+      },
+      {
         "id": "https://www.glasgowlive.co.uk/news/dwp-challenged-scottish-mp-over-34995917",
         "title": "DWP challenged by Scottish MP over 'worst' benefit rule as calls made to \u2018abolish\u2019 it",
         "link": "https://www.glasgowlive.co.uk/news/dwp-challenged-scottish-mp-over-34995917",
@@ -3044,14 +3028,6 @@
         "description": "<p>Hoops manager tackles three major talking points ahead of Wednesday's trip to Dundee</p>",
         "published": "Tue, 01 Dec 2026 20:00:08 GMT",
         "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/01/16/17/GettyImages-2304126718.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0"
-      },
-      {
-        "id": "https://news.stv.tv/?p=540767",
-        "title": "Decision postponed\u00a0on plans to covert Hyndland church into restaurant and bar",
-        "link": "https://news.stv.tv/west-central/decision-postponed-on-plans-to-covert-hyndland-church-into-restaurant-and-bar",
-        "description": "The proposals have attracted more than 150 objections from residents and the local community council",
-        "published": "Tue, 01 Dec 2026 19:53:04 +0000",
-        "image_url": "https://news.stv.tv/wp-content/uploads/2026/12/9620f2f91858d905c47485fc442219fd-1796144205-1280x720.jpeg"
       },
       {
         "id": "https://news.stv.tv/?p=540693",
