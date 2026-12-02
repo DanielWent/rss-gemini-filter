@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/crp3e903v723o#4",
+        "title": "British runner 'critical' after Colombia crash",
+        "link": "https://www.bbc.co.uk/news/articles/crp3e903v723o?at_medium=RSS&at_campaign=rss",
+        "description": "Mike Humphreys was close to completing his run along the length of South America for MND.",
+        "published": "Wed, 02 Dec 2026 21:57:32 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7942/live/d9c06e30-ee99-11f1-84ef-d165e8353ef2.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko#1",
         "title": "Smart glasses to be banned in Parliament over security concerns",
         "link": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko?at_medium=RSS&at_campaign=rss",
@@ -35,14 +43,6 @@
         "description": "Levent Alp\u00f6ge cracked one of maths' oldest problems, the Riemann hypothesis - but only with the help of Anthropic's Claude.",
         "published": "Wed, 02 Dec 2026 08:15:18 +0100",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fde7/live/8ba6c290-eda3-11f1-b42b-bf3e2a1d8570.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c6930d1k8735o#5",
-        "title": "Wales braces for weather warning as heavy rain and flooding hits",
-        "link": "https://www.bbc.co.uk/news/articles/c6930d1k8735o?at_medium=RSS&at_campaign=rss",
-        "description": "Residents have begun preparing ahead of an amber weather warning which will begin at 21:00 GMT.",
-        "published": "Tue, 01 Dec 2026 18:38:02 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e99e/live/0bdb6ad0-eda2-11f1-b42b-bf3e2a1d8570.jpg"
       },
       {
         "id": "https://www.bbc.co.uk/news/articles/c6y80vl349zko#1",
@@ -1368,6 +1368,14 @@
     "link": "https://the5krunner.com",
     "description": "AI Filtered The 5k Runner Sports Tech Updates.",
     "articles": [
+      {
+        "id": "https://the5krunner.com/?p=148626",
+        "title": "Polar and Garmin at CES 2027 \u2013 a 50th birthday launch?",
+        "link": "https://the5krunner.com/2026/12/02/polar-garmin-ces-2027/",
+        "description": "<p><img alt=\"Polar and Garmin at CES 2027 &#8211; a 50th birthday launch?\" class=\"attachment-large size-large\" height=\"620\" src=\"https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/12/polar-and-garmin-at-ces-2027.jpeg/w=1110,h=620\" style=\"height: auto;\" width=\"1110\" /></p>\n<p>The Finnish heart rate pioneer has booked a rare stand in Las Vegas during its anniversary year, so expect news. Its American rival usually saves new watches for the weeks either side of the show.</p>\n<p>Read the full post at <a href=\"https://the5krunner.com/2026/12/02/polar-garmin-ces-2027/\">Polar and Garmin at CES 2027 &#8211; a 50th birthday launch?</a>. <a href=\"https://the5krunner.com\">the5krunner</a> is an independent endurance sports technology publication by tfk, with in-depth reviews of GPS watches, fitness trackers and cycling computers since 2010.</p>\n<p>If you use the5krunner professionally or find it valuable, please <a href=\"https://the5krunner.com/subscribe/\">support the site</a> (removes ads).</p>\n<p><a href=\"https://the5krunner.com/login/\">Supporter Login</a></p>\n<a href=\"https://the5krunner.com/rss-check-7h2k/\" rel=\"nofollow\"></a>",
+        "published": "Wed, 02 Dec 2026 22:01:04 +0000",
+        "image_url": "https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/12/polar-and-garmin-at-ces-2027.jpeg/w=1110,h=620"
+      },
       {
         "id": "https://the5krunner.com/?p=148528",
         "title": "Apple Watch gets Claude \u2013 everything that Siri isn\u2019t \u2013 tested",
