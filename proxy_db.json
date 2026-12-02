@@ -814,6 +814,14 @@
     "description": "AI Filtered Google Blog Updates.",
     "articles": [
       {
+        "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+        "description": "Text reading: Introducing Gemini 4 Live & Gemini 4 Live Translate",
+        "published": "Wed, 02 Dec 2026 17:00:00 +0000",
+        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/A2A__S2ST_Bundle__blog_header__.max-600x600.format-webp.webp"
+      },
+      {
         "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
         "title": "See what 5 builders are making with Gemini 4 Neon",
         "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/",
@@ -3037,6 +3045,22 @@
     "icon_url": "https://lincoln149.alwaysdata.net/favicon.ico",
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
+      {
+        "id": "9387289",
+        "title": "Explosive Celtic star and summer signing could depart in transfer window as claims made over attitude issue",
+        "link": "https://www.glasgowworld.com/sport/football/celtic/explosive-celtic-star-summer-signing-could-depart-transfer-window-9387289",
+        "description": "<p>Two Celtic stars in attack could be on the move this winter.</p>",
+        "published": "Wed, 02 Dec 2026 17:00:26 GMT",
+        "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/09/20/6/45/GettyImages-2291188791.jpg?width=1200&auto=webp&trim=17%2C0%2C18%2C0"
+      },
+      {
+        "id": "9387403",
+        "title": "West Ham United and Wolves transfer interest in Rangers star addressed",
+        "link": "https://www.glasgowworld.com/sport/football/rangers/west-ham-united-and-wolves-transfer-interest-in-rangers-star-addressed-9387403",
+        "description": "<p>West Ham United and Wolves have been linked with signing the Rangers star.</p>",
+        "published": "Wed, 02 Dec 2026 17:00:04 GMT",
+        "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/11/25/17/35/GettyImages-2306730877.jpeg?width=1200&auto=webp&trim=30%2C0%2C30%2C0"
+      },
       {
         "id": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-roads-most-car-crashes-34999520",
         "title": "Glasgow roads with the most car crashes named after 600 collisions in one year",
