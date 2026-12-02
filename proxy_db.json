@@ -5,6 +5,22 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko#1",
+        "title": "Smart glasses to be banned in Parliament over security concerns",
+        "link": "https://www.bbc.co.uk/news/articles/cjy5xg1075nko?at_medium=RSS&at_campaign=rss",
+        "description": "A parliamentary spokesperson said the \"top priority\" was the safety or those working or visiting Parliament.",
+        "published": "Wed, 02 Dec 2026 16:37:25 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5233/live/1029b540-ee71-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+        "id": "https://www.bbc.co.uk/weather/articles/c8r4gqvg72z3o#3",
+        "title": "Geminid meteor shower to bring up to 120 multi-coloured meteors per hour to UK skies",
+        "link": "https://www.bbc.co.uk/weather/articles/c8r4gqvg72z3o?at_medium=RSS&at_campaign=rss",
+        "description": "The Geminids are one of the brightest and most abundant meteor showers of the year.",
+        "published": "Wed, 02 Dec 2026 09:43:55 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/52c8/live/dc209530-ebef-11f1-99a1-253766e7ad8b.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/weather/articles/cwvg2r4vpjelo#1",
         "title": "Amber warning in effect as torrential rain continues for England and Wales",
         "link": "https://www.bbc.co.uk/weather/articles/cwvg2r4vpjelo?at_medium=RSS&at_campaign=rss",
