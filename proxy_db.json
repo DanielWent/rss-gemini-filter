@@ -5,6 +5,30 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no#1",
+        "title": "Tech companies issue urgent call for advanced security over AI threat",
+        "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+        "description": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants  calling for organisations to strengthen encryption standards.",
+        "published": "Thu, 03 Dec 2026 10:52:23 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg"
+      },
+      {
+        "id": "https://www.bbc.co.uk/news/articles/cklyexwdev96o#1",
+        "title": "'It's completely off the charts': El Ni\u00f1o phenomenon is strongest since records began, UN declares",
+        "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+        "description": "This year's El Ni\u00f1o is the strongest since records began in 1950, the UN's weather and climate agency says.",
+        "published": "Thu, 03 Dec 2026 09:49:12 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a1/live/9b0528b0-eef9-11f1-99b6-a35a62fa4264.jpg"
+      },
+      {
+        "id": "1796295322859219",
+        "title": "Nepal confirms thousands more deaths from August floods",
+        "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
+        "description": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
+        "published": "Thu, 03 Dec 2026 10:28:18 +0100",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f31d/live/1d042f80-eede-11f1-9070-231887bae8fd.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/crp3e903v723o#4",
         "title": "British runner 'critical' after Colombia crash",
         "link": "https://www.bbc.co.uk/news/articles/crp3e903v723o?at_medium=RSS&at_campaign=rss",
@@ -779,30 +803,6 @@
         "description": "The scientists involved say the results could mark a turning point in cancer treatment, bringing personalised medicine a step closer.",
         "published": "Fri, 23 Oct 2026 07:49:02 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f379/live/0f348400-cead-11f1-bc2e-018d645d8d21.jpg"
-      },
-      {
-        "id": "1792736711728974",
-        "title": "The World Treadmill Championship - pitching elite runners against amateurs",
-        "link": "https://www.bbc.co.uk/sport/athletics/articles/cmgel5vd5gqno?at_medium=RSS&at_campaign=rss",
-        "description": "Everyday runners are being given the chance to compete alongside elite athletes in the first World Treadmill Championship, a new global 5km competition.",
-        "published": "Fri, 23 Oct 2026 07:58:25 +0200",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8f5/live/2a6805b0-ce28-11f1-9f18-490cec60aa0f.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/ck7vp8g38y7vo#4",
-        "title": "Don't leave AI to tech bros and oligarchs, UK's AI minister says",
-        "link": "https://www.bbc.co.uk/news/articles/ck7vp8g38y7vo?at_medium=RSS&at_campaign=rss",
-        "description": "Kanishka Narayan tells the BBC that dealing with the technology requires not only regulation, but \"building capability and capacity\".",
-        "published": "Fri, 23 Oct 2026 05:00:50 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/52bb/live/59305530-ce3e-11f1-9a39-31b474234113.jpg"
-      },
-      {
-        "id": "1792713009659758",
-        "title": "Powerful earthquake hits Tibet killing 16 people, reports say",
-        "link": "https://www.bbc.co.uk/news/articles/ck5ynd1z6e83o?at_medium=RSS&at_campaign=rss",
-        "description": "The quake hit a mountainous, sparsely-populated region in north-eastern Tibet.",
-        "published": "Fri, 23 Oct 2026 01:22:45 +0200",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9bb/live/35523df0-ce6f-11f1-a64c-550be9e3c66b.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
@@ -3085,6 +3085,22 @@
     "icon_url": "https://lincoln149.alwaysdata.net/favicon.ico",
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
+      {
+        "id": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-residents-outraged-council-festive-35002909",
+        "title": "Glasgow residents 'outraged' as council festive bin collection dates mean eight week wait",
+        "link": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-residents-outraged-council-festive-35002909",
+        "description": "Some may have to wait weeks to see their bins collected at the busiest time of the year.",
+        "published": "Thu, 3 Dec 2026 11:19:21 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article35003284.ece/ALTERNATES/s98/0_JS259471510.jpg"
+      },
+      {
+        "id": "https://www.glasgowlive.co.uk/news/glasgow-news/glaswegians-urged-consider-really-need-35003123",
+        "title": "Glaswegians urged to consider if they really need an ambulance before calling 999",
+        "link": "https://www.glasgowlive.co.uk/news/glasgow-news/glaswegians-urged-consider-really-need-35003123",
+        "description": "Call demand for the service - which has a centre in Cardonald - has exceeded the level forecast by more than 20%.",
+        "published": "Thu, 3 Dec 2026 11:13:58 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/news/glasgow-news/article34950835.ece/ALTERNATES/s98/1_ambulance.jpg"
+      },
       {
         "id": "https://www.glasgowlive.co.uk/news/glasgow-news/renfrew-gyms-flooding-nightmare-owner-35000479",
         "title": "Renfrew gym's flooding nightmare as owner says council 'failed to clear drains'",
