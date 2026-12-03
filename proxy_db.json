@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o#1",
+        "title": "China proposes new rules to stop people falling in love with robots",
+        "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+        "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+        "published": "Thu, 03 Dec 2026 18:53:03 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no#1",
         "title": "Tech companies issue urgent call for advanced security over AI threat",
         "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "Reigning world women's marathon champion Peres Jepchirchir is provisionally suspended by the Athletics Integrity Unit after a sample tests positive for EPO.",
         "published": "Fri, 23 Oct 2026 12:01:20 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c292/live/4a3d4a90-ced6-11f1-b2b0-07f43a3ad2d3.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cq0ld9g9e913o#1",
-        "title": "First personalised cancer vaccine cuts risk of disease returning in major trial",
-        "link": "https://www.bbc.co.uk/news/articles/cq0ld9g9e913o?at_medium=RSS&at_campaign=rss",
-        "description": "The scientists involved say the results could mark a turning point in cancer treatment, bringing personalised medicine a step closer.",
-        "published": "Fri, 23 Oct 2026 07:49:02 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f379/live/0f348400-cead-11f1-bc2e-018d645d8d21.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
@@ -1376,6 +1376,14 @@
     "link": "https://the5krunner.com",
     "description": "AI Filtered The 5k Runner Sports Tech Updates.",
     "articles": [
+      {
+        "id": "https://the5krunner.com/?p=149023",
+        "title": "new COROS Apex 4 Carabiner",
+        "link": "https://the5krunner.com/2026/12/03/quick-read-coros-apex-4-carabiner/",
+        "description": "<p><img alt=\"new COROS Apex 4 Carabiner\" class=\"attachment-large size-large\" height=\"479\" src=\"https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2020/07/Capture-56.png/w=869,h=479\" style=\"height: auto;\" width=\"869\" /></p>\n<p>Trad and multi-pitch climbers keep both wrists free while the climb still records, for $79 in the US. Heart rate then needs a chest strap, and the $799 Vertix 4 has no version yet.</p>\n<p>Read the full post at <a href=\"https://the5krunner.com/2026/12/03/quick-read-coros-apex-4-carabiner/\">new COROS Apex 4 Carabiner</a>. <a href=\"https://the5krunner.com\">the5krunner</a> is an independent endurance sports technology publication by tfk, with in-depth reviews of GPS watches, fitness trackers and cycling computers since 2010.</p>\n<p>If you use the5krunner professionally or find it valuable, please <a href=\"https://the5krunner.com/subscribe/\">support the site</a> (removes ads).</p>\n<p><a href=\"https://the5krunner.com/login/\">Supporter Login</a></p>\n<a href=\"https://the5krunner.com/rss-check-7h2k/\" rel=\"nofollow\"></a>",
+        "published": "Thu, 03 Dec 2026 19:10:40 +0000",
+        "image_url": "https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2020/07/Capture-56.png/w=869,h=479"
+      },
       {
         "id": "https://the5krunner.com/?p=148813",
         "title": "Stryd Critical Power updates",
