@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo#1",
+        "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
+        "link": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+        "description": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
+        "published": "Fri, 04 Dec 2026 12:39:42 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/913d/live/3e403c40-efcc-11f1-99a1-253766e7ad8b.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/sport/olympics/articles/cmglr0pz7nglo#8",
         "title": "The 'secret weapon' helping British athletes prepare for LA 2028",
         "link": "https://www.bbc.co.uk/sport/olympics/articles/cmglr0pz7nglo?at_medium=RSS&at_campaign=rss",
@@ -35,14 +43,6 @@
         "description": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
         "published": "Thu, 03 Dec 2026 18:53:03 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/58e4c990-ef35-11f1-a793-e34931e6e386.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no#1",
-        "title": "Tech companies issue urgent call for advanced security over AI threat",
-        "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-        "description": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants  calling for organisations to strengthen encryption standards.",
-        "published": "Thu, 03 Dec 2026 10:52:23 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa0e/live/f731d640-eef6-11f1-a5b4-fff2d6983830.jpg"
       },
       {
         "id": "https://www.bbc.co.uk/news/articles/cklyexwdev96o#1",
