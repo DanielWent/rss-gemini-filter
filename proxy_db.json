@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/sport/olympics/articles/cmglr0pz7nglo#8",
+        "title": "The 'secret weapon' helping British athletes prepare for LA 2028",
+        "link": "https://www.bbc.co.uk/sport/olympics/articles/cmglr0pz7nglo?at_medium=RSS&at_campaign=rss",
+        "description": "Cardiff Metropolitan University installs the world's first smart track to help athletes train faster.",
+        "published": "Fri, 04 Dec 2026 08:37:32 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/381f/live/ee56a510-eef5-11f1-a5b4-fff2d6983830.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cw5y12262y5no#1",
         "title": "Bitcoin hits two-year low over AI encryption fears",
         "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "Following the first two named storms of the season, wet and very windy conditions are set to continue into the start of the new week.",
         "published": "Sun, 25 Oct 2026 11:16:20 +0100",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c58/live/4758dc50-cfa7-11f1-aadb-297fd0a130b9.jpg"
-      },
-      {
-        "id": "1792840816187002",
-        "title": "Halloween festival cancelled by storm after one night of macabre mayhem",
-        "link": "https://www.bbc.co.uk/news/articles/c9p8g4060j6ko?at_medium=RSS&at_campaign=rss",
-        "description": "Storm forecasts have led to the cancellation of events in \"Scotland's Halloween capital\" of Paisley.",
-        "published": "Sat, 24 Oct 2026 13:09:53 +0200",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb7/live/37d70b00-cf96-11f1-878e-95f884e98e77.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
