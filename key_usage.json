@@ -7,7 +7,7 @@
         "exhausted": false
       },
       "gemini-3.6-flash": {
-        "daily_requests": 2,
+        "daily_requests": 3,
         "exhausted": false
       },
       "gemini-3.1-flash-lite": {
@@ -25,7 +25,7 @@
         "exhausted": false
       },
       "gemini-3.6-flash": {
-        "daily_requests": 2,
+        "daily_requests": 3,
         "exhausted": false
       },
       "gemini-2.5-flash-lite": {
@@ -75,7 +75,7 @@
     },
     "aa95c5aa8b848d9c": {
       "gemini-3.5-flash-lite": {
-        "daily_requests": 17,
+        "daily_requests": 18,
         "exhausted": false
       },
       "gemini-3.6-flash": {
@@ -93,7 +93,7 @@
     },
     "8d8e6e0c4fccc2bf": {
       "gemini-3.5-flash-lite": {
-        "daily_requests": 17,
+        "daily_requests": 18,
         "exhausted": false
       },
       "gemini-3.6-flash": {
