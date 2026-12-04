@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cw5y12262y5no#1",
+        "title": "Bitcoin hits two-year low over AI encryption fears",
+        "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+        "description": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+        "published": "Fri, 04 Dec 2026 04:33:50 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o#1",
         "title": "How 2026 became one of the most extraordinary weather years on record",
         "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "Storm forecasts have led to the cancellation of events in \"Scotland's Halloween capital\" of Paisley.",
         "published": "Sat, 24 Oct 2026 13:09:53 +0200",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb7/live/37d70b00-cf96-11f1-878e-95f884e98e77.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cqdjv8xllvyyo#1",
-        "title": "UK to invest \u00a3100m in 'world first' AI Biosecurity Lab",
-        "link": "https://www.bbc.co.uk/news/articles/cqdjv8xllvyyo?at_medium=RSS&at_campaign=rss",
-        "description": "The chancellor will unveil AI spending aimed at shoring up the UK's defences in Wednesday's Budget.",
-        "published": "Sat, 24 Oct 2026 00:05:45 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e7/live/343404d0-cf00-11f1-accf-3309656ad0bb.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
