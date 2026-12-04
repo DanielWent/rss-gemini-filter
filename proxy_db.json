@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o#1",
+        "title": "How 2026 became one of the most extraordinary weather years on record",
+        "link": "https://www.bbc.co.uk/weather/articles/ck4gn6504462o?at_medium=RSS&at_campaign=rss",
+        "description": "From severe storms, drought, wildfires and extreme summer heatwaves, 2026 has seen some remarkable weather conditions, as Simon King explains",
+        "published": "Fri, 04 Dec 2026 00:56:00 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o#1",
         "title": "China proposes new rules to stop people falling in love with robots",
         "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "The chancellor will unveil AI spending aimed at shoring up the UK's defences in Wednesday's Budget.",
         "published": "Sat, 24 Oct 2026 00:05:45 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e7/live/343404d0-cf00-11f1-accf-3309656ad0bb.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/sport/olympics/articles/cwz0vn1yk235o#8",
-        "title": "World champion Jepchirchir fails drugs test",
-        "link": "https://www.bbc.co.uk/sport/olympics/articles/cwz0vn1yk235o?at_medium=RSS&at_campaign=rss",
-        "description": "Reigning world women's marathon champion Peres Jepchirchir is provisionally suspended by the Athletics Integrity Unit after a sample tests positive for EPO.",
-        "published": "Fri, 23 Oct 2026 12:01:20 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c292/live/4a3d4a90-ced6-11f1-b2b0-07f43a3ad2d3.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
