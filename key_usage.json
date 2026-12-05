@@ -3,7 +3,7 @@
   "keys": {
     "ff8b60d30e0f970d": {
       "gemini-3.5-flash-lite": {
-        "daily_requests": 7,
+        "daily_requests": 8,
         "exhausted": false
       },
       "gemini-3.1-flash-lite": {
@@ -86,6 +86,10 @@
     "b567919d0c3a5a85": {
       "gemini-3.5-flash-lite": {
         "daily_requests": 7,
+        "exhausted": false
+      },
+      "gemini-3.6-flash": {
+        "daily_requests": 1,
         "exhausted": false
       }
     },
