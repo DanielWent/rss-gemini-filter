@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1796545211179995",
+        "title": "World champion says canicross is surging in popularity",
+        "link": "https://www.bbc.co.uk/news/articles/crkgvql1pwpko?at_medium=RSS&at_campaign=rss",
+        "description": "Ben Robinson, from Gloucester, says the sport of canicross is increasing, after his latest win.",
+        "published": "Sun, 06 Dec 2026 08:24:08 +0100",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/be0d/live/38406b80-e74d-11f1-88dc-f746e0cde621.png"
+      },
+      {
         "id": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o#4",
         "title": "Five celestial events to look out for this winter",
         "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
@@ -3237,6 +3245,14 @@
     "icon_url": "https://lincoln149.alwaysdata.net/favicon.ico",
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
+      {
+        "id": "https://www.bbc.co.uk/news/articles/cqevrnwxm8n1o#0",
+        "title": "State-owned shipyard blocked from bidding for new Corran Ferry contract",
+        "link": "https://www.bbc.co.uk/news/articles/cqevrnwxm8n1o?at_medium=RSS&at_campaign=rss",
+        "description": "The contract for the vessel, ordered by Highland Council, is due to be announced in March.",
+        "published": "Sun, 06 Dec 2026 08:00:19 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c897/live/da9b42c0-be52-11f1-8828-9d9deece30a1.jpg"
+      },
       {
         "id": "https://news.stv.tv/?p=541431",
         "title": "Glasgow\u2019s Trongate road reopens two months after closure due to subsidence",
