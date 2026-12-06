@@ -5,6 +5,22 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o#4",
+        "title": "Five celestial events to look out for this winter",
+        "link": "https://www.bbc.co.uk/weather/articles/cr15e70gwe20o?at_medium=RSS&at_campaign=rss",
+        "description": "Meteor showers, supermoons and a comet are amongst the celestial events to look out for this winter.",
+        "published": "Sun, 06 Dec 2026 00:49:54 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870c/live/c42ddfc0-eb39-11f1-b514-bbaea63b50f5.jpg"
+      },
+      {
+        "id": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo#2",
+        "title": "I let an AI agent organise my life and it became weirdly protective of me",
+        "link": "https://www.bbc.co.uk/news/articles/cxvg21mzypyyo?at_medium=RSS&at_campaign=rss",
+        "description": "Could an AI agent make me feel like a Zen master of life admin? For one month, I gave it access to my tech and data to see what would happen.",
+        "published": "Sun, 06 Dec 2026 00:28:18 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ad/live/45b1abd0-efef-11f1-94e8-f5fc2bd6120d.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o#1",
         "title": "Anthropic investor calls for global AI regulations or risk extinction",
         "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
@@ -787,14 +803,6 @@
         "description": "Around 90,000 properties are without power after Scotland and north England is battered by strong winds.",
         "published": "Mon, 26 Oct 2026 08:27:44 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3365/live/16d03480-d118-11f1-b441-2b33b063138f.jpg"
-      },
-      {
-        "id": "1792932032664838",
-        "title": "Police using AI risks making discrimination worse, researchers warn",
-        "link": "https://www.bbc.co.uk/news/articles/ckpdg4pl7pgvo?at_medium=RSS&at_campaign=rss",
-        "description": "AI tools learn from biased records and may deepen discrimination against minorities without oversight, researchers say.",
-        "published": "Sun, 25 Oct 2026 13:18:56 +0100",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/560f/live/b29654d0-c8ad-11f1-9c75-6ff1271de385.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
