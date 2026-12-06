@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o#1",
+        "title": "Business secretary warns against laws to slow AI development",
+        "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+        "description": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+        "published": "Sun, 06 Dec 2026 11:45:22 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/80f1/live/60bba8c0-f168-11f1-99b6-a35a62fa4264.jpg"
+      },
+      {
         "id": "1796545211179995",
         "title": "World champion says canicross is surging in popularity",
         "link": "https://www.bbc.co.uk/news/articles/crkgvql1pwpko?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "October's full Moon, nicknamed the Hunter's Moon, lit up the night sky this weekend.",
         "published": "Mon, 26 Oct 2026 11:27:39 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f993/live/5a4ff260-d125-11f1-9a61-7b8d75492b97.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cqm264jxxnxzo#1",
-        "title": "Clean-up under way as Storm Boelo leaves thousands without power",
-        "link": "https://www.bbc.co.uk/news/articles/cqm264jxxnxzo?at_medium=RSS&at_campaign=rss",
-        "description": "Around 90,000 properties are without power after Scotland and north England is battered by strong winds.",
-        "published": "Mon, 26 Oct 2026 08:27:44 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3365/live/16d03480-d118-11f1-b441-2b33b063138f.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
