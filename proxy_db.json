@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cq782zn2p104o#1",
+        "title": "Nasa publishes first images of the Universe from new space telescope",
+        "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
+        "description": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
+        "published": "Mon, 07 Dec 2026 20:47:19 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0685/live/9290c130-f27d-11f1-8165-b54a730d8d42.png"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero#1",
         "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
         "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "Renfrewshire Council said \"predicted tide levels\" for the storm did not meet the threshold needed to use the flood barriers.",
         "published": "Mon, 26 Oct 2026 18:58:20 +0100",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/947c/live/9f83a100-d162-11f1-87df-afb7a168a1f2.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c6rmyl0kxyxjo#4",
-        "title": "Owners of Elvis music rights sue Anthropic for copyright violations",
-        "link": "https://www.bbc.co.uk/news/articles/c6rmyl0kxyxjo?at_medium=RSS&at_campaign=rss",
-        "description": "The company is accused of using hundreds of songs by the American rock-and-roll star to train its Claude AI model.",
-        "published": "Mon, 26 Oct 2026 14:37:12 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cff9/live/da9e4b80-d0d3-11f1-8fac-17c9679d0cff.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
