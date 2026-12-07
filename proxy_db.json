@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero#1",
+        "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+        "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+        "description": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+        "published": "Mon, 07 Dec 2026 10:47:52 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f7a/live/3e0916c0-f229-11f1-9783-c7064e7ae82a.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o#1",
         "title": "Business secretary warns against laws to slow AI development",
         "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "The company is accused of using hundreds of songs by the American rock-and-roll star to train its Claude AI model.",
         "published": "Mon, 26 Oct 2026 14:37:12 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cff9/live/da9e4b80-d0d3-11f1-8fac-17c9679d0cff.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/weather/articles/c6zjxgj83n80o#2",
-        "title": "Stunning photos capture October's Hunter's Moon around the world",
-        "link": "https://www.bbc.co.uk/weather/articles/c6zjxgj83n80o?at_medium=RSS&at_campaign=rss",
-        "description": "October's full Moon, nicknamed the Hunter's Moon, lit up the night sky this weekend.",
-        "published": "Mon, 26 Oct 2026 11:27:39 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f993/live/5a4ff260-d125-11f1-9a61-7b8d75492b97.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
@@ -3301,6 +3301,14 @@
     "icon_url": "https://lincoln149.alwaysdata.net/favicon.ico",
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
+      {
+        "id": "https://www.glasgowlive.co.uk/news/glasgow-news/woman-spiked-needle-glasgow-bar-35020875",
+        "title": "Woman 'spiked by needle' at Glasgow bar as police launch investigation",
+        "link": "https://www.glasgowlive.co.uk/news/glasgow-news/woman-spiked-needle-glasgow-bar-35020875",
+        "description": "\"People should be able to go out for a night out without fear of being spiked\"",
+        "published": "Mon, 7 Dec 2026 11:18:48 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article35020936.ece/ALTERNATES/s98/0_gettyimages-1784447972-170667a-5.jpg"
+      },
       {
         "id": "9489582",
         "title": "Celtic would only sell star if \u2018record fee\u2019 met as Leeds United and other suitors told to put hand in pocket",
