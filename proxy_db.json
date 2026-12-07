@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1796684717946108",
+        "title": "AI told the BBC how to build and detonate a bomb",
+        "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
+        "description": "A BBC investigation finds step-by-step details on how to make and detonate a pipe bomb using AI.",
+        "published": "Mon, 07 Dec 2026 23:59:23 +0100",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cef4/live/8a80f820-f241-11f1-99a1-253766e7ad8b.png"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cq782zn2p104o#1",
         "title": "Nasa publishes first images of the Universe from new space telescope",
         "link": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "Artemis III will help test crucial systems needed for the planned Artemis IV Moon landing in 2028.",
         "published": "Tue, 27 Oct 2026 11:33:26 +0100",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50dc/live/8ebfb300-2d1f-11f1-b297-95b0a0a8331e.jpg"
-      },
-      {
-        "id": "1793038817691206",
-        "title": "Renfrew flooded after council failed to activate barriers during Storm Boelo",
-        "link": "https://www.bbc.co.uk/news/articles/cq8jzx9v9dw9o?at_medium=RSS&at_campaign=rss",
-        "description": "Renfrewshire Council said \"predicted tide levels\" for the storm did not meet the threshold needed to use the flood barriers.",
-        "published": "Mon, 26 Oct 2026 18:58:20 +0100",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/947c/live/9f83a100-d162-11f1-87df-afb7a168a1f2.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
