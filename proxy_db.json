@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1796712911325348",
+        "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+        "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+        "description": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+        "published": "Tue, 08 Dec 2026 06:00:20 +0100",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg"
+      },
+      {
         "id": "1796684717946108",
         "title": "AI told the BBC how to build and detonate a bomb",
         "link": "https://www.bbc.co.uk/news/articles/ck20v51z3zlzo?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "The auction of the rare skeleton comes amid debate in the scientific community about whether dinosaur remains should end up in private hands or public view.",
         "published": "Tue, 27 Oct 2026 13:23:32 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a77/live/3552a3b0-d1ff-11f1-a701-fddedf244c16.jpg"
-      },
-      {
-        "id": "1793097615892424",
-        "title": "What is Nasa's Artemis III mission? And what comes next?",
-        "link": "https://www.bbc.co.uk/news/articles/cr5j40ezgz4o?at_medium=RSS&at_campaign=rss",
-        "description": "Artemis III will help test crucial systems needed for the planned Artemis IV Moon landing in 2028.",
-        "published": "Tue, 27 Oct 2026 11:33:26 +0100",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50dc/live/8ebfb300-2d1f-11f1-b297-95b0a0a8331e.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
