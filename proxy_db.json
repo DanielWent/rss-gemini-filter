@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1796748022326341",
+        "title": "Number of large data centres in Scotland to be significantly limited",
+        "link": "https://www.bbc.co.uk/news/articles/ckm2mp4rd49eo?at_medium=RSS&at_campaign=rss",
+        "description": "The government says no decisions will be made on projects for at least six months, citing community concerns.",
+        "published": "Tue, 08 Dec 2026 17:35:29 +0100",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd12/live/5274f3f0-f322-11f1-b94d-ad6c8e568ee6.jpg"
+      },
+      {
         "id": "1796712911325348",
         "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
         "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "AI has made some awesome scientific discoveries. But now, questions are being raised about its accuracy",
         "published": "Wed, 28 Oct 2026 01:01:02 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1f6/live/c49501d0-cdf4-11f1-a64c-550be9e3c66b.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cmx28de233r2o#4",
-        "title": "Rare dinosaur skeleton goes to auction in New York with \u00a34.5m price tag",
-        "link": "https://www.bbc.co.uk/news/articles/cmx28de233r2o?at_medium=RSS&at_campaign=rss",
-        "description": "The auction of the rare skeleton comes amid debate in the scientific community about whether dinosaur remains should end up in private hands or public view.",
-        "published": "Tue, 27 Oct 2026 13:23:32 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a77/live/3552a3b0-d1ff-11f1-a701-fddedf244c16.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
@@ -3374,12 +3374,36 @@
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
       {
+        "id": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-drivers-face-5m-lez-35028018",
+        "title": "Glasgow drivers face \u00a35m in LEZ fines as council hands details to sheriff officers",
+        "link": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-drivers-face-5m-lez-35028018",
+        "description": "Glasgow City Council is chasing drivers for more than \u00a35 million in unpaid Glasgow LEZ fines, after handing details of 27,500 motorists to sheriff officers for debt recovery.",
+        "published": "Tue, 8 Dec 2026 16:37:05 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/news/glasgow-news/article35028017.ece/ALTERNATES/s98/0_JS182789859.jpg"
+      },
+      {
+        "id": "https://news.stv.tv/?p=541762",
+        "title": "Glasgow Subway offers free travel day as it marks 130th anniversary",
+        "link": "https://news.stv.tv/west-central/glasgow-subway-offers-free-travel-day-as-it-marks-130th-anniversary",
+        "description": "Travellers will be able to ride for free on Monday, December 14",
+        "published": "Tue, 08 Dec 2026 16:14:12 +0000",
+        "image_url": "https://news.stv.tv/wp-content/uploads/2026/03/f569d3fa7818d9009faea753c6bc8135-1773755169-1120x720.jpeg"
+      },
+      {
         "id": "9492569",
         "title": "Much loved Scottish cafe to brings down shutters amid \u2018challenging time\u2019",
         "link": "https://www.glasgowworld.com/lifestyle/food-and-drink/glasgow-cafe-hinba-ziques-to-close-amid-challenging-time-for-hospitality-9492579",
         "description": "<p>A longstanding cafe and restaurant is set to close down at the end of the month</p>",
         "published": "Tue, 08 Dec 2026 16:11:03 GMT",
         "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/01/09/10/43/ziques-eggs-benedicts.jpeg?width=1200&auto=webp&crop=3%3A2"
+      },
+      {
+        "id": "https://news.stv.tv/?p=541770",
+        "title": "Blue star Lee Ryan avoids jail after racially-aggravated assault on Glasgow flight",
+        "link": "https://news.stv.tv/west-central/blue-star-lee-ryan-avoids-jail-after-racially-aggravated-assault-on-glasgow-flight",
+        "description": "The 43-year-old singer drank a whole bottle of port before the British Airways flight from Glasgow to London City in 2022",
+        "published": "Tue, 08 Dec 2026 15:56:50 +0000",
+        "image_url": "https://news.stv.tv/wp-content/uploads/2026/12/9a99eeb7b4700ad6383c73bb06256ddc-1796745228-1079x720.jpg"
       },
       {
         "id": "9493640",
