@@ -3358,6 +3358,14 @@
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
       {
+        "id": "https://www.glasgowlive.co.uk/whats-on/food-drink-news/beloved-glasgow-restaurant-closing-due-35026253",
+        "title": "Beloved Glasgow restaurant closing due to \u2018rising costs\u2019 as locals left 'devastated'",
+        "link": "https://www.glasgowlive.co.uk/whats-on/food-drink-news/beloved-glasgow-restaurant-closing-due-35026253",
+        "description": "It\u2019s a brunch favourite with a stunning outdoor terrace - but after \u2018many wonderful years\u2019 Ziques is saying goodbye to the west end.",
+        "published": "Tue, 8 Dec 2026 13:03:22 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article29882534.ece/ALTERNATES/s98/0_Screenshot-2024-09-06-at-122905-PM.png"
+      },
+      {
         "id": "https://news.stv.tv/?p=541693",
         "title": "Man stalked bridal shop owner for four years and threatened to kill waitress",
         "link": "https://news.stv.tv/west-central/man-stalked-bridal-shop-owner-for-four-years-and-threatened-to-kill-waitress",
@@ -3444,14 +3452,6 @@
         "description": "Jean Pollock described going 'hungry and unwashed' after nearly a week without help which resulted in her being admitted to hospital",
         "published": "Tue, 08 Dec 2026 07:32:59 +0000",
         "image_url": "https://news.stv.tv/wp-content/uploads/2026/12/d927d7f81f5f48c809decd9c8493f921-1796642843-1280x720.jpeg"
-      },
-      {
-        "id": "9489910",
-        "title": "Christmas delivery fears as Glasgow depots hit by issues",
-        "link": "https://www.glasgowworld.com/news/christmas-delivery-fears-as-glasgow-depots-hit-by-issues-9489910",
-        "description": "<p>The situation at the delivery unit in the north of Glasgow has been described by insiders as a 'perfect storm' causing important documents to be left undelivered or delivered late.</p>",
-        "published": "Tue, 08 Dec 2026 07:30:30 GMT",
-        "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/07/11/21/Screenshot-2026-12-07-111012.png?width=1200&auto=webp&trim=0%2C37%2C0%2C143"
       },
       {
         "id": "https://www.bbc.co.uk/news/articles/cj5y17kd57pzo#0",
@@ -3622,7 +3622,7 @@
         "image_url": "https://i2-prod.glasgowlive.co.uk/news/glasgow-news/article34187605.ece/ALTERNATES/s98/0_JasleenK2026-eoincarey_0129JPG.jpg"
       }
     ],
-    "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
+    "image_url": "https://runabc.co.uk/images/site/runabc-Scotland.png"
   },
   "glasgow_live_ai_filtered": {
     "title": "Glasgow Live",
