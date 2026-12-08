@@ -3358,6 +3358,14 @@
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
       {
+        "id": "https://www.glasgowlive.co.uk/news/glasgow-news/man-charged-after-pensioner-struck-35026348",
+        "title": "Man charged after pensioner struck by car on Glasgow street and rushed to hospital",
+        "link": "https://www.glasgowlive.co.uk/news/glasgow-news/man-charged-after-pensioner-struck-35026348",
+        "description": "Emergency services were alerted to the incident on Saracen Street on Monday afternoon.",
+        "published": "Tue, 8 Dec 2026 13:29:27 +0000",
+        "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article34546665.ece/ALTERNATES/s98/9_Generic-police-picture.jpg"
+      },
+      {
         "id": "https://www.glasgowlive.co.uk/whats-on/food-drink-news/beloved-glasgow-restaurant-closing-due-35026253",
         "title": "Beloved Glasgow restaurant closing due to \u2018rising costs\u2019 as locals left 'devastated'",
         "link": "https://www.glasgowlive.co.uk/whats-on/food-drink-news/beloved-glasgow-restaurant-closing-due-35026253",
@@ -3622,7 +3630,7 @@
         "image_url": "https://i2-prod.glasgowlive.co.uk/news/glasgow-news/article34187605.ece/ALTERNATES/s98/0_JasleenK2026-eoincarey_0129JPG.jpg"
       }
     ],
-    "image_url": "https://runabc.co.uk/images/site/runabc-Scotland.png"
+    "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
   },
   "glasgow_live_ai_filtered": {
     "title": "Glasgow Live",
