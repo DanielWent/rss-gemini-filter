@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1796749529488711",
+        "title": "World on borrowed time with AI safety, Microsoft warns",
+        "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+        "description": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+        "published": "Tue, 08 Dec 2026 17:51:37 +0100",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06a1/live/d9f7e470-f324-11f1-9357-3d4f07238939.jpg"
+      },
+      {
         "id": "1796748022326341",
         "title": "Number of large data centres in Scotland to be significantly limited",
         "link": "https://www.bbc.co.uk/news/articles/ckm2mp4rd49eo?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "An AI tool edited a photo of Rhiannon Morgan in a work newsletter and she was shocked by the results.",
         "published": "Wed, 28 Oct 2026 23:02:56 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/162f/live/9c87ca10-d1fa-11f1-93e1-3b657b665bcf.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c6gelgxjwzdzo#2",
-        "title": "A bust-up between mathematicians is fuelling fears that AI could undermine science",
-        "link": "https://www.bbc.co.uk/news/articles/c6gelgxjwzdzo?at_medium=RSS&at_campaign=rss",
-        "description": "AI has made some awesome scientific discoveries. But now, questions are being raised about its accuracy",
-        "published": "Wed, 28 Oct 2026 01:01:02 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1f6/live/c49501d0-cdf4-11f1-a64c-550be9e3c66b.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
@@ -813,6 +813,30 @@
     "link": "https://blog.google",
     "description": "AI Filtered Google Blog Updates.",
     "articles": [
+      {
+        "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+        "title": "Bringing Nano Banana 3 to Google Flow",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+        "description": "Video promoting Nano Banana 3 in Google Flow",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp"
+      },
+      {
+        "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "description": "an illustration of a person standing on a landscape with colorful carpets",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp"
+      },
+      {
+        "id": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+        "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+        "link": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+        "description": "a YouTube video showing Nano Banana 3 in Gemini",
+        "published": "Tue, 08 Dec 2026 17:00:00 +0000",
+        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.max-600x600.format-webp.webp"
+      },
       {
         "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
         "title": "The latest AI news we announced in November 2026",
@@ -3373,6 +3397,30 @@
     "icon_url": "https://lincoln149.alwaysdata.net/favicon.ico",
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
+      {
+        "id": "9493965",
+        "title": "Glasgow city centre hazardous material incident sparks emergency response",
+        "link": "https://www.glasgowworld.com/news/glasgow-hazardous-material-incident-9493965",
+        "description": "<p>Emergency crews were called to Glassford Court in Glasgow city centre on Wednesday evening after reports of a possible hazardous material incident</p>",
+        "published": "Tue, 08 Dec 2026 17:16:43 GMT",
+        "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/08/17/02/1066-(1).jpeg?width=1200&auto=webp&trim=0%2C2%2C101%2C0"
+      },
+      {
+        "id": "9493947",
+        "title": "Family speak of  \u201cimmeasurable void\u201d left as Paisley fatal fire victim named",
+        "link": "https://www.glasgowworld.com/news/family-speak-of-immeasurable-void-over-paisley-fatal-fire-victim-9493947",
+        "description": "<p>Woman named as Joanne Hunter, from Paisley. Her dog also died in the fire</p>",
+        "published": "Tue, 08 Dec 2026 17:10:42 GMT",
+        "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/08/16/14/Paisley-fatal-fire-victim.jpeg?width=1200&auto=webp&trim=126%2C0%2C1364%2C0"
+      },
+      {
+        "id": "9489831",
+        "title": "The \u00a37.5m Celtic solution to solve major Callum McGregor problem this January transfer window",
+        "link": "https://www.glasgowworld.com/sport/football/celtic/ps75m-celtic-solution-solve-major-callum-mcgregor-problem-january-transfer-window-9489831",
+        "description": "<p>Why rising BK Hacken star could be the missing Victor Wanyama ingredient that Celtic\u2019s midfield currently lacks</p>",
+        "published": "Tue, 08 Dec 2026 17:00:53 GMT",
+        "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/11/18/16/35/Screenshot-2026-11-18-164744.png?width=1200&auto=webp&trim=22%2C1%2C58%2C0"
+      },
       {
         "id": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgow-drivers-face-5m-lez-35028018",
         "title": "Glasgow drivers face \u00a35m in LEZ fines as council hands details to sheriff officers",
