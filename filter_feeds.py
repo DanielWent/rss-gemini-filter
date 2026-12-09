@@ -2,6 +2,7 @@ import sys
 print("[BOOT] Starting script execution...", flush=True)
 
 import os
+import re
 import json
 import time
 import math
@@ -37,32 +38,67 @@ ARCHIVE_FILE = "archive.json"
 PROXY_DB_FILE = "proxy_db.json"
 KEY_USAGE_FILE = "key_usage.json"
 OUTPUT_DIR = "public"
-BATCH_SIZE = 5
+BATCH_SIZE = 8
+MAX_PROMPT_CONTENT_CHARS = 4000
+MAX_DEDUP_ARTICLES = 30
 ARCHIVE_TTL_SECONDS = 60 * 86400  # 60 Days Rolling Retention
+
+# Replace "gemini-4-hydrogen" below with the exact model ID string from your working scripts if different
+HYDROGEN_MODEL_ID = "gemini-4-hydrogen"
 
 # Rate Limiting & Quota Management Models
 STAGE1_MODELS = [
-    "gemini-3.5-flash-lite", 
-    "gemini-3.1-flash-lite", 
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
     "gemini-2.5-flash-lite"
 ]
 
 STAGE2_MODELS = [
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
     "gemini-3.6-flash",
-    "gemini-3.5-flash", 
-    "gemini-2.5-flash", 
-    "gemini-1.5-flash"
+    "gemini-3.5-flash",
+    HYDROGEN_MODEL_ID,
+    "gemini-2.5-flash"
+]
+
+HIGH_REASONING_MODELS = [
+    HYDROGEN_MODEL_ID,
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-2.5-flash"
 ]
 
 MODEL_LIMITS = {
+    HYDROGEN_MODEL_ID: {"rpm": 10, "tpm": 240000},
+    "gemini-3.8-flash": {"rpm": 14, "tpm": 240000},
+    "gemini-3.7-flash": {"rpm": 14, "tpm": 240000},
     "gemini-3.6-flash": {"rpm": 14, "tpm": 240000},
     "gemini-3.5-flash-lite": {"rpm": 14, "tpm": 240000},
     "gemini-3.1-flash-lite": {"rpm": 14, "tpm": 240000},
     "gemini-2.5-flash-lite": {"rpm": 14, "tpm": 240000},
     "gemini-3.5-flash": {"rpm": 14, "tpm": 240000},
-    "gemini-2.5-flash": {"rpm": 14, "tpm": 240000},
-    "gemini-1.5-flash": {"rpm": 14, "tpm": 240000}
+    "gemini-2.5-flash": {"rpm": 14, "tpm": 240000}
 }
+
+# Pre-filter regex for RunABC Scotland so out-of-area Scottish races use 0 API calls
+RUNABC_LOCAL_PATTERN = re.compile(
+    r"\b("
+    r"argyll|bute|dunbartonshire|renfrewshire|falkirk|glasgow|inverclyde|ayrshire|lanarkshire|stirling|stirlingshire|"
+    r"aberfoyle|airdrie|alexandria|balfron|balloch|balmaha|banknock|bannockburn|barrhead|beith|bellshill|bishopbriggs|"
+    r"bishopton|blanefield|blantyre|bonhill|bonnybridge|bothwell|bowling|bridge of weir|buchlyvie|busby|cambuslang|"
+    r"cardross|chryston|clarkston|clydebank|coatbridge|croftamie|cumbernauld|denny|drymen|dumbarton|duntocher|"
+    r"eaglesham|east kilbride|elderslie|erskine|faifley|fintry|garelochhead|gargunnock|giffnock|gourock|greenock|"
+    r"haggs|hamilton|hardgate|helensburgh|houston|inchinnan|inverkip|jamestown|johnstone|kilbarchan|kilbirnie|"
+    r"killearn|kilmacolm|kilsyth|kippen|kirkintilloch|langbank|larbert|lennoxtown|lenzie|linwood|lochwinnoch|luss|"
+    r"milngavie|milton of campsie|moodiesburn|motherwell|neilston|newton mearns|old kilpatrick|paisley|port glasgow|"
+    r"renfrew|renton|rhu|rutherglen|shandon|stepps|stenhousemuir|strathaven|strathblane|tarbet|thornliebank|torrance|"
+    r"twechar|uddingston|uplawmoor|viewpark|wishaw|bearsden|westerton|anniesland|mugdock|pollok|kelvingrove|strathclyde park"
+    r")\b",
+    re.IGNORECASE
+)
 
 # =========================================================================
 # PROMPT TEMPLATES
@@ -73,8 +109,9 @@ USER'S BROAD INTERESTS:
 {broad_interests_text}
 
 INSTRUCTIONS FOR STAGE 1 EVALUATION:
-For each article, determine if it has ANY potential relevance to the broad interests. If the article is even tangentially related, or if you are unsure, default to true (matches_broad_interest) to allow it through to the next stage.
-Output a boolean (matches_broad_interest) and a brief justification (reason).
+1. Determine if each article has genuine relevance to at least one of the listed broad interests, OR represents a substantive overlap between them (for example: AI integrations for fitness/wearable apps like Strava or Garmin, AI integrations for smart home automation like Home Assistant or Google Home, or substantive updates to apps in those domains).
+2. Reject articles that are clearly outside scope (such as wildlife/animal behaviour conflicts, celebrity gossip, general politics, or generic health/diet advice). If genuinely borderline within an included topic, allow it through to Stage 2.
+3. Write your brief justification FIRST in `reason`, then set `matches_broad_interest` (true/false).
 
 Return exactly {batch_len} evaluations in the exact order of the articles provided.
 """
@@ -84,43 +121,52 @@ STRICT_PROMPT_TEMPLATE = """You are an expert content curator. Review the follow
 USER CRITERIA:
 {interests_text}
 
-INSTRUCTIONS FOR TWO-PASS EVALUATION (STRICT MODE):
-For each article, you must perform a 2-pass check IN THIS EXACT ORDER.
-Pass 1 (triggers_exclusion): Be strictly objective. Does the article trigger ANY of the "REJECT" rules (either within a specific category OR within the ALWAYS REJECT / MACRO-EXCLUSIONS list)? Output a boolean (true if a reject rule is triggered). In your reasoning (exclusion_reason), explicitly quote the exact REJECT rule matched. If no REJECT criteria were matched, state "None".
-Pass 2 (primary_subject_match): Does the CORE SUBJECT of the article satisfy at least ONE of the explicit "INCLUDE" criteria? Output a boolean. In your reasoning (match_reason), explicitly quote the exact INCLUDE category and rule matched. If no INCLUDE criteria were matched, state "None".
-Final Decision (is_interesting): This MUST be true ONLY IF (triggers_exclusion is false) AND (primary_subject_match is true).
+INSTRUCTIONS FOR EVIDENCE-FIRST EVALUATION (STRICT MODE):
+Evaluate each article independently by completing the fields in this exact order:
+
+1. exclusion_reason & triggers_exclusion:
+   Be strictly objective. Check whether the article triggers ANY "REJECT" rule (within a specific category OR within MACRO-EXCLUSIONS). Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
+
+2. match_reason & primary_subject_match:
+   Check whether the CORE SUBJECT of the article satisfies at least ONE explicit "INCLUDE" rule.
+   - CROSS-INTEREST OVERLAPS: Explicitly value articles that bridge multiple user interests—such as third-party AI apps/tools connecting LLMs to Strava, Garmin, or biometric data, smart home AI integrations (Home Assistant, Google Home, Matter), or substantive functional updates to apps in those ecosystems.
+   - DEPTH & FEATURES: In-depth feature articles, historical/scientific explainers, and technical deep dives within an included domain qualify even if they do not announce a brand-new study or product launch.
+   Write your reasoning FIRST in `match_reason` (quoting the exact INCLUDE category and rule matched, or "None"), then set `primary_subject_match` (true/false).
+
+3. substance_score (1 to 10) & substance_reason:
+   Rate the editorial, technical, practical, or official policy substance of the article from 1 to 10:
+   - 1-3: Clickbait, trivial novelty/gamified apps, affiliate deals, quizzes, podcast promos, listicles, routine local crime/roadworks, or anecdotal human-interest warnings lacking technical, practical, or official policy depth.
+   - 4-5: Brief news blurb, minor routine update, or surface-level local/product summary.
+   - 6-7: Solid news report with concrete technical/policy details, a well-researched historical/scientific feature, or a direct disruption/amenity in the user's immediate home neighbourhood.
+   - 8-10: In-depth technical breakdown, comprehensive feature/deep dive, major model/hardware development, official legislative/regulatory action, or major city/council policy & infrastructure shift.
 
 Return exactly {batch_len} evaluations in the exact order of the articles provided.
 """
 
-LENIENT_PROMPT_TEMPLATE = """You are an expert content curator. Review the following articles from a trusted main news feed against the user's criteria.
+LENIENT_PROMPT_TEMPLATE = """You are an expert content curator. Review the following articles from a mainstream news feed against the user's criteria.
 
 USER CRITERIA:
 {interests_text}
 
-INSTRUCTIONS FOR TWO-PASS EVALUATION (LENIENT MODE):
-Mainstream news outlets often report on scientific, environmental, technological, and lifestyle domains through everyday lenses (such as consumer demand, public event preparation, safety logistics, or retail trends). Look at the underlying event.
+INSTRUCTIONS FOR EVIDENCE-FIRST EVALUATION (MAINSTREAM NEWS MODE):
+Mainstream outlets often report on scientific, environmental, technological, and sporting events through general public-interest framing. Evaluate the underlying concrete event or policy action, NOT sensational headlines or anecdotal human-interest warnings.
 
-For each article, you must perform a 2-pass check IN THIS EXACT ORDER.
-Pass 1 (triggers_exclusion): Be strictly objective. Does the article trigger ANY of the "REJECT" rules (either within a specific category OR within the ALWAYS REJECT / MACRO-EXCLUSIONS list)? Output a boolean (true if a reject rule is triggered). In your reasoning (exclusion_reason), explicitly quote the exact REJECT rule matched. If no REJECT criteria were matched, state "None".
-Pass 2 (primary_subject_match): Does the underlying event or core subject satisfy at least ONE of the explicit "INCLUDE" criteria? Output a boolean. In your reasoning (match_reason), explicitly quote the exact INCLUDE category and rule matched. If no INCLUDE criteria were matched, state "None".
-Final Decision (is_interesting): This MUST be true ONLY IF (triggers_exclusion is false) AND (primary_subject_match is true).
+Complete the fields for each article in this exact order:
+
+1. exclusion_reason & triggers_exclusion:
+   Be strictly objective. Check whether the article triggers ANY "REJECT" rule (within a specific category OR within MACRO-EXCLUSIONS). Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
+
+2. match_reason & primary_subject_match:
+   Check whether the underlying event or core subject satisfies at least ONE explicit "INCLUDE" rule, including cross-interest overlaps (e.g., AI integrations for smart home automation or fitness/wearable apps) and substantive features in included topics. Write your reasoning FIRST in `match_reason` (quoting the exact INCLUDE category and rule matched, or "None"), then set `primary_subject_match` (true/false).
+
+3. substance_score (1 to 10) & substance_reason:
+   Rate the editorial, technical, or official policy substance of the article from 1 to 10:
+   - 1-3: Anecdotal fearmongering, individual warnings/opinions without official action, clickbait, listicles, or trivial consumer fluff.
+   - 4-5: Thin news summary or routine coverage with minimal technical or policy detail.
+   - 6-7: Substantive report on a confirmed event, scientific finding, official warning, or major feature.
+   - 8-10: Major official policy/legislative decision, significant model/technological breakthrough, major scientific/archaeological discovery, or high-impact regional event.
 
 Return exactly {batch_len} evaluations in the exact order of the articles provided.
-"""
-
-CATEGORY_SCORING_PROMPT_TEMPLATE = """You are an objective news scoring engine evaluating articles for a Glasgow & Bearsden weekly digest.
-Evaluate each article against the provided editorial rubric for CATEGORY {category_label}.
-
-EDITORIAL RUBRIC:
-{rubric_text}
-
-INSTRUCTIONS:
-Evaluate each article independently. Assign a numeric score between 0.0 and 10.0 based strictly on the rubric.
-Return evaluations for all {batch_len} articles in exact order.
-
-ARTICLES:
-{articles_payload}
 """
 
 # =========================================================================
@@ -199,56 +245,48 @@ OUTPUT_FEEDS = {
         "description": "AI Filtered RunABC Scotland Local Events & Regional Athletics News.",
         "icon_url": "https://runabc.co.uk/favicon.ico",
         "output_file": "RunABC_Scotland_AI_Filtered.xml"
-    },
-    "glasgow_newsletter_candidates": {
-        "title": "Glasgow Newsletter Candidates",
-        "link": "https://lincoln149.alwaysdata.net/freshrss/",
-        "description": "Candidate articles scoring > 5.0 in Cat A/D or > 3.0 in Cat B/C for the Glasgow weekly digest.",
-        "icon_url": "https://lincoln149.alwaysdata.net/favicon.ico",
-        "output_file": "Glasgow_Newsletter_Candidates.xml"
     }
 }
 
 PIPELINES = [
     {
         "name": "Lenient Mainstream Queue",
-        "type": "two_pass",
         "archive_key": "lenient",
         "target_feed_id": "bbc_news_ai_filtered",
         "urls": ["https://feeds.bbci.co.uk/news/rss.xml"],
         "criteria_file": os.path.join(CRITERIA_DIR, "bbc_interests_lenient.txt"),
         "template": LENIENT_PROMPT_TEMPLATE,
         "requires_stage1": True,
+        "min_score": 7,
         "lookback_days": 1,
-        "stage2_models": STAGE2_MODELS
+        "stage2_models": HIGH_REASONING_MODELS
     },
     {
         "name": "Strict Private Feed Queue",
-        "type": "two_pass",
         "archive_key": "strict",
         "target_feed_id": "bbc_news_ai_filtered",
         "urls": ["https://lincoln149.alwaysdata.net/freshrss/api/query.php?user=lincoln149&t=3yPwwxjIWkQrUzb9j75NA3&f=rss"],
         "criteria_file": os.path.join(CRITERIA_DIR, "bbc_interests_strict.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
-        "requires_stage1": True,
+        "requires_stage1": False,
+        "min_score": 6,
         "lookback_days": 1,
-        "stage2_models": STAGE2_MODELS
+        "stage2_models": HIGH_REASONING_MODELS
     },
     {
         "name": "Grassroots Running Queue",
-        "type": "two_pass",
         "archive_key": "grassroots_running",
         "target_feed_id": "grassroots_running_ai_filtered",
         "urls": ["https://lincoln149.alwaysdata.net/freshrss/api/query.php?user=lincoln149&t=6TrLU045QITQgoovjyIbJW&f=rss"],
         "criteria_file": os.path.join(CRITERIA_DIR, "therunningweek.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
+        "min_score": 5,
         "lookback_days": 1,
         "stage2_models": STAGE1_MODELS
     },
     {
         "name": "Glasgow Times Queue",
-        "type": "two_pass",
         "archive_key": "glasgow_times",
         "target_feed_id": "glasgow_times_ai_filtered",
         "urls": [
@@ -264,12 +302,13 @@ PIPELINES = [
         "criteria_file": os.path.join(CRITERIA_DIR, "local_news.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
+        "min_score": 6,
+        "batch_size": 6,
         "lookback_days": 1,
         "stage2_models": STAGE1_MODELS
     },
     {
         "name": "Glasgow Live Queue",
-        "type": "two_pass",
         "archive_key": "glasgow_live",
         "target_feed_id": "glasgow_live_ai_filtered",
         "urls": [
@@ -278,13 +317,13 @@ PIPELINES = [
         "criteria_file": os.path.join(CRITERIA_DIR, "local_news.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
+        "min_score": 7,
+        "batch_size": 6,
         "lookback_days": 1,
-        "batch_size": 3,
         "stage2_models": STAGE1_MODELS
     },
     {
         "name": "Glasgow World Queue",
-        "type": "two_pass",
         "archive_key": "glasgow_world",
         "target_feed_id": "glasgow_world_ai_filtered",
         "urls": [
@@ -293,25 +332,26 @@ PIPELINES = [
         "criteria_file": os.path.join(CRITERIA_DIR, "local_news.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
+        "min_score": 7,
+        "batch_size": 6,
         "lookback_days": 1,
-        "batch_size": 3,
         "stage2_models": STAGE1_MODELS
     },
     {
         "name": "RunABC Scotland Queue",
-        "type": "two_pass",
         "archive_key": "runabc_scotland",
         "target_feed_id": "runabc_scotland_ai_filtered",
         "urls": ["https://runabc.co.uk/feeds/scotland-news"],
         "criteria_file": os.path.join(CRITERIA_DIR, "runabc_scotland.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
+        "prefilter_regex": RUNABC_LOCAL_PATTERN,
+        "min_score": 5,
         "lookback_days": 1,
         "stage2_models": STAGE1_MODELS
     },
     {
         "name": "Google Blog Primary Queue",
-        "type": "two_pass",
         "archive_key": "google",
         "target_feed_id": "google_blog_ai_filtered",
         "urls": [
@@ -325,106 +365,68 @@ PIPELINES = [
         "criteria_file": os.path.join(CRITERIA_DIR, "google_blog.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
+        "min_score": 6,
         "lookback_days": 1,
-        "stage2_models": STAGE1_MODELS
+        "stage2_models": STAGE2_MODELS
     },
     {
         "name": "Google Blog Sports Queue",
-        "type": "two_pass",
         "archive_key": "google_sports",
         "target_feed_id": "google_blog_sports_filtered",
         "urls": ["https://danielwent.github.io/rss-gemini-filter/Google_Blog_AI_Filtered.xml"],
         "criteria_file": os.path.join(CRITERIA_DIR, "sports_tech.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
+        "min_score": 5,
         "lookback_days": 1,
         "stage2_models": STAGE1_MODELS
     },
     {
         "name": "DC Rainmaker Queue",
-        "type": "two_pass",
         "archive_key": "dcrainmaker",
         "target_feed_id": "dcrainmaker_ai_filtered",
         "urls": ["https://www.dcrainmaker.com/feed"],
         "criteria_file": os.path.join(CRITERIA_DIR, "sports_tech.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
+        "min_score": 6,
         "lookback_days": 7,
-        "stage2_models": STAGE1_MODELS
+        "stage2_models": STAGE2_MODELS
     },
     {
         "name": "The 5k Runner Queue",
-        "type": "two_pass",
         "archive_key": "the5krunner",
         "target_feed_id": "the5krunner_ai_filtered",
         "urls": ["https://the5krunner.com/feed/"],
         "criteria_file": os.path.join(CRITERIA_DIR, "sports_tech.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
+        "min_score": 7,
         "lookback_days": 7,
-        "stage2_models": STAGE1_MODELS
-    },
-    {
-        "name": "Glasgow Newsletter Candidates Queue",
-        "type": "scoring",
-        "archive_key": "newsletter_candidates",
-        "target_feed_id": "glasgow_newsletter_candidates",
-        "urls": [
-            "https://www.glasgowlive.co.uk/?service=rss",
-            "https://www.glasgowtimes.co.uk/news/rss/",
-            "https://www.thescottishsun.co.uk/where/glasgow/feed/",
-            "https://news.stv.tv/section/west-central/feed",
-            "https://feeds.bbci.co.uk/news/scotland/glasgow_and_west/rss.xml",
-            "https://www.glasgowtimes.co.uk/entertainment/rss/",
-            "https://www.heraldscotland.com/news/homenews/rss/",
-            "https://glasgow-live-rss-proxy.daniel-went.workers.dev/",
-            "https://runabc.co.uk/feeds/scotland-news",
-            "https://www.glasgowworld.com/rss"
-        ],
-        "category_files": {
-            "A": os.path.join(CRITERIA_DIR, "newsletter_cat_a.txt"),
-            "B": os.path.join(CRITERIA_DIR, "newsletter_cat_b.txt"),
-            "C": os.path.join(CRITERIA_DIR, "newsletter_cat_c.txt"),
-            "D": os.path.join(CRITERIA_DIR, "newsletter_cat_d.txt")
-        },
-        "category_thresholds": {
-            "A": 5.0,
-            "B": 3.0,
-            "C": 3.0,
-            "D": 5.0
-        },
-        "batch_size": 3,
-        "lookback_days": 1,
-        "models": STAGE1_MODELS
+        "stage2_models": STAGE2_MODELS
     }
 ]
 
 # --- SCHEMA DEFINITIONS ---
 
 class BroadArticleEvaluation(BaseModel):
-    matches_broad_interest: bool
     reason: str
+    matches_broad_interest: bool
 
 class BroadBatchEvaluation(BaseModel):
     results: list[BroadArticleEvaluation]
 
 class ArticleEvaluation(BaseModel):
-    triggers_exclusion: bool
     exclusion_reason: str
-    primary_subject_match: bool
+    triggers_exclusion: bool
     match_reason: str
-    is_interesting: bool
+    primary_subject_match: bool
+    substance_score: int
+    substance_reason: str
 
 class BatchEvaluation(BaseModel):
     results: list[ArticleEvaluation]
 
-class ArticleScore(BaseModel):
-    score: float
-    rationale: str
-
-class CategoryBatchScore(BaseModel):
-    results: list[ArticleScore]
-    
 class DeduplicationResult(BaseModel):
     unique_ids: list[str]
 
@@ -435,6 +437,7 @@ class DeduplicationResult(BaseModel):
 key_states = {}
 api_keys_list = []
 persistent_key_usage = {}
+scraped_url_cache = {}
 
 def get_key_fingerprint(key: str) -> str:
     """Returns a deterministic 16-character SHA-256 hash to prevent raw secrets from persisting to git."""
@@ -476,6 +479,32 @@ def clean_article_url(url: str) -> str:
     ]
     clean_query = urllib.parse.urlencode(filtered)
     return urllib.parse.urlunparse((parsed.scheme, parsed.netloc, parsed.path, parsed.params, clean_query, ''))
+
+def format_article_for_prompt(idx: int, art: dict, max_chars: int = MAX_PROMPT_CONTENT_CHARS) -> str:
+    """Formats an article block with source domain metadata and bounded body length."""
+    link = art.get('clean_link') or art.get('link', '')
+    domain = "Unknown"
+    if link:
+        try:
+            netloc = urllib.parse.urlparse(link).netloc.lower()
+            if netloc.startswith("www."):
+                netloc = netloc[4:]
+            if netloc:
+                domain = netloc
+        except Exception:
+            pass
+
+    content = art.get('cached_full_text') or art.get('summary', '')
+    if len(content) > max_chars:
+        content = content[:max_chars] + "\n...[truncated]..."
+
+    return (
+        f"--- Article {idx+1} ---\n"
+        f"Source: {domain}\n"
+        f"Title: {art.get('title')}\n"
+        f"Published: {art.get('published', 'Unknown')}\n"
+        f"Content: {content}\n\n"
+    )
 
 def load_and_migrate_archive(filepath):
     raw = load_json(filepath, {})
@@ -546,9 +575,17 @@ def is_valid_article_item(entry):
     link = entry.get('link', '').lower()
     title = entry.get('title', '').lower().strip()
     
-    if any(media in link for media in ['/sounds/play/', '/videos/', '/iplayer/']):
+    if any(media in link for media in ['/sounds/play/', '/videos/', '/iplayer/', '/podcasts/', '/quiz/']):
         return False
-    if title.startswith(('watch:', 'video:', 'podcast:', 'audio:')):
+    if title.startswith(('watch:', 'video:', 'podcast:', 'audio:', 'quiz:')):
+        return False
+
+    tags = [
+        str(t.get('term', '')).lower().strip()
+        for t in entry.get('tags', [])
+        if isinstance(t, dict) and t.get('term')
+    ]
+    if any(tag in {'deals', 'deal', 'discount', 'watch faces', 'watchface'} for tag in tags):
         return False
         
     return True
@@ -615,9 +652,11 @@ def extract_image_from_entry(entry):
     return ""
 
 def fetch_article_details(url):
-    """Fetches clean article text and extracts OpenGraph/Twitter thumbnail from the webpage."""
+    """Fetches clean article text and extracts OpenGraph/Twitter thumbnail from the webpage, with in-run caching."""
     if not url:
         return "", ""
+    if url in scraped_url_cache:
+        return scraped_url_cache[url]
     try:
         req = urllib.request.Request(
             url, 
@@ -662,9 +701,11 @@ def fetch_article_details(url):
         if main_content:
             text = main_content.get_text(separator='\n\n', strip=True)
 
+        scraped_url_cache[url] = (text, page_image)
         return text, page_image
     except Exception as e:
         print(f"Failed to fetch article details for {url}: {e}", flush=True)
+        scraped_url_cache[url] = ("", "")
         return "", ""
 
 # =========================================================================
@@ -773,7 +814,7 @@ def execute_with_retry(model, prompt_text, schema_class):
                 config=types.GenerateContentConfig(
                     response_mime_type="application/json",
                     response_schema=schema_class,
-                    temperature=0.1
+                    temperature=0.0
                 )
             )
             
@@ -855,7 +896,7 @@ def semantic_deduplication(articles, eval_models):
     if len(articles) <= 1:
         return articles
         
-    print(f"--- Running Semantic Deduplication on {len(articles)} articles ---", flush=True)
+    print(f"--- Running Semantic Deduplication on {len(articles)} recent articles ---", flush=True)
     
     prompt = "You are a strict editor. Review the following news articles. Group articles that cover the EXACT SAME news event or story. If multiple articles cover the same event (even if they have different headlines), select ONLY ONE ID to keep. Return a JSON list containing only the unique IDs.\n\n"
     
@@ -925,7 +966,7 @@ def main():
     for pipeline in PIPELINES:
         archive_key = pipeline["archive_key"]
         target_feed_id = pipeline["target_feed_id"]
-        pipeline_type = pipeline.get("type", "two_pass")
+        prefilter_regex = pipeline.get("prefilter_regex")
 
         if archive_key not in archive_data:
             archive_data[archive_key] = {}
@@ -984,6 +1025,17 @@ def main():
                     except Exception:
                         pass
 
+                if prefilter_regex is not None:
+                    haystack = f"{entry_title} {entry.get('summary', '')} {entry.get('description', '')}"
+                    if not prefilter_regex.search(haystack):
+                        archive_set[entry_id] = now_ts
+                        if clean_link:
+                            archive_set[clean_link] = now_ts
+                        if entry_title:
+                            archive_set[entry_title] = now_ts
+                        print(f"  -> [Pre-Filter REJECT] {entry_title} (no local keyword match)", flush=True)
+                        continue
+
                 entry['clean_link'] = clean_link
                 entry['image_url'] = extract_image_from_entry(entry)
                 to_process.append(entry)
@@ -994,119 +1046,9 @@ def main():
 
         print(f"--- Processing {len(to_process)} articles for {pipeline['name']} ---", flush=True)
 
-        # =========================================================================
-        # EXECUTION PATH A: FOUR-CATEGORY SCORING PIPELINE (BATCH SIZE 3)
-        # =========================================================================
-        if pipeline_type == "scoring":
-            categories_rubrics = {
-                cat: load_text(path) for cat, path in pipeline["category_files"].items()
-            }
-            batch_size = pipeline.get("batch_size", 3)
-            category_thresholds = pipeline.get("category_thresholds", {
-                "A": 5.0,
-                "B": 3.0,
-                "C": 3.0,
-                "D": 5.0
-            })
-            scoring_models = pipeline.get("models", STAGE1_MODELS)
-            total_batches = math.ceil(len(to_process) / batch_size)
-
-            for i in range(0, len(to_process), batch_size):
-                batch = to_process[i:i+batch_size]
-                batch_number = (i // batch_size) + 1
-
-                for art in batch:
-                    link = art.get('clean_link') or art.get('link', '')
-                    if 'cached_full_text' not in art:
-                        text, page_img = fetch_article_details(link) if link else ("", "")
-                        art['cached_full_text'] = text
-                        if page_img and not art.get('image_url'):
-                            art['image_url'] = page_img
-
-                articles_payload = ""
-                for idx, art in enumerate(batch):
-                    content = art.get('cached_full_text') or art.get('summary', '')
-                    articles_payload += f"--- Article {idx+1} ---\nTitle: {art.get('title')}\nPublished: {art.get('published', 'Unknown')}\nContent: {content}\n\n"
-
-                batch_scores = {idx: {} for idx in range(len(batch))}
-                batch_failed = False
-
-                for cat_label, rubric in categories_rubrics.items():
-                    prompt = CATEGORY_SCORING_PROMPT_TEMPLATE.format(
-                        category_label=cat_label,
-                        rubric_text=rubric,
-                        batch_len=len(batch),
-                        articles_payload=articles_payload
-                    )
-                    evaluations, used_model = evaluate_batch(prompt, len(batch), scoring_models, CategoryBatchScore)
-                    if evaluations:
-                        for idx, eval_result in enumerate(evaluations):
-                            batch_scores[idx][cat_label] = {
-                                "score": eval_result.score,
-                                "rationale": eval_result.rationale
-                            }
-                    else:
-                        batch_failed = True
-                        print(f"[Scoring - Batch {batch_number}/{total_batches}] FAILED on Category {cat_label}.", flush=True)
-                        break
-
-                if not batch_failed:
-                    for idx, art in enumerate(batch):
-                        art_id = str(art.get('id', art.get('clean_link', art.get('link'))))
-                        art_title = art.get('title', '').strip()
-
-                        archive_set[art_id] = now_ts
-                        if art.get('clean_link'):
-                            archive_set[art['clean_link']] = now_ts
-                        if art_title:
-                            archive_set[art_title] = now_ts
-
-                        scores = batch_scores[idx]
-                        score_summary = ", ".join([
-                            f"{c}: {scores[c]['score']:.1f} (req > {category_thresholds.get(c, 3.0):.1f})" 
-                            for c in sorted(scores.keys())
-                        ])
-
-                        qualifying_categories = [
-                            c for c, data in scores.items()
-                            if data["score"] > category_thresholds.get(c, 3.0)
-                        ]
-                        is_candidate = len(qualifying_categories) > 0
-
-                        print(f"  -> Title: {art_title}", flush=True)
-                        print(f"     Scores: [{score_summary}]", flush=True)
-
-                        if is_candidate:
-                            new_articles_per_feed[target_feed_id] += 1
-                            passed_str = ", ".join(qualifying_categories)
-                            print(f"     Decision: Candidate Accepted (Met threshold in Cat: {passed_str})\n", flush=True)
-
-                            final_image_url = art.get('image_url') or extract_image_from_entry(art)
-                            if not final_image_url and (art.get('clean_link') or art.get('link')):
-                                _, scraped_img = fetch_article_details(art.get('clean_link') or art.get('link'))
-                                final_image_url = scraped_img
-
-                            proxy_db[target_feed_id]['articles'].append({
-                                'id': art_id,
-                                'title': art.get('title', 'No Title'),
-                                'link': art.get('clean_link') or art.get('link', ''),
-                                'description': art.get('summary', art.get('description', '')),
-                                'published': art.get('published', art.get('updated', '')),
-                                'image_url': final_image_url
-                            })
-                        else:
-                            print("     Decision: Rejected (Did not meet threshold in any category)\n", flush=True)
-
-                    print(f"[Scoring - Batch {batch_number}/{total_batches}] Processed successfully.", flush=True)
-                else:
-                    print(f"[Scoring - Batch {batch_number}/{total_batches}] Batch skipped due to API failure. Will retry next run.", flush=True)
-            continue
-
-        # =========================================================================
-        # EXECUTION PATH B: STANDARD TWO-PASS FILTERING PIPELINES
-        # =========================================================================
         interests_text = load_text(pipeline["criteria_file"])
         batch_size = pipeline.get("batch_size", BATCH_SIZE)
+        min_score = pipeline.get("min_score", 6)
         passed_stage1 = []
 
         if pipeline.get("requires_stage1", False):
@@ -1127,8 +1069,7 @@ def main():
                         art['cached_full_text'] = text
                         if page_img and not art.get('image_url'):
                             art['image_url'] = page_img
-                    content = art['cached_full_text'] if art['cached_full_text'] else art.get('summary', '')
-                    prompt += f"--- Article {idx+1} ---\nTitle: {art.get('title')}\nPublished: {art.get('published', 'Unknown')}\nContent: {content}\n\n"
+                    prompt += format_article_for_prompt(idx, art)
 
                 evaluations, used_model = evaluate_batch(prompt, len(batch), STAGE1_MODELS, BroadBatchEvaluation)
                 if evaluations:
@@ -1175,8 +1116,7 @@ def main():
             )
 
             for idx, art in enumerate(batch):
-                content = art.get('cached_full_text') or art.get('summary', '')
-                prompt += f"--- Article {idx+1} ---\nTitle: {art.get('title')}\nPublished: {art.get('published', 'Unknown')}\nContent: {content}\n\n"
+                prompt += format_article_for_prompt(idx, art)
 
             evaluations, used_model = evaluate_batch(prompt, len(batch), pipeline["stage2_models"], BatchEvaluation)
             if evaluations:
@@ -1192,13 +1132,20 @@ def main():
                     if art_title:
                         archive_set[art_title] = now_ts
 
-                    decision_str = "Accepted" if eval_result.is_interesting else "Rejected"
+                    is_interesting = (
+                        (not eval_result.triggers_exclusion)
+                        and eval_result.primary_subject_match
+                        and (eval_result.substance_score >= min_score)
+                    )
+
+                    decision_str = "Accepted" if is_interesting else "Rejected"
                     print(f"  -> Title: {art_title}", flush=True)
                     print(f"     Pass 1 (Reject Match):  {eval_result.triggers_exclusion} | {eval_result.exclusion_reason}", flush=True)
                     print(f"     Pass 2 (Include Match): {eval_result.primary_subject_match} | {eval_result.match_reason}", flush=True)
+                    print(f"     Pass 3 (Substance):     {eval_result.substance_score}/10 (min {min_score}) | {eval_result.substance_reason}", flush=True)
                     print(f"     Final Decision: {decision_str}\n", flush=True)
 
-                    if eval_result.is_interesting:
+                    if is_interesting:
                         included_count += 1
                         new_articles_per_feed[target_feed_id] += 1
                         
@@ -1245,10 +1192,14 @@ def main():
                 seen_titles.add(title)
                 unique_articles.append(art)
 
+        unique_articles.sort(key=get_pub_time, reverse=True)
+
         if new_articles_per_feed.get(feed_id, 0) > 0 and len(unique_articles) > 1:
             dedup_models = STAGE1_MODELS if feed_id != "bbc_news_ai_filtered" else STAGE2_MODELS
-            deduped_articles = semantic_deduplication(unique_articles, dedup_models)
-            feed_data['articles'] = deduped_articles
+            recent_window = unique_articles[:MAX_DEDUP_ARTICLES]
+            older_window = unique_articles[MAX_DEDUP_ARTICLES:]
+            deduped_recent = semantic_deduplication(recent_window, dedup_models)
+            feed_data['articles'] = deduped_recent + older_window
         else:
             feed_data['articles'] = unique_articles
 
