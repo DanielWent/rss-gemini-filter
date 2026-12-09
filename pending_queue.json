@@ -85,56 +85,7 @@
       "scrape_attempts": 0
     }
   ],
-  "strict": [
-    {
-      "id": "1796804712183911",
-      "title": "Search for Townsend's successor under way, says Scottish Rugby performance director",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5lykplp4kr0o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5lykplp4kr0o",
-      "summary": "Scottish Rugby performance director David Nucifora talks Gregor Townsend's successor as head coach, player pathways and finding more Test-match animals.",
-      "published": "2026-12-09T08:01:12+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0250/live/e996d0b0-f3a3-11f1-b64c-832f19e17473.jpg",
-      "first_seen_ts": 1796852128.6246657,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796803213228905",
-      "title": "Burnham holds cross-party talks on social care ahead of review",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo",
-      "summary": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
-      "published": "2026-12-09T17:18:29+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/392a/live/9ae2d540-f37b-11f1-99b6-a35a62fa4264.jpg",
-      "first_seen_ts": 1796852128.6246657,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796803213228904",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo",
-      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "published": "2026-12-09T02:54:35+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg",
-      "first_seen_ts": 1796852128.6246657,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796770514967279",
-      "title": "Doctors say I'm 'too young' for a hysterectomy to treat endometriosis - but I don't want kids",
-      "link": "https://www.bbc.co.uk/news/articles/cmn0lynkqvj1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmn0lynkqvj1o",
-      "summary": "Bee Lidstone has been told an NHS hysterectomy is not an option to help treat their pain.",
-      "published": "2026-12-09T06:10:37+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf36/live/a225ad80-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "first_seen_ts": 1796852128.6246657,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
