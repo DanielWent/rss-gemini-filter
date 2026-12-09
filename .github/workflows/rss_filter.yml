@@ -21,12 +21,15 @@ concurrency:
 jobs:
   filter:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      should_deploy: ${{ steps.check_feeds.outputs.should_deploy }}
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
           ref: main
-          fetch-depth: 0
+          fetch-depth: 1
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -38,24 +41,40 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Run Filter Script
+        id: run_filter
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          FRESHRSS_STRICT_URL: ${{ secrets.FRESHRSS_STRICT_URL }}
+          FRESHRSS_RUNNING_URL: ${{ secrets.FRESHRSS_RUNNING_URL }}
         run: python -u filter_feeds.py
 
+      - name: Check If Feeds Changed
+        id: check_feeds
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ -n "$(git status --porcelain proxy_db.json)" ]; then
+            echo "should_deploy=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_deploy=false" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Commit Database Updates
+        if: (success() || failure()) && (steps.run_filter.outcome == 'success' || steps.run_filter.outcome == 'failure')
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: update archive, pending queue, and proxy databases [skip ci]"
-          file_pattern: "*.json"
+          commit_message: "chore: update archive, pending queue, health, and proxy databases [skip ci]"
+          file_pattern: "archive.json proxy_db.json key_usage.json pending_queue.json feed_health.json"
 
       - name: Upload Pages Artifact
+        if: steps.check_feeds.outputs.should_deploy == 'true'
         uses: actions/upload-pages-artifact@v3
         with:
           path: './public'
 
   deploy:
     needs: filter
+    if: needs.filter.outputs.should_deploy == 'true'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     concurrency:
       group: "pages"
       cancel-in-progress: false
