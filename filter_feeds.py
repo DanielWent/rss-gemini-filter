@@ -37,8 +37,11 @@ BROAD_CRITERIA_FILE = os.path.join(CRITERIA_DIR, "bbc_interests_broad.txt")
 ARCHIVE_FILE = "archive.json"
 PROXY_DB_FILE = "proxy_db.json"
 KEY_USAGE_FILE = "key_usage.json"
+PENDING_QUEUE_FILE = "pending_queue.json"
 OUTPUT_DIR = "public"
 BATCH_SIZE = 8
+PENDING_MIN_BATCH = 5
+PENDING_MAX_WAIT_SECONDS = 3 * 3600  # 3 Hours Maximum Buffer Wait
 MAX_PROMPT_CONTENT_CHARS = 4000
 MAX_DEDUP_ARTICLES = 30
 ARCHIVE_TTL_SECONDS = 60 * 86400  # 60 Days Rolling Retention
@@ -129,16 +132,16 @@ Evaluate each article independently by completing the fields in this exact order
 
 2. match_reason & primary_subject_match:
    Check whether the CORE SUBJECT of the article satisfies at least ONE explicit "INCLUDE" rule.
-   - CROSS-INTEREST OVERLAPS: Explicitly value articles that bridge multiple user interests—such as third-party AI apps/tools connecting LLMs to Strava, Garmin, or biometric data, smart home AI integrations (Home Assistant, Google Home, Matter), or substantive functional updates to apps in those ecosystems.
-   - DEPTH & FEATURES: In-depth feature articles, historical/scientific explainers, and technical deep dives within an included domain qualify even if they do not announce a brand-new study or product launch.
+- CROSS-INTEREST OVERLAPS: Explicitly value articles that bridge multiple user interests—such as third-party AI apps/tools connecting LLMs to Strava, Garmin, or biometric data, smart home AI integrations (Home Assistant, Google Home, Matter), or substantive functional updates to apps in those ecosystems.
+- DEPTH & FEATURES: In-depth feature articles, historical/scientific explainers, and technical deep dives within an included domain qualify even if they do not announce a brand-new study or product launch.
    Write your reasoning FIRST in `match_reason` (quoting the exact INCLUDE category and rule matched, or "None"), then set `primary_subject_match` (true/false).
 
 3. substance_score (1 to 10) & substance_reason:
    Rate the editorial, technical, practical, or official policy substance of the article from 1 to 10:
-   - 1-3: Clickbait, trivial novelty/gamified apps, affiliate deals, quizzes, podcast promos, listicles, routine local crime/roadworks, or anecdotal human-interest warnings lacking technical, practical, or official policy depth.
-   - 4-5: Brief news blurb, minor routine update, or surface-level local/product summary.
-   - 6-7: Solid news report with concrete technical/policy details, a well-researched historical/scientific feature, or a direct disruption/amenity in the user's immediate home neighbourhood.
-   - 8-10: In-depth technical breakdown, comprehensive feature/deep dive, major model/hardware development, official legislative/regulatory action, or major city/council policy & infrastructure shift.
+- 1-3: Clickbait, trivial novelty/gamified apps, affiliate deals, quizzes, podcast promos, listicles, routine local crime/roadworks, or anecdotal human-interest warnings lacking technical, practical, or official policy depth.
+- 4-5: Brief news blurb, minor routine update, or surface-level local/product summary.
+- 6-7: Solid news report with concrete technical/policy details, a well-researched historical/scientific feature, or a direct disruption/amenity in the user's immediate home neighbourhood.
+- 8-10: In-depth technical breakdown, comprehensive feature/deep dive, major model/hardware development, official legislative/regulatory action, or major city/council policy & infrastructure shift.
 
 Return exactly {batch_len} evaluations in the exact order of the articles provided.
 """
@@ -161,10 +164,10 @@ Complete the fields for each article in this exact order:
 
 3. substance_score (1 to 10) & substance_reason:
    Rate the editorial, technical, or official policy substance of the article from 1 to 10:
-   - 1-3: Anecdotal fearmongering, individual warnings/opinions without official action, clickbait, listicles, or trivial consumer fluff.
-   - 4-5: Thin news summary or routine coverage with minimal technical or policy detail.
-   - 6-7: Substantive report on a confirmed event, scientific finding, official warning, or major feature.
-   - 8-10: Major official policy/legislative decision, significant model/technological breakthrough, major scientific/archaeological discovery, or high-impact regional event.
+- 1-3: Anecdotal fearmongering, individual warnings/opinions without official action, clickbait, listicles, or trivial consumer fluff.
+- 4-5: Thin news summary or routine coverage with minimal technical or policy detail.
+- 6-7: Substantive report on a confirmed event, scientific finding, official warning, or major feature.
+- 8-10: Major official policy/legislative decision, significant model/technological breakthrough, major scientific/archaeological discovery, or high-impact regional event.
 
 Return exactly {batch_len} evaluations in the exact order of the articles provided.
 """
@@ -474,7 +477,7 @@ def clean_article_url(url: str) -> str:
     parsed = urllib.parse.urlparse(url)
     query_params = urllib.parse.parse_qsl(parsed.query)
     filtered = [
-        (k, v) for k, v in query_params 
+        (k, v) for k, v in query_params
         if not k.lower().startswith("utm_") and k.lower() not in {"fbclid", "gclid", "ref", "mc_cid", "mc_eid"}
     ]
     clean_query = urllib.parse.urlencode(filtered)
@@ -510,7 +513,7 @@ def load_and_migrate_archive(filepath):
     raw = load_json(filepath, {})
     migrated = {}
     now_ts = time.time()
-    
+
     if isinstance(raw, list):
         migrated["default"] = {k: now_ts for k in raw}
     elif isinstance(raw, dict):
@@ -532,12 +535,60 @@ def save_and_prune_archive(filepath, archive_data):
         }
     save_json(filepath, pruned)
 
+def save_pending_queues(filepath, pending_queues):
+    """Persists buffered articles to disk without bloating git with scraped full-page bodies."""
+    cleaned = {}
+    cutoff_ts = time.time() - ARCHIVE_TTL_SECONDS
+    for key, items in pending_queues.items():
+        cleaned_items = []
+        for art in items:
+            if art.get("first_seen_ts", time.time()) <= cutoff_ts:
+                continue
+            item_copy = {k: v for k, v in art.items() if k != "cached_full_text"}
+            cleaned_items.append(item_copy)
+        cleaned[key] = cleaned_items
+    save_json(filepath, cleaned)
+
+def select_pending_batch(queue, batch_size, min_batch, max_wait_seconds, now_ts):
+    """
+    Splits a pipeline's pending queue (oldest first) into:
+      - to_process: articles ready to send to Gemini now
+      - deferred: fresh tail articles held for a future run
+
+    Flushes whenever remaining count >= min(min_batch, batch_size)
+    OR the oldest remaining article has waited >= max_wait_seconds.
+    """
+    if not queue:
+        return [], []
+
+    sorted_queue = sorted(queue, key=lambda x: x.get("first_seen_ts", now_ts))
+    effective_min = min(min_batch, batch_size)
+    to_process = []
+    idx = 0
+    total = len(sorted_queue)
+
+    while idx < total:
+        remaining = total - idx
+        oldest_age = now_ts - sorted_queue[idx].get("first_seen_ts", now_ts)
+
+        if remaining >= batch_size:
+            to_process.extend(sorted_queue[idx:idx + batch_size])
+            idx += batch_size
+        elif remaining >= effective_min or oldest_age >= max_wait_seconds:
+            to_process.extend(sorted_queue[idx:])
+            idx = total
+        else:
+            break
+
+    deferred = sorted_queue[idx:]
+    return to_process, deferred
+
 def init_key_usage_tracker():
     """Loads historical key usage from disk and resets records if a new Pacific day has started."""
     global persistent_key_usage
     today_pt = get_pacific_date()
     raw = load_json(KEY_USAGE_FILE, {"date": today_pt, "keys": {}})
-    
+
     if raw.get("date") != today_pt:
         print(f"[Quota Tracker] New Pacific day detected ({today_pt}). Resetting daily RPD counters.", flush=True)
         persistent_key_usage = {"date": today_pt, "keys": {}}
@@ -574,7 +625,7 @@ def mark_key_daily_exhausted(key: str, model: str):
 def is_valid_article_item(entry):
     link = entry.get('link', '').lower()
     title = entry.get('title', '').lower().strip()
-    
+
     if any(media in link for media in ['/sounds/play/', '/videos/', '/iplayer/', '/podcasts/', '/quiz/']):
         return False
     if title.startswith(('watch:', 'video:', 'podcast:', 'audio:', 'quiz:')):
@@ -587,7 +638,7 @@ def is_valid_article_item(entry):
     ]
     if any(tag in {'deals', 'deal', 'discount', 'watch faces', 'watchface'} for tag in tags):
         return False
-        
+
     return True
 
 def extract_image_from_entry(entry):
@@ -659,12 +710,12 @@ def fetch_article_details(url):
         return scraped_url_cache[url]
     try:
         req = urllib.request.Request(
-            url, 
+            url,
             headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
         )
         with urllib.request.urlopen(req, timeout=10) as response:
             html_bytes = response.read()
-            
+
         soup = BeautifulSoup(html_bytes, 'html.parser')
 
         # Extract OpenGraph / Twitter metadata images
@@ -695,7 +746,7 @@ def fetch_article_details(url):
 
         for tag in soup(['script', 'style', 'header', 'footer', 'nav', 'aside', 'form', 'figure', 'picture', 'svg']):
             tag.decompose()
-            
+
         main_content = soup.find('article') or soup.find('main') or soup.find('body')
         text = ""
         if main_content:
@@ -716,7 +767,7 @@ def get_available_key(model, estimated_tokens):
     """Picks the least-used non-exhausted key for this specific model using hashed fingerprints."""
     global key_states, api_keys_list, persistent_key_usage
     limits = MODEL_LIMITS.get(model, {"rpm": 14, "tpm": 240000})
-    now = time.time() * 1000 
+    now = time.time() * 1000
     minute_ago = now - 60000
 
     if not api_keys_list:
@@ -729,12 +780,12 @@ def get_available_key(model, estimated_tokens):
             persisted_meta = persistent_key_usage.get("keys", {}).get(key_fp, {}).get(model, {})
             is_exhausted = persisted_meta.get("exhausted", False)
             daily_reqs = persisted_meta.get("daily_requests", 0)
-            
+
             key_states[state_id] = {
-                'requests': [], 
-                'tokens': [], 
-                'status': 'exhausted' if is_exhausted else 'active', 
-                'cooldown_until': 0, 
+                'requests': [],
+                'tokens': [],
+                'status': 'exhausted' if is_exhausted else 'active',
+                'cooldown_until': 0,
                 'consecutive_generic_429s': 0,
                 'daily_requests': daily_reqs
             }
@@ -756,7 +807,7 @@ def get_available_key(model, estimated_tokens):
 
         if state['status'] == 'exhausted':
             continue
-            
+
         all_exhausted = False
 
         state['requests'] = [ts for ts in state['requests'] if ts > minute_ago]
@@ -764,7 +815,7 @@ def get_available_key(model, estimated_tokens):
 
         if now < state['cooldown_until']:
             wait = state['cooldown_until'] - now
-            if wait < min_wait_time: 
+            if wait < min_wait_time:
                 min_wait_time = wait
             continue
 
@@ -779,34 +830,34 @@ def get_available_key(model, estimated_tokens):
                 wait = (state['requests'][0] + 60000) - now
             elif len(state['tokens']) > 0:
                 wait = (state['tokens'][0]['ts'] + 60000) - now
-                
-            if wait < min_wait_time: 
+
+            if wait < min_wait_time:
                 min_wait_time = wait
 
     if all_exhausted:
         return None, None, -1
-        
+
     return None, None, max(1000.0, min_wait_time)
 
 def execute_with_retry(model, prompt_text, schema_class):
     estimated_tokens = int(len(prompt_text) / 4) + 1024
-    
+
     while True:
         key, state, wait_time = get_available_key(model, estimated_tokens)
-        
+
         if wait_time == -1:
             raise Exception("ALL_KEYS_EXHAUSTED")
-            
+
         if wait_time > 0:
             print(f"[Rate Limit Pause] Local limits reached for model {model}. Pausing for {int(wait_time/1000)}s...", flush=True)
             time.sleep(wait_time / 1000.0)
             continue
-            
+
         client = genai.Client(api_key=key)
         now_ms = time.time() * 1000
         state['requests'].append(now_ms)
         state['tokens'].append({'ts': now_ms, 'count': estimated_tokens})
-        
+
         try:
             response = client.models.generate_content(
                 model=model,
@@ -817,7 +868,7 @@ def execute_with_retry(model, prompt_text, schema_class):
                     temperature=0.0
                 )
             )
-            
+
             if response.parsed:
                 state['consecutive_generic_429s'] = 0
                 state['daily_requests'] += 1
@@ -825,18 +876,18 @@ def execute_with_retry(model, prompt_text, schema_class):
                 return response.parsed
             else:
                 raise Exception("API_EMPTY_RESPONSE")
-                
+
         except Exception as e:
             error_msg = str(e).lower()
             now_ms = time.time() * 1000
             key_fp = get_key_fingerprint(key)[:8]
-            
+
             if "404" in error_msg or "not_found" in error_msg:
                 state['status'] = 'exhausted'
                 mark_key_daily_exhausted(key, model)
                 print(f"[Model Unavailable] 404 on model {model} (Key {key_fp}). Disabled for this model only.", flush=True)
                 continue
-                
+
             if "429" in error_msg or "quota" in error_msg or "resource exhausted" in error_msg:
                 if "perday" in error_msg or ("freetier" in error_msg and "day" in error_msg):
                     state['status'] = 'exhausted'
@@ -864,21 +915,21 @@ def evaluate_batch(prompt, expected_count, models_to_try, schema_class):
     for model in models_to_try:
         attempts = 0
         max_attempts = 3
-        
+
         while attempts < max_attempts:
             try:
                 results = execute_with_retry(model, prompt, schema_class)
                 if len(results.results) == expected_count:
-                    return results.results, model 
+                    return results.results, model
                 else:
                     raise Exception(f"API returned {len(results.results)} results, expected {expected_count}")
             except Exception as err:
                 err_msg = str(err)
-                
+
                 if err_msg == "ALL_KEYS_EXHAUSTED":
                     print(f"[Fallback] All keys exhausted for model {model}. Pivoting to next model in pipeline.", flush=True)
-                    break 
-                    
+                    break
+
                 if "API_SERVER_ERROR" in err_msg or "API_EMPTY_RESPONSE" in err_msg:
                     attempts += 1
                     if attempts < max_attempts:
@@ -888,21 +939,21 @@ def evaluate_batch(prompt, expected_count, models_to_try, schema_class):
                 else:
                     print(f"[Fatal] Model {model} returned unrecoverable error: {err_msg}. Skipping model.", flush=True)
                     break
-                    
+
     print("All models and keys exhausted for this batch.", flush=True)
     return None, None
 
 def semantic_deduplication(articles, eval_models):
     if len(articles) <= 1:
         return articles
-        
+
     print(f"--- Running Semantic Deduplication on {len(articles)} recent articles ---", flush=True)
-    
+
     prompt = "You are a strict editor. Review the following news articles. Group articles that cover the EXACT SAME news event or story. If multiple articles cover the same event (even if they have different headlines), select ONLY ONE ID to keep. Return a JSON list containing only the unique IDs.\n\n"
-    
+
     for art in articles:
         prompt += f"[ID: {art['id']}] Title: {art['title']}\nSnippet: {art['description'][:500]}\n\n"
-        
+
     for model in eval_models:
         try:
             result = execute_with_retry(model, prompt, DeduplicationResult)
@@ -913,7 +964,7 @@ def semantic_deduplication(articles, eval_models):
                 return deduped if deduped else articles
         except Exception as e:
             print(f"[Deduplication] Model {model} failed: {e}. Trying next...", flush=True)
-            
+
     print("[Deduplication] All models failed. Returning original list.", flush=True)
     return articles
 
@@ -924,18 +975,19 @@ def semantic_deduplication(articles, eval_models):
 def main():
     global api_keys_list
     os.makedirs(OUTPUT_DIR, exist_ok=True)
-    
+
     broad_interests_text = load_text(BROAD_CRITERIA_FILE)
-    
+
     keys_env = os.environ.get("GEMINI_API_KEY", "")
     api_keys_list = [k.strip() for k in keys_env.split(',') if k.strip()]
     if not api_keys_list:
         raise ValueError("No API keys found in the GEMINI_API_KEY environment variable.")
-        
+
     init_key_usage_tracker()
     archive_data = load_and_migrate_archive(ARCHIVE_FILE)
     proxy_db = load_json(PROXY_DB_FILE, {})
-    
+    pending_queues = load_json(PENDING_QUEUE_FILE, {})
+
     for feed_id, meta in OUTPUT_FEEDS.items():
         if feed_id not in proxy_db:
             proxy_db[feed_id] = {**meta, "articles": []}
@@ -944,43 +996,69 @@ def main():
                 if prop in meta:
                     proxy_db[feed_id][prop] = meta[prop]
 
-    # Backfill missing thumbnails in existing proxy_db articles
+    # Backfill missing thumbnails once per stored article (avoids repeated scraping on frequent runs)
     print("--- Checking & Repairing Existing Feed Thumbnails ---", flush=True)
     for feed_id, feed_data in proxy_db.items():
         articles = feed_data.get('articles', [])
         for art in articles:
-            if not art.get('image_url'):
+            if not art.get('image_url') and not art.get('thumbnail_checked'):
                 art_link = art.get('clean_link') or art.get('link', '')
                 if art_link:
                     _, page_img = fetch_article_details(art_link)
                     if page_img:
                         art['image_url'] = page_img
                         print(f"[Backfilled Thumbnail] [{feed_id}] -> {art.get('title')}", flush=True)
+                art['thumbnail_checked'] = True
 
     now_utc = datetime.now(timezone.utc)
     now_ts = time.time()
     new_articles_per_feed = {feed_id: 0 for feed_id in OUTPUT_FEEDS}
 
-    print("--- Starting Pipeline Ingestion & Filtering ---", flush=True)
+    print("--- Starting Pipeline Ingestion, Buffering & Filtering ---", flush=True)
 
     for pipeline in PIPELINES:
         archive_key = pipeline["archive_key"]
         target_feed_id = pipeline["target_feed_id"]
         prefilter_regex = pipeline.get("prefilter_regex")
+        batch_size = pipeline.get("batch_size", BATCH_SIZE)
+        min_score = pipeline.get("min_score", 6)
+        min_batch = pipeline.get("pending_min_batch", PENDING_MIN_BATCH)
+        max_wait_seconds = pipeline.get("pending_max_wait_seconds", PENDING_MAX_WAIT_SECONDS)
 
         if archive_key not in archive_data:
             archive_data[archive_key] = {}
         archive_set = archive_data[archive_key]
 
+        # Restore existing buffered items, dropping any already present in archive_set
+        raw_pending = pending_queues.get(archive_key, [])
+        current_queue = []
+        pending_ids = set()
+        pending_links = set()
+        pending_titles = set()
+
+        for item in raw_pending:
+            item_id = str(item.get("id", ""))
+            item_link = item.get("clean_link", "")
+            item_title = item.get("title", "").strip()
+            if (item_id and item_id in archive_set) or (item_link and item_link in archive_set) or (item_title and item_title in archive_set):
+                continue
+            current_queue.append(item)
+            if item_id:
+                pending_ids.add(item_id)
+            if item_link:
+                pending_links.add(item_link)
+            if item_title:
+                pending_titles.add(item_title)
+
         lookback_cutoff = now_utc - timedelta(days=pipeline["lookback_days"])
-        to_process = []
-        seen_titles_pipeline = set()
-        
+        seen_titles_pipeline = set(pending_titles)
+        newly_queued_count = 0
+
         for url in pipeline["urls"]:
             print(f"Fetching [{pipeline['name']}]: {url}", flush=True)
             try:
                 req = urllib.request.Request(
-                    url, 
+                    url,
                     headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36'}
                 )
                 with urllib.request.urlopen(req, timeout=15) as response:
@@ -1005,14 +1083,17 @@ def main():
                 entry_id = str(entry.get('id', clean_link or str(time.time())))
                 entry_title = entry.get('title', '').strip()
 
-                if entry_title in seen_titles_pipeline:
+                if entry_title and entry_title in seen_titles_pipeline:
                     continue
-                if clean_link and clean_link in archive_set:
+                if clean_link and (clean_link in archive_set or clean_link in pending_links):
                     continue
-                if entry_id in archive_set or entry_title in archive_set:
+                if entry_id in archive_set or entry_id in pending_ids:
+                    continue
+                if entry_title and entry_title in archive_set:
                     continue
 
-                seen_titles_pipeline.add(entry_title)
+                if entry_title:
+                    seen_titles_pipeline.add(entry_title)
 
                 pub_date = entry.get('published') or entry.get('updated')
                 if pub_date:
@@ -1036,29 +1117,65 @@ def main():
                         print(f"  -> [Pre-Filter REJECT] {entry_title} (no local keyword match)", flush=True)
                         continue
 
-                entry['clean_link'] = clean_link
-                entry['image_url'] = extract_image_from_entry(entry)
-                to_process.append(entry)
+                queued_item = {
+                    "id": entry_id,
+                    "title": entry_title or "No Title",
+                    "link": raw_link,
+                    "clean_link": clean_link,
+                    "summary": entry.get("summary", entry.get("description", "")),
+                    "published": entry.get("published", entry.get("updated", "")),
+                    "image_url": extract_image_from_entry(entry),
+                    "first_seen_ts": now_ts,
+                    "stage1_passed": False
+                }
+                current_queue.append(queued_item)
+                pending_ids.add(entry_id)
+                if clean_link:
+                    pending_links.add(clean_link)
+                newly_queued_count += 1
 
-        if not to_process:
-            print(f"--- No new candidate articles for {pipeline['name']} ---", flush=True)
+        if not current_queue:
+            pending_queues[archive_key] = []
+            print(f"--- No new or buffered articles for {pipeline['name']} ---", flush=True)
             continue
 
-        print(f"--- Processing {len(to_process)} articles for {pipeline['name']} ---", flush=True)
+        to_process, deferred = select_pending_batch(
+            current_queue, batch_size, min_batch, max_wait_seconds, now_ts
+        )
+
+        if not to_process:
+            pending_queues[archive_key] = deferred
+            oldest_age_mins = int((now_ts - deferred[0].get("first_seen_ts", now_ts)) / 60)
+            max_wait_mins = int(max_wait_seconds / 60)
+            print(
+                f"--- [Buffered] {pipeline['name']}: {len(deferred)}/{min(min_batch, batch_size)} queued "
+                f"(+{newly_queued_count} new), oldest {oldest_age_mins} min / {max_wait_mins} min max. Waiting. ---",
+                flush=True
+            )
+            continue
+
+        print(
+            f"--- [Flushing] {pipeline['name']}: processing {len(to_process)} articles "
+            f"({len(deferred)} fresh tail deferred, +{newly_queued_count} newly ingested) ---",
+            flush=True
+        )
 
         interests_text = load_text(pipeline["criteria_file"])
-        batch_size = pipeline.get("batch_size", BATCH_SIZE)
-        min_score = pipeline.get("min_score", 6)
+        remaining_pending = list(deferred)
         passed_stage1 = []
 
         if pipeline.get("requires_stage1", False):
-            total_s1_batches = math.ceil(len(to_process) / batch_size)
-            for i in range(0, len(to_process), batch_size):
-                batch = to_process[i:i+batch_size]
+            needs_stage1 = [art for art in to_process if not art.get("stage1_passed")]
+            already_passed = [art for art in to_process if art.get("stage1_passed")]
+            passed_stage1.extend(already_passed)
+
+            total_s1_batches = math.ceil(len(needs_stage1) / batch_size) if needs_stage1 else 0
+            for i in range(0, len(needs_stage1), batch_size):
+                batch = needs_stage1[i:i+batch_size]
                 batch_number = (i // batch_size) + 1
 
                 prompt = BROAD_PROMPT_TEMPLATE.format(
-                    batch_len=len(batch), 
+                    batch_len=len(batch),
                     broad_interests_text=broad_interests_text
                 )
 
@@ -1079,6 +1196,7 @@ def main():
                         art_id = str(art.get('id', art.get('clean_link', art.get('link'))))
 
                         if eval_result.matches_broad_interest:
+                            art['stage1_passed'] = True
                             passed_stage1.append(art)
                             print(f"  -> [S1 PASS] {art_title} | {eval_result.reason}", flush=True)
                         else:
@@ -1090,18 +1208,21 @@ def main():
                                 archive_set[art_title] = now_ts
                     print(f"[Stage 1 - Batch {batch_number}/{total_s1_batches}] Complete via {used_model}.", flush=True)
                 else:
-                    print(f"[Stage 1 - Batch {batch_number}/{total_s1_batches}] FAILED. Retrying next run.", flush=True)
+                    print(f"[Stage 1 - Batch {batch_number}/{total_s1_batches}] FAILED. Re-queueing for next run.", flush=True)
+                    remaining_pending.extend(batch)
         else:
             passed_stage1 = to_process
-            for art in passed_stage1:
-                link = art.get('clean_link') or art.get('link', '')
-                if 'cached_full_text' not in art:
-                    text, page_img = fetch_article_details(link) if link else ("", "")
-                    art['cached_full_text'] = text
-                    if page_img and not art.get('image_url'):
-                        art['image_url'] = page_img
+
+        for art in passed_stage1:
+            link = art.get('clean_link') or art.get('link', '')
+            if 'cached_full_text' not in art:
+                text, page_img = fetch_article_details(link) if link else ("", "")
+                art['cached_full_text'] = text
+                if page_img and not art.get('image_url'):
+                    art['image_url'] = page_img
 
         if not passed_stage1:
+            pending_queues[archive_key] = remaining_pending
             print(f"--- All candidate articles rejected in Stage 1 for {pipeline['name']} ---", flush=True)
             continue
 
@@ -1111,7 +1232,7 @@ def main():
             batch_number = (i // batch_size) + 1
 
             prompt = pipeline["template"].format(
-                batch_len=len(batch), 
+                batch_len=len(batch),
                 interests_text=interests_text
             )
 
@@ -1148,7 +1269,7 @@ def main():
                     if is_interesting:
                         included_count += 1
                         new_articles_per_feed[target_feed_id] += 1
-                        
+
                         final_image_url = art.get('image_url') or extract_image_from_entry(art)
                         if not final_image_url and (art.get('clean_link') or art.get('link')):
                             _, scraped_img = fetch_article_details(art.get('clean_link') or art.get('link'))
@@ -1160,11 +1281,15 @@ def main():
                             'link': art.get('clean_link') or art.get('link', ''),
                             'description': art.get('summary', art.get('description', '')),
                             'published': art.get('published', art.get('updated', '')),
-                            'image_url': final_image_url
+                            'image_url': final_image_url,
+                            'thumbnail_checked': True
                         })
                 print(f"[Stage 2 - Batch {batch_number}/{total_s2_batches}] Complete via {used_model}. Accepted {included_count}/{len(batch)}.", flush=True)
             else:
-                print(f"[Stage 2 - Batch {batch_number}/{total_s2_batches}] FAILED. Articles will retry next run.", flush=True)
+                print(f"[Stage 2 - Batch {batch_number}/{total_s2_batches}] FAILED. Re-queueing for next run.", flush=True)
+                remaining_pending.extend(batch)
+
+        pending_queues[archive_key] = remaining_pending
 
     # =========================================================================
     # SORTING, CONDITIONAL DEDUPLICATION & PRUNING
@@ -1208,6 +1333,7 @@ def main():
 
     save_and_prune_archive(ARCHIVE_FILE, archive_data)
     save_json(PROXY_DB_FILE, proxy_db)
+    save_pending_queues(PENDING_QUEUE_FILE, pending_queues)
 
     # =========================================================================
     # RSS GENERATION
@@ -1217,7 +1343,7 @@ def main():
     for feed_id, meta in OUTPUT_FEEDS.items():
         feed_data = proxy_db.get(feed_id, {})
         output_filename = meta["output_file"]
-        
+
         fg = FeedGenerator()
         # Enable Media RSS Extension for FreshRSS/SimplePie compatibility
         try:
