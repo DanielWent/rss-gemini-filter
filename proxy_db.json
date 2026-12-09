@@ -3414,6 +3414,14 @@
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cqn708ek34veo#0",
+        "title": "Scottish film shot in 19 days set to open Glasgow Film Festival",
+        "link": "https://www.bbc.co.uk/news/articles/cqn708ek34veo?at_medium=RSS&at_campaign=rss",
+        "description": "Black comedy thriller Salvation follows an aspiring life-coach who goes to extreme measures to pay off his debts.",
+        "published": "Wed, 09 Dec 2026 06:03:04 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/803a/live/14e95eb0-f22b-11f1-9783-c7064e7ae82a.png"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cq808kxkzg10o#0",
         "title": "A true crime enthusiast has spent years detailing Scotland's unsolved killings \u2013 is there one near you?",
         "link": "https://www.bbc.co.uk/news/articles/cq808kxkzg10o?at_medium=RSS&at_campaign=rss",
@@ -3822,7 +3830,7 @@
         "image_url": "https://i2-prod.glasgowlive.co.uk/news/glasgow-news/article34187605.ece/ALTERNATES/s98/0_JasleenK2026-eoincarey_0129JPG.jpg"
       }
     ],
-    "image_url": "https://runabc.co.uk/images/site/runabc-Scotland.png"
+    "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif"
   },
   "glasgow_live_ai_filtered": {
     "title": "Glasgow Live",
