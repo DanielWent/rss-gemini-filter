@@ -2,8 +2,8 @@ name: AI RSS Filter
 
 on:
   schedule:
-    # Runs every 30 minutes
-    - cron: '3 * * * *'
+    # Runs every 30 minutes (at :03 and :33 past the hour to avoid top-of-hour queue spikes)
+    - cron: '3,33 * * * *'
   workflow_dispatch:
   repository_dispatch:
     types: [rss_filter_trigger]
@@ -13,10 +13,10 @@ permissions:
   pages: write
   id-token: write
 
-# If a new trigger arrives while Python is still processing, cancel the older run
+# Queue overlapping triggers rather than killing a run before it commits JSON state files
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   filter:
@@ -45,7 +45,7 @@ jobs:
       - name: Commit Database Updates
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "chore: update archive and proxy databases [skip ci]"
+          commit_message: "chore: update archive, pending queue, and proxy databases [skip ci]"
           file_pattern: "*.json"
 
       - name: Upload Pages Artifact
