@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cr8943k4890lo#4",
+        "title": "Elephant grave offers rare glimpse into life of early humans",
+        "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+        "description": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+        "published": "Wed, 09 Dec 2026 16:15:16 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd5d/live/cc6fdcb0-f3d6-11f1-b3ea-7d6e4c523b25.png"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o#4",
         "title": "Anthropic restricts new Claude AI models over hacking fears",
         "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
@@ -3414,6 +3422,14 @@
     "output_file": "Glasgow_Newsletter_Candidates.xml",
     "articles": [
       {
+        "id": "https://news.stv.tv/?p=541950",
+        "title": "Glasgow staff at Student Loans Company back strike action over plans to outsource jobs",
+        "link": "https://news.stv.tv/west-central/glasgow-staff-at-student-loans-company-back-strike-action-over-plans-to-outsource-jobs",
+        "description": "Strike action will take place across five days in December after union members voted overwhelming to walk out",
+        "published": "Wed, 09 Dec 2026 16:33:58 +0000",
+        "image_url": "https://news.stv.tv/wp-content/uploads/2026/12/1ca9683cfd9154e1cdba9c387c198307-1796832467-1280x720.jpeg"
+      },
+      {
         "id": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgows-egyptian-halls-seen-again-35033395",
         "title": "Glasgow's Egyptian Halls will be seen again after years hidden away behind scaffolding",
         "link": "https://www.glasgowlive.co.uk/news/glasgow-news/glasgows-egyptian-halls-seen-again-35033395",
@@ -3582,14 +3598,6 @@
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff41/live/eab9ce20-f2f9-11f1-b2f5-7586a7efd2e4.jpg"
       },
       {
-        "id": "https://www.bbc.co.uk/news/articles/c6q8lww49w8vo#0",
-        "title": "Student loans staff to strike over plans to outsource jobs to tech giant Capgemini",
-        "link": "https://www.bbc.co.uk/news/articles/c6q8lww49w8vo?at_medium=RSS&at_campaign=rss",
-        "description": "The PCS union says 140 posts are at risk at the UK government-owned Student Loans Company.",
-        "published": "Tue, 08 Dec 2026 23:00:25 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4429/live/627ccde0-f322-11f1-b94d-ad6c8e568ee6.jpg"
-      },
-      {
         "id": "9492648",
         "title": "The Hibs Hampden hoodoo that Rangers must overcome as lessons to be learned from successive disasters",
         "link": "https://www.glasgowworld.com/sport/football/rangers/the-hibs-hampden-hoodoo-that-rangers-must-overcome-as-lessons-to-be-learned-from-successive-disasters-9492648",
@@ -3676,14 +3684,6 @@
         "description": "The Art School previously said it will cost about \u00a3265 million to reinstate the historic building \u2013 leaving a significant funding gap.",
         "published": "Tue, 8 Dec 2026 14:39:48 +0000",
         "image_url": "https://i2-prod.glasgowlive.co.uk/incoming/article34333139.ece/ALTERNATES/s98/0_JS156016570.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo#0",
-        "title": "TRNSMT organisers axe Scotland's biggest music festival",
-        "link": "https://www.bbc.co.uk/news/articles/c9vg2zxj3l3vo?at_medium=RSS&at_campaign=rss",
-        "description": "DF Concerts confirmed the news following weeks of speculation over the future of the Glasgow Green event.",
-        "published": "Tue, 08 Dec 2026 14:34:49 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75ea/live/b78e35a0-f311-11f1-88b9-059a8c8889e3.jpg"
       },
       {
         "id": "https://www.glasgowlive.co.uk/news/glasgow-news/ex-glasgow-gangster-stabbed-17-35026583",
