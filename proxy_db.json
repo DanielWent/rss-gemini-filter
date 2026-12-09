@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/c623j28p8zlko#1",
+        "title": "AI revision adverts aimed at students banned after making misleading claims",
+        "link": "https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss",
+        "description": "The watchdog says it has banned social media posts promoting AI revision tools that were found to be misleading.",
+        "published": "Wed, 09 Dec 2026 01:11:36 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13ea/live/f3c9bc30-f300-11f1-b77b-4144a083dc41.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o#1",
         "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
         "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "Google spooked investors so badly that its stock hit a six-month low, after it revealed its AI search summaries were affecting ad revenue.",
         "published": "Thu, 29 Oct 2026 22:17:52 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3304/live/1c4d6e00-d3d4-11f1-b441-2b33b063138f.jpg"
-      },
-      {
-        "id": "1793229312643755",
-        "title": "Building boom puts 300,000 people in the path of potential Himalayan disasters",
-        "link": "https://www.bbc.co.uk/news/articles/c574pj3zljvjo?at_medium=RSS&at_campaign=rss",
-        "description": "The construction of tourism facilities, housing, and infrastructure has surged in parts of Nepal and India's Uttarakhand.",
-        "published": "Thu, 29 Oct 2026 00:11:59 +0100",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fa1/live/e95162f0-cdf6-11f1-9a39-31b474234113.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
