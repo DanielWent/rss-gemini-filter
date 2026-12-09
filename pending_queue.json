@@ -23,9 +23,70 @@
       "first_seen_ts": 1796856926.4216475,
       "stage1_passed": false,
       "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go#1",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "published": "2026-12-09T23:14:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e8/live/76fd2e60-f424-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1796858731.81057,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o#2",
+      "title": "Can \u00a326,000 buy you a decent job in China? This family thought so",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
+      "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "published": "2026-12-09T23:05:22+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg",
+      "first_seen_ts": 1796858731.81057,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo#8",
+      "title": "'You cannot handle the heat' - Hearn & White clash",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo",
+      "summary": "Eddie Hearn and Dana White finally come face-to-face over a video call as their increasingly personal rivalry takes another twist during Tyson Fury and Anthony Joshua's fight week.",
+      "published": "2026-12-09T23:00:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5f9/live/efd14970-f41f-11f1-b8bd-d3908260e3b1.jpg",
+      "first_seen_ts": 1796858731.81057,
+      "stage1_passed": false,
+      "scrape_attempts": 0
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1796858510928681",
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "published": "2026-12-09T23:14:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e8/live/76fd2e60-f424-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1796858731.81057,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796858510928679",
+      "title": "'You cannot handle the heat' - Hearn & White clash",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/c6n83p371xemo",
+      "summary": "Eddie Hearn and Dana White finally come face-to-face over a video call as their increasingly personal rivalry takes another twist during Tyson Fury and Anthony Joshua's fight week.",
+      "published": "2026-12-09T23:00:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5f9/live/efd14970-f41f-11f1-b8bd-d3908260e3b1.jpg",
+      "first_seen_ts": 1796858731.81057,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
