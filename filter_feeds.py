@@ -359,13 +359,13 @@ OUTPUT_FEEDS = {
     }
 }
 
-FRESHRSS_STRICT_URL = os.environ.get(
-    "FRESHRSS_STRICT_URL",
-    "https://lincoln149.alwaysdata.net/freshrss/api/query.php?user=lincoln149&t=3yPwwxjIWkQrUzb9j75NA3&f=rss"
+FRESHRSS_STRICT_URL = (
+    (os.environ.get("FRESHRSS_STRICT_URL") or "").strip()
+    or "https://lincoln149.alwaysdata.net/freshrss/api/query.php?user=lincoln149&t=3yPwwxjIWkQrUzb9j75NA3&f=rss"
 )
-FRESHRSS_RUNNING_URL = os.environ.get(
-    "FRESHRSS_RUNNING_URL",
-    "https://lincoln149.alwaysdata.net/freshrss/api/query.php?user=lincoln149&t=6TrLU045QITQgoovjyIbJW&f=rss"
+FRESHRSS_RUNNING_URL = (
+    (os.environ.get("FRESHRSS_RUNNING_URL") or "").strip()
+    or "https://lincoln149.alwaysdata.net/freshrss/api/query.php?user=lincoln149&t=6TrLU045QITQgoovjyIbJW&f=rss"
 )
 
 PIPELINES = [
@@ -966,6 +966,11 @@ def fetch_rss_feed(url: str, feed_health: dict):
     records health metrics, detects permanent redirects, and warns on malformed feeds.
     Returns (parsed_feed_or_None, status_str).
     """
+    url = (url or "").strip()
+    if not url:
+        print("  [Feed Error] Skipping empty feed URL.", flush=True)
+        return None, "error"
+
     meta = feed_health.setdefault(url, {
         "etag": None,
         "last_modified": None,
@@ -981,10 +986,10 @@ def fetch_rss_feed(url: str, feed_health: dict):
     if meta.get("last_modified"):
         headers["If-Modified-Since"] = meta["last_modified"]
 
-    req = urllib.request.Request(url, headers=headers)
     now_iso = datetime.now(timezone.utc).isoformat()
 
     try:
+        req = urllib.request.Request(url, headers=headers)
         with urllib.request.urlopen(req, timeout=15) as response:
             final_url = response.geturl()
             if final_url and clean_article_url(final_url) != clean_article_url(url):
@@ -1066,6 +1071,7 @@ def fetch_article_details(url: str) -> tuple[str, str, str]:
     and extracts OpenGraph/Twitter thumbnail.
     Returns (text, page_image, status) where status is 'ok', 'transient_error', or 'permanent_error'.
     """
+    url = (url or "").strip()
     if not url:
         return "", "", "permanent_error"
     if url in scraped_url_cache:
@@ -1448,7 +1454,6 @@ def run_grouped_deduplication(
 
     for grp in result.duplicate_groups:
         valid_tokens = [t for t in grp.duplicate_ids if t in token_map]
-        # Deduplicate token list while preserving order
         valid_tokens = list(dict.fromkeys(valid_tokens))
         if len(valid_tokens) < 2:
             continue
@@ -1460,11 +1465,9 @@ def run_grouped_deduplication(
             continue
 
         if locked_tokens:
-            # At least one article is already published to FreshRSS (or in BBC reference): drop all new duplicates
             winner_token = locked_tokens[0]
             losers = unlocked_tokens
         else:
-            # All items are newly discovered in this run: choose winner deterministically
             surviving_pool = [t for t in valid_tokens if t not in dropped_tokens]
             if len(surviving_pool) < 2:
                 continue
