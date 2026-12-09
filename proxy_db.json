@@ -5,6 +5,14 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o#4",
+        "title": "Anthropic restricts new Claude AI models over hacking fears",
+        "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+        "description": "On Tuesday, Microsoft President Brad Smith said the world is on \"borrowed time\", as he called for global action to address AI's risks.",
+        "published": "Wed, 09 Dec 2026 01:28:15 GMT",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg"
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/c623j28p8zlko#1",
         "title": "AI revision adverts aimed at students banned after making misleading claims",
         "link": "https://www.bbc.co.uk/news/articles/c623j28p8zlko?at_medium=RSS&at_campaign=rss",
@@ -795,14 +803,6 @@
         "description": "His career on stages and screens spanned seven decades but came to be defined by his roles on some of the most popular sci-fi franchises in history.",
         "published": "Fri, 30 Oct 2026 03:54:39 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85f7/live/793dcad0-d3ff-11f1-b497-e5f21e10c3e0.jpg"
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cm9qzdqpxy48o#1",
-        "title": "Google value plunges by $500bn as AI fears rattle Wall Street",
-        "link": "https://www.bbc.co.uk/news/articles/cm9qzdqpxy48o?at_medium=RSS&at_campaign=rss",
-        "description": "Google spooked investors so badly that its stock hit a six-month low, after it revealed its AI search summaries were affecting ad revenue.",
-        "published": "Thu, 29 Oct 2026 22:17:52 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3304/live/1c4d6e00-d3d4-11f1-b441-2b33b063138f.jpg"
       }
     ],
     "image_url": "https://news.bbcimg.co.uk/nol/shared/img/bbc_news_120x60.gif",
