@@ -59,6 +59,18 @@
       "first_seen_ts": 1796858731.81057,
       "stage1_passed": false,
       "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o#8",
+      "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o",
+      "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
+      "published": "2026-12-09T23:24:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg",
+      "first_seen_ts": 1796860529.5450957,
+      "stage1_passed": false,
+      "scrape_attempts": 0
     }
   ],
   "strict": [
@@ -83,6 +95,30 @@
       "published": "2026-12-09T23:00:53+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5f9/live/efd14970-f41f-11f1-b8bd-d3908260e3b1.jpg",
       "first_seen_ts": 1796858731.81057,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796859911447541",
+      "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o",
+      "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
+      "published": "2026-12-09T23:24:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg",
+      "first_seen_ts": 1796860529.5450957,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796859911447539",
+      "title": "Can \u00a326,000 buy you a decent job in China? This family thought so",
+      "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o",
+      "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "published": "2026-12-09T23:05:22+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfbc/live/111c0fa0-f3c3-11f1-aa6d-cfaee771ca81.jpg",
+      "first_seen_ts": 1796860529.5450957,
       "stage1_passed": true,
       "scrape_attempts": 0
     }
