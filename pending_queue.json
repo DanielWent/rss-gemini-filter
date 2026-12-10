@@ -1,30 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c5m2lppz194no#2",
-      "title": "GCHQ reveals code-cracking challenge in this year's Christmas card",
-      "link": "https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c5m2lppz194no",
-      "summary": "Jumbled Christmas lyrics feature in this year's list of famously tricky puzzles released by the intelligence agency.",
-      "published": "2026-12-10T01:33:05+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3f9/live/fd5353c0-f3db-11f1-b3ea-7d6e4c523b25.jpg",
-      "first_seen_ts": 1796867733.1705105,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo#2",
-      "title": "Is it safe for teens to lift weights? What the evidence says",
-      "link": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c9772jz3rr1lo",
-      "summary": "A look at why gyms impose restrictions on under 16s - and whether the rules are justified.",
-      "published": "2026-12-10T01:27:35+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0153/live/c1141b50-f3fa-11f1-a443-271e54337b63.jpg",
-      "first_seen_ts": 1796867733.1705105,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    }
-  ],
+  "lenient": [],
   "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
