@@ -1,54 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro#4",
-      "title": "Mamdani apologised for response to subway attack, community leaders say",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro",
-      "summary": "The New York mayor said he reacted late to the fatal beating of a Chinese chef, according to those who met him.",
-      "published": "2026-12-10T10:27:49+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b619/live/66e486c0-f480-11f1-8195-9b194497d3ab.jpg",
-      "first_seen_ts": 1796900133.9643316,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro#8",
-      "title": "Boos turn to cheers for Cummins before NZ dig in",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro",
-      "summary": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
-      "published": "2026-12-10T10:30:37+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a3a/live/97b13b20-f47d-11f1-a11e-7d1d67700488.jpg",
-      "first_seen_ts": 1796900133.9643316,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o#1",
-      "title": "Eritrean nationals blocked from visiting UK",
-      "link": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o",
-      "summary": "The Home Office said the \u201cunprecedented response\u201d was as a result of the Eritrean government\u2019s refusal to take back criminals and failed asylum seekers.",
-      "published": "2026-12-10T11:23:56+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png",
-      "first_seen_ts": 1796901930.8228538,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#1",
-      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
-      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
-      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
-      "published": "2026-12-10T10:55:51+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg",
-      "first_seen_ts": 1796901930.8228538,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o#4",
       "title": "Auschwitz survivor Ginette Kolinka dies aged 101",
       "link": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss",
@@ -57,19 +9,31 @@
       "published": "2026-12-10T11:11:34+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdcc/live/b5e7f700-f482-11f1-aca7-67635249aad1.jpg",
       "first_seen_ts": 1796901930.8228538,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0
     },
     {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o#8",
-      "title": "Bristol City sack Skubala after Derby defeat",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o",
-      "summary": "Bristol City sack manager Michael Skubala after a run of just one win in 12 games.",
-      "published": "2026-12-10T10:35:53+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c55/live/3d4094f0-dae3-11f1-88f9-d3c2139f8619.jpg",
-      "first_seen_ts": 1796901930.8228538,
-      "stage1_passed": false,
+      "id": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o#1",
+      "title": "ChatGPT spots man is having stroke in chat about tech support",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
+      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
+      "published": "2026-12-10T11:32:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
+      "first_seen_ts": 1796903728.0065122,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o#4",
+      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
+      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
+      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
+      "published": "2026-12-10T11:25:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg",
+      "first_seen_ts": 1796903728.0065122,
+      "stage1_passed": true,
       "scrape_attempts": 0
     }
   ],
@@ -79,42 +43,6 @@
   "glasgow_live": [],
   "glasgow_world": [
     {
-      "id": "9493787",
-      "title": "The Greek beach escapes drawing a surge in British bookings",
-      "link": "https://www.glasgowworld.com/news/greece-lefkada-preveza-zakynthos-beach-holidays-opodo-9493787",
-      "clean_link": "https://www.glasgowworld.com/news/greece-lefkada-preveza-zakynthos-beach-holidays-opodo-9493787",
-      "summary": "<p>  Bookings to Preveza-Lefkada rose 165% in eDreams ODIGEO\u2019s figures, with Zakynthos also drawing more British travellers.  </p>",
-      "published": "2026-12-10T08:25:38+00:00",
-      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOmNjZWFlOWIyLWJiZGQtNGEzZC1iOGM3LTMwNWZlZWVlYTFkYjozZTQwMTIxOC1jNzJmLTRkY2ItYWZkNi01MWRlMjIwMzBmNjA=.jpg?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1796891139.8794684,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "9496409",
-      "title": "The \u00a3599 TCL television that doubles as a picture frame (cloned)",
-      "link": "https://www.glasgowworld.com/news/tcl-a400m-a400u-art-tv-richer-sounds-christmas-9497061",
-      "clean_link": "https://www.glasgowworld.com/news/tcl-a400m-a400u-art-tv-richer-sounds-christmas-9497061",
-      "summary": "<p>  Richer Sounds has two 55-inch TCL art TVs at different prices, with picture modes designed for the hours between films and football.  </p>",
-      "published": "2026-12-10T08:06:08+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/11/27/15/18/17_a400-pro_lifestyle-2.jpeg?width=1200&auto=webp&trim=250%2C7%2C288%2C0",
-      "first_seen_ts": 1796891139.8794684,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "9497119",
-      "title": "Tembo\u2019s HomeSaver cash ISA hits 7 per cent",
-      "link": "https://www.glasgowworld.com/must-read/tembos-homesaver-cash-isa-hits-7-per-cent-9497119",
-      "clean_link": "https://www.glasgowworld.com/must-read/tembos-homesaver-cash-isa-hits-7-per-cent-9497119",
-      "summary": "<p>Savers can once again earn a 7 per cent cash ISA after Tembo, the mortgage and savings platform on a mission to make home happen, boosted its HomeSaver Cash ISA to 7 per cent AER.  </p>",
-      "published": "2026-12-10T08:44:25+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/8/32/Tembo-raises-its-HomeSaver-cash-ISA-to-7-per-cent-AER.png?width=1200&auto=webp&trim=0%2C70%2C0%2C144",
-      "first_seen_ts": 1796892936.62052,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
       "id": "9497034",
       "title": "University of Strathclyde campus reopened after possible laboratory hazard report",
       "link": "https://www.glasgowworld.com/news/university-of-strathclyde-campus-reopens-after-laboratory-hazard-alert-9497096",
@@ -123,7 +51,7 @@
       "published": "2026-12-10T08:42:40+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/7/54/MixCollage-10-Dec-2026-07-42-AM-5641.jpg?width=1200&auto=webp&trim=0%2C251%2C4%2C106",
       "first_seen_ts": 1796892936.62052,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0
     },
     {
@@ -135,36 +63,11 @@
       "published": "2026-12-10T09:07:50+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/9/27/Img-1-1.jpg?width=1200&auto=webp&trim=0%2C90%2C0%2C332",
       "first_seen_ts": 1796894867.4951463,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "9497640",
-      "title": "Victor finds forever home in South Lanarkshire after Dogs Trust rescue",
-      "link": "https://www.glasgowworld.com/news/victor-dogs-trust-south-lanarkshire-9497640",
-      "clean_link": "https://www.glasgowworld.com/news/victor-dogs-trust-south-lanarkshire-9497640",
-      "summary": "<p>Victor, a nine-year-old Labrador crossbreed, has been adopted by Matthew Hooks and Anna Clark from Braehead, South Lanarkshire, after being rescued by the Dogs Trust from a stray dogs pound in Northern Ireland</p>",
-      "published": "2026-12-10T11:18:55+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/11/23/Matthew-with-Victor-enjoying-a-walk-adopted-from-Dogs-Trust-Glasgow.jpeg?width=1200&auto=webp&trim=75%2C10%2C1035%2C0",
-      "first_seen_ts": 1796901930.8228538,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    }
-  ],
-  "runabc_scotland": [
-    {
-      "id": "https://runabc.co.uk/nite-lite-run-dark-2027-supports-suicide-prevention-in-north-lanarkshire",
-      "title": "Shining A Light On An Important Cause",
-      "link": "https://runabc.co.uk/nite-lite-run-dark-2027-supports-suicide-prevention-in-north-lanarkshire",
-      "clean_link": "https://runabc.co.uk/nite-lite-run-dark-2027-supports-suicide-prevention-in-north-lanarkshire",
-      "summary": "<p><img alt=\"Nite Lite Run Dark 2027\" src=\"https://runabc.co.uk/images/2026/12/nite-lite-run-dark.jpg\" /></p>\n\t\t\t\t<p>An evening of illuminated trails and community running will help raise awareness of suicide prevention when Nite Lite Run Dark returns to Coatbridge in February 2027.</p>",
-      "published": "2026-12-10T07:55:00+00:00",
-      "image_url": "https://runabc.co.uk/images/2026/12/nite-lite-run-dark.jpg",
-      "first_seen_ts": 1796891139.8794684,
       "stage1_passed": true,
       "scrape_attempts": 0
     }
   ],
+  "runabc_scotland": [],
   "google": [],
   "google_sports": [],
   "dcrainmaker": [],
