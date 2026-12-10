@@ -11,58 +11,21 @@
       "first_seen_ts": 1796925328.90715,
       "stage1_passed": false,
       "scrape_attempts": 0
-    }
-  ],
-  "strict": [
-    {
-      "id": "1796921118047029",
-      "title": "Ex-All Black Ioane investigated over street fight video",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm20vy1en5jwo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm20vy1en5jwo",
-      "summary": "Former New Zealand international Akira Ioane is being investigated by his Japanese club after video emerged of him apparently involved in a street fight in Osaka.",
-      "published": "2026-12-10T16:19:03+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5ac/live/d84e9260-f4b2-11f1-adce-d13ac0b54061.jpg",
-      "first_seen_ts": 1796923533.627393,
-      "stage1_passed": true,
-      "scrape_attempts": 0
     },
     {
-      "id": "1796924111395343",
-      "title": "Former top official at Department of Education claims Paul Givan 'bullied him'",
-      "link": "https://www.bbc.co.uk/news/articles/cxnv4974dp8eo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cxnv4974dp8eo",
-      "summary": "The claims about Paul Givan come in a letter from Mark Browne to the chair and vice-chair of Stormont's Education Committee.",
-      "published": "2026-12-10T17:29:23+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a103/live/0acf2ff0-f4be-11f1-a177-cdd300155b36.png",
-      "first_seen_ts": 1796925328.90715,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796924111395342",
-      "title": "Pereira expects heavyweight title shot if he beats Pavlovich",
-      "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c920xyzkmpzeo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c920xyzkmpzeo",
-      "summary": "Alex Pereira says there is a \"plan already\" in place to award him another shot at the heavyweight title if he beats Sergei Pavlovich at UFC 335 on Saturday night.",
-      "published": "2026-12-10T17:11:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8697/live/1f637800-f48b-11f1-82ed-d7a9ea026b70.jpg",
-      "first_seen_ts": 1796925328.90715,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796924111395339",
-      "title": "\u00a312m lotto winner furious with mum after winning ticket thrown in the bin",
-      "link": "https://www.bbc.co.uk/news/articles/c6205yxw8n45o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6205yxw8n45o",
-      "summary": "Kath Main said her anger turned to a joy and, after a 180-day wait, the money arrived in her bank account.",
-      "published": "2026-12-10T15:07:22+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13b7/live/0ea7b130-f4a8-11f1-8195-9b194497d3ab.jpg",
-      "first_seen_ts": 1796925328.90715,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o#4",
+      "title": "Canada has been quietly building its own foreign spy service, Mark Carney says",
+      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o",
+      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies like the UK and the US.",
+      "published": "2026-12-10T18:01:01+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/127b/live/d3143f90-f4ba-11f1-adce-d13ac0b54061.jpg",
+      "first_seen_ts": 1796927139.9808123,
+      "stage1_passed": false,
       "scrape_attempts": 0
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
