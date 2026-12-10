@@ -61,6 +61,18 @@
       "scrape_attempts": 0
     },
     {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo#8",
+      "title": "England told to stay vigilant after armed robbery near hotel",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo",
+      "summary": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
+      "published": "2026-12-10T13:44:16+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a3c/live/0678b4a0-f49e-11f1-9cf6-916ee17e48f6.jpg",
+      "first_seen_ts": 1796910932.213433,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o#4",
       "title": "Auschwitz survivor Ginette Kolinka dies aged 101",
       "link": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss",
@@ -157,6 +169,18 @@
       "first_seen_ts": 1796909130.9974012,
       "stage1_passed": true,
       "scrape_attempts": 0
+    },
+    {
+      "id": "1796910608657583",
+      "title": "Beverley Knight to join Legally Blonde The Musical",
+      "link": "https://www.bbc.co.uk/news/articles/ckd71wv8jezwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckd71wv8jezwo",
+      "summary": "Beverley Knight is joining the cast of the musical at the London Coliseum in the role of Paulette.",
+      "published": "2026-12-10T12:22:03+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d69/live/cfe9b030-f491-11f1-8195-9b194497d3ab.jpg",
+      "first_seen_ts": 1796910932.213433,
+      "stage1_passed": true,
+      "scrape_attempts": 0
     }
   ],
   "grassroots_running": [],
@@ -184,6 +208,18 @@
       "published": "2026-12-10T13:12:22+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/11/cs-3edca031-3327-4a3e-86be-699c672e1c93.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1796909130.9974012,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "9497727",
+      "title": "How to get World Darts Championship official resale tickets amid Ally Pally warning",
+      "link": "https://www.glasgowworld.com/recommended/how-to-get-world-darts-championship-official-resale-tickets-amid-ally-pally-warning-9497727",
+      "clean_link": "https://www.glasgowworld.com/recommended/how-to-get-world-darts-championship-official-resale-tickets-amid-ally-pally-warning-9497727",
+      "summary": "<p>Ballot tickets have sold out, leaving official fan-to-fan resale, last-minute venue releases and hospitality packages as the safe routes </p>",
+      "published": "2026-12-10T13:25:05+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/07/10/55/GettyImages-2287758816-(1).jpeg?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
+      "first_seen_ts": 1796910932.213433,
       "stage1_passed": false,
       "scrape_attempts": 0
     }
