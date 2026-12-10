@@ -1,6 +1,42 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo#1",
+      "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
+      "link": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo",
+      "summary": "Experts reject Jessica Cunningham's claim that Belief Coding is \"science backed\".",
+      "published": "2026-12-10T00:54:07+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/126d/live/9d103f50-a84a-11f1-80f8-c33181935c5a.png",
+      "first_seen_ts": 1796865938.1649265,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do#2",
+      "title": "What can Germany's far-right AfD do with its new power in the east?",
+      "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
+      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+      "published": "2026-12-10T00:26:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg",
+      "first_seen_ts": 1796865938.1649265,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm75295er2d1o#2",
+      "title": "The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'",
+      "link": "https://www.bbc.co.uk/news/articles/cm75295er2d1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm75295er2d1o",
+      "summary": "New data on the number of people facing homelessness this Christmas leads Thursday's papers.",
+      "published": "2026-12-10T01:15:42+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4058/live/ee7fc890-f432-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1796865938.1649265,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go#1",
       "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
       "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
