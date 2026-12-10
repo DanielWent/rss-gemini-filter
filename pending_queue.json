@@ -35,6 +35,18 @@
       "first_seen_ts": 1796892936.62052,
       "stage1_passed": false,
       "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw24e9v691vyo#4",
+      "title": "Bowel mesh scandal patients in chronic pain still waiting for treatment",
+      "link": "https://www.bbc.co.uk/news/articles/cw24e9v691vyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw24e9v691vyo",
+      "summary": "Women affected by Tony Dixon's surgery say they are still waiting for treatment and justice.",
+      "published": "2026-12-10T06:30:12+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407d/live/96d280e0-f3ee-11f1-b8ff-c92a45682c89.png",
+      "first_seen_ts": 1796893964.5141594,
+      "stage1_passed": false,
+      "scrape_attempts": 0
     }
   ],
   "strict": [],
