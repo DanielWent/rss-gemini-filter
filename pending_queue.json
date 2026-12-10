@@ -1,90 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo#1",
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
-      "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-      "published": "2026-12-10T05:49:20+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
-      "first_seen_ts": 1796882132.0426009,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo#4",
-      "title": "Colombian president says his helicopter was targeted in fatal drone attack",
-      "link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmjwjg0w0d3jo",
-      "summary": "A woman was killed when a drone crashed into a house in what President Abelardo de la Espriella called a \"terrorist attack\".",
-      "published": "2026-12-10T06:07:39+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9633/live/056ed9d0-f45e-11f1-bb58-1d779548f79d.jpg",
-      "first_seen_ts": 1796885729.4982955,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo#4",
-      "title": "National Insurance numbers stolen in Hargreaves Lansdown cyber-attack",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo",
-      "summary": "Other personal information including names and dates of birth was compromised in the incident.",
-      "published": "2026-12-09T19:19:54+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg",
-      "first_seen_ts": 1796885729.4982955,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o#8",
-      "title": "Hill suspended by NFL for rest of season",
-      "link": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/american-football/articles/c9rkgpk1ky15o",
-      "summary": "Free agent Tyreek Hill is suspended by the NFL for the rest of the 2026 season, including the play-offs, for violating the league's personal conduct policy.",
-      "published": "2026-12-09T23:57:31+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42b4/live/870a02a0-f42a-11f1-b236-2981f2c9ec77.jpg",
-      "first_seen_ts": 1796885729.4982955,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o#8",
-      "title": "'I don't want to be like Littler' - meet darts' latest teenage prodigy",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/c9e85p3g06e2o",
-      "summary": "Teenage sensation Archie Self is preparing for his World Darts Championship debut and - despite comparisons with Luke Littler - is determined to forge his own path.",
-      "published": "2026-12-10T06:10:49+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28a4/live/87aa96c0-f3da-11f1-b3ea-7d6e4c523b25.jpg",
-      "first_seen_ts": 1796885729.4982955,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o#4",
-      "title": "'I thought I was going to drown': Factory worker's ordeal in pit of cheese waste",
-      "link": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o",
-      "summary": "Ian McLatchie spent 10 minutes submerged up to his chest in effluent at a dairy plant in Scotland.",
-      "published": "2026-12-10T06:13:37+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa38/live/d7975450-e36f-11f1-a094-5fdc692f3e33.jpg",
-      "first_seen_ts": 1796887534.244585,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go#4",
-      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
-      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
-      "published": "2026-12-10T06:56:45+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/523a/live/b4d8de80-f462-11f1-a11e-7d1d67700488.jpg",
-      "first_seen_ts": 1796887534.244585,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1796886611512088",
@@ -95,6 +10,30 @@
       "published": "2026-12-10T06:09:51+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e4c/live/e709fbf0-f3fe-11f1-a443-271e54337b63.jpg",
       "first_seen_ts": 1796887534.244585,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796888120476462",
+      "title": "Hibs seek SFA clarification over ref calls - gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgyprgglno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm3vgyprgglno",
+      "summary": "Hibs seek explanations over referee calls in loss to Rangers.",
+      "published": "2026-12-10T07:31:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cffb/live/476cb2a0-f46b-11f1-8195-9b194497d3ab.png",
+      "first_seen_ts": 1796889331.965776,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796888120476461",
+      "title": "Taylor honoured with Lifetime Achievement award",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cjvg205dn5e2o",
+      "summary": "Former boxer Katie Taylor will be honoured with the Lifetime Achievement award at BBC Sports Personality of the Year 2026.",
+      "published": "2026-12-10T07:30:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/399e/live/3ec7c920-f469-11f1-8bf9-7390056e8750.jpg",
+      "first_seen_ts": 1796889331.965776,
       "stage1_passed": true,
       "scrape_attempts": 0
     }
