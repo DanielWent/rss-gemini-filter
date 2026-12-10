@@ -1,6 +1,54 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o#1",
+      "title": "TV presenter Eamonn Holmes dies aged 67",
+      "link": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o",
+      "summary": "Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.",
+      "published": "2026-12-10T15:50:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff4/live/ed80b2e0-9bb0-11f1-ae8a-8d57110c5ba6.jpg",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o#1",
+      "title": "Police investigating the drugging and sexual assault of 18 women in Scotland",
+      "link": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o",
+      "summary": "Three men have been arrested and charged in connection with organised drug-facilitated sexual assault (ODFSA) as part of the investigation.",
+      "published": "2026-12-10T15:17:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/311b/live/6f669ed0-f4aa-11f1-8a37-6ddfb44ce7fc.png",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o#1",
+      "title": "Burnham insists Man City records will show he acted 'in the right way'",
+      "link": "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o",
+      "summary": "The PM has promised to publish a full list of his meetings with the club when he was Greater Manchester mayor.",
+      "published": "2026-12-10T15:40:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cly5l45z54go#2",
+      "title": "Eamonn Holmes: The Belfast charmer who made broadcasting look effortless",
+      "link": "https://www.bbc.co.uk/news/articles/cly5l45z54go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cly5l45z54go",
+      "summary": "The veteran broadcaster was best known for his breakfast show presenting and stint on ITV's This Morning.",
+      "published": "2026-12-10T15:35:47+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d05/live/c9d60210-9c6d-11f1-827b-69a6492daae1.jpg",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o#4",
       "title": "Auschwitz survivor Ginette Kolinka dies aged 101",
       "link": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss",
@@ -229,6 +277,102 @@
       "first_seen_ts": 1796916333.7961442,
       "stage1_passed": true,
       "scrape_attempts": 0
+    },
+    {
+      "id": "1796918120891975",
+      "title": "TV presenter Eamonn Holmes dies aged 67",
+      "link": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o",
+      "summary": "Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.",
+      "published": "2026-12-10T15:50:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff4/live/ed80b2e0-9bb0-11f1-ae8a-8d57110c5ba6.jpg",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796918120891973",
+      "title": "Burnham insists Man City records will show he acted 'in the right way'",
+      "link": "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmx28v3er9x2o",
+      "summary": "The PM has promised to publish a full list of his meetings with the club when he was Greater Manchester mayor.",
+      "published": "2026-12-10T15:40:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796918120891972",
+      "title": "Eamonn Holmes: The Belfast charmer who made broadcasting look effortless",
+      "link": "https://www.bbc.co.uk/news/articles/cly5l45z54go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cly5l45z54go",
+      "summary": "The veteran broadcaster was best known for his breakfast show presenting and stint on ITV's This Morning.",
+      "published": "2026-12-10T15:35:47+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d05/live/c9d60210-9c6d-11f1-827b-69a6492daae1.jpg",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796918120891970",
+      "title": "Rees-Zammit ruled out but should be fit for Six Nations",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqe87kz0xdego?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cqe87kz0xdego",
+      "summary": "Wales wing Louis Rees-Zammit should be fit for the Six Nations but is unlikely to play for Bristol before then with a knee injury.",
+      "published": "2026-12-10T15:31:44+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ce71/live/efa3f9a0-f4a8-11f1-8a37-6ddfb44ce7fc.jpg",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796918120891969",
+      "title": "Alalshikh visits Derby in effort to revive takeover",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjdx1dl4zqgno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cjdx1dl4zqgno",
+      "summary": "Saudi Arabia government official Turki Alalshikh makes his first visit to Derby County to revive his attempt to buy the lowly Championship club.",
+      "published": "2026-12-10T15:19:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c8a/live/b4a058d0-f4a3-11f1-9cf6-916ee17e48f6.jpg",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796918120891968",
+      "title": "Police investigating the drugging and sexual assault of 18 women in Scotland",
+      "link": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crq5vp622qe6o",
+      "summary": "Three men have been arrested and charged in connection with organised drug-facilitated sexual assault (ODFSA) as part of the investigation.",
+      "published": "2026-12-10T15:17:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/311b/live/6f669ed0-f4aa-11f1-8a37-6ddfb44ce7fc.png",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796916608465589",
+      "title": "Doctor caught with indecent videos of underage girl fined",
+      "link": "https://www.bbc.co.uk/news/articles/c3j4rged59y7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3j4rged59y7o",
+      "summary": "A court is told Mohamed Yaghi, who worked in Galashiels, accepted his medical career was over.",
+      "published": "2026-12-10T15:11:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efcb/live/d56b6d70-f4a3-11f1-9cf6-916ee17e48f6.jpg",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796916608465587",
+      "title": "Solar energy firm fined after apprentice roof fall",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2lpykem2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqvg2lpykem2o",
+      "summary": "Ross Duffy, from Kilmarnock, requires 24-hour care as a result of the fall at a site near York.",
+      "published": "2026-12-10T15:04:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bee/live/0c40d870-f4aa-11f1-8a37-6ddfb44ce7fc.jpg",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": true,
+      "scrape_attempts": 0
     }
   ],
   "grassroots_running": [],
@@ -316,6 +460,42 @@
       "published": "2026-12-10T15:09:51+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/15/23/unnamed.jpg?width=1200&auto=webp&trim=0%2C1%2C3%2C0",
       "first_seen_ts": 1796916333.7961442,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "9498754",
+      "title": "Zebra skirt searches up 555 per cent",
+      "link": "https://www.glasgowworld.com/must-read/zebra-skirt-searches-up-555-per-cent-9498754",
+      "clean_link": "https://www.glasgowworld.com/must-read/zebra-skirt-searches-up-555-per-cent-9498754",
+      "summary": "<p>Analysis by EGO shows zebra skirt searches have grown exponentially - here\u2019s how to wear it this party season.</p>",
+      "published": "2026-12-10T15:53:44+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/15/01/shutterstock_2320384845.jpg?width=1200&auto=webp&trim=0%2C10%2C0%2C0",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "9498740",
+      "title": "Rangers fan, 26,  jailed for two years over Scottish Cup quarter final steward assault",
+      "link": "https://www.glasgowworld.com/news/man-who-knocked-scottish-cup-quarter-final-steward-unconscious-sentenced-to-two-years-in-jail-9498740",
+      "clean_link": "https://www.glasgowworld.com/news/man-who-knocked-scottish-cup-quarter-final-steward-unconscious-sentenced-to-two-years-in-jail-9498740",
+      "summary": "<p>Coughtrie left a steward seriously injured at the Scottish Cup Quarter Final between Rangers and Celtic at Ibrox in March.</p>",
+      "published": "2026-12-10T15:53:04+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/15/24/6f4eca2d-e5d5-4c11-8b78-1084e56757ec.jpeg?width=1200&auto=webp&trim=79%2C1%2C27%2C0",
+      "first_seen_ts": 1796918130.4497747,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "9498658",
+      "title": "Hers UK launches PMOS care",
+      "link": "https://www.glasgowworld.com/must-read/hers-uk-launches-pmos-care-9498658",
+      "clean_link": "https://www.glasgowworld.com/must-read/hers-uk-launches-pmos-care-9498658",
+      "summary": "<p>  Hers UK launches Polyendocrine Metabolic Ovarian Syndrome (PMOS) care, bringing personalised support to a long overlooked metabolic condition  </p>",
+      "published": "2026-12-10T15:33:25+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/15/45/26Q4_pmos_newsroom_656x656-3.jpg?width=1200&auto=webp&trim=22%2C3%2C199%2C0",
+      "first_seen_ts": 1796918130.4497747,
       "stage1_passed": false,
       "scrape_attempts": 0
     }
