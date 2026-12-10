@@ -1,51 +1,15 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o#4",
-      "title": "Auschwitz survivor Ginette Kolinka dies aged 101",
-      "link": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o",
-      "summary": "She devoted the later part of her life to educating younger generations about the Holocaust.",
-      "published": "2026-12-10T11:11:34+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdcc/live/b5e7f700-f482-11f1-aca7-67635249aad1.jpg",
-      "first_seen_ts": 1796901930.8228538,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o#1",
-      "title": "ChatGPT spots man is having stroke in chat about tech support",
-      "link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o",
-      "summary": "ChatGPT noticed jumbled words in his messages and urged him to seek medical attention.",
-      "published": "2026-12-10T11:32:50+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/42b9/live/4c941d10-f48c-11f1-8195-9b194497d3ab.jpg",
-      "first_seen_ts": 1796903728.0065122,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o#4",
-      "title": "Data of 1.7 million passengers stolen in Singapore Changi airport hack",
-      "link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmde1j27l2r8o",
-      "summary": "The airport is now warning passengers to be on alert for scam calls or emails.",
-      "published": "2026-12-10T11:25:53+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e63/live/2f511dc0-f48c-11f1-82ed-d7a9ea026b70.jpg",
-      "first_seen_ts": 1796903728.0065122,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#1",
-      "title": "2027 already predicted to be world's hottest on record, Met Office warns",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no",
-      "summary": "El Ni\u00f1o stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
-      "published": "2026-12-10T11:22:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2583/live/a9dacd80-f486-11f1-82ed-d7a9ea026b70.jpg",
-      "first_seen_ts": 1796905530.674018,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/c6y97r848515o#2",
+      "title": "How much crime is there on the New York City subway?",
+      "link": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6y97r848515o",
+      "summary": "The death of Liang Jie Cai, who was attacked at a subway station, has led to a renewed focus on crime in the city's transit system.",
+      "published": "2026-12-10T16:46:44+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb12/live/be3e51e0-f4b1-11f1-a11e-7d1d67700488.png",
+      "first_seen_ts": 1796925328.90715,
+      "stage1_passed": false,
       "scrape_attempts": 0
     }
   ],
@@ -59,6 +23,42 @@
       "published": "2026-12-10T16:19:03+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5ac/live/d84e9260-f4b2-11f1-adce-d13ac0b54061.jpg",
       "first_seen_ts": 1796923533.627393,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796924111395343",
+      "title": "Former top official at Department of Education claims Paul Givan 'bullied him'",
+      "link": "https://www.bbc.co.uk/news/articles/cxnv4974dp8eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cxnv4974dp8eo",
+      "summary": "The claims about Paul Givan come in a letter from Mark Browne to the chair and vice-chair of Stormont's Education Committee.",
+      "published": "2026-12-10T17:29:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a103/live/0acf2ff0-f4be-11f1-a177-cdd300155b36.png",
+      "first_seen_ts": 1796925328.90715,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796924111395342",
+      "title": "Pereira expects heavyweight title shot if he beats Pavlovich",
+      "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c920xyzkmpzeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c920xyzkmpzeo",
+      "summary": "Alex Pereira says there is a \"plan already\" in place to award him another shot at the heavyweight title if he beats Sergei Pavlovich at UFC 335 on Saturday night.",
+      "published": "2026-12-10T17:11:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8697/live/1f637800-f48b-11f1-82ed-d7a9ea026b70.jpg",
+      "first_seen_ts": 1796925328.90715,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796924111395339",
+      "title": "\u00a312m lotto winner furious with mum after winning ticket thrown in the bin",
+      "link": "https://www.bbc.co.uk/news/articles/c6205yxw8n45o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6205yxw8n45o",
+      "summary": "Kath Main said her anger turned to a joy and, after a 180-day wait, the money arrived in her bank account.",
+      "published": "2026-12-10T15:07:22+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13b7/live/0ea7b130-f4a8-11f1-8195-9b194497d3ab.jpg",
+      "first_seen_ts": 1796925328.90715,
       "stage1_passed": true,
       "scrape_attempts": 0
     }
