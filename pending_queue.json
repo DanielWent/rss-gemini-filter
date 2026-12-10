@@ -35,103 +35,121 @@
       "first_seen_ts": 1796928932.4586997,
       "stage1_passed": false,
       "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo#1",
+      "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
+      "summary": "Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his home town of Huddersfield.",
+      "published": "2026-12-10T19:57:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/844a/live/ee76d960-f4aa-11f1-adce-d13ac0b54061.jpg",
+      "first_seen_ts": 1796935137.3212895,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o#1",
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "published": "2026-12-10T19:23:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b3/live/efecbb40-f4d0-11f1-9160-45f9eb3457b6.jpg",
+      "first_seen_ts": 1796935137.3212895,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#2",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
+      "summary": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
+      "published": "2026-12-10T19:28:58+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg",
+      "first_seen_ts": 1796935137.3212895,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw143yg8x843o#4",
+      "title": "Construction jobs shielded as visa rules tightened further",
+      "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o",
+      "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
+      "published": "2026-12-10T19:49:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a6/live/83ee98f0-f4c6-11f1-9328-4b2948afd13d.png",
+      "first_seen_ts": 1796935137.3212895,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1796933117684263",
+      "title": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+      "link": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo",
+      "summary": "Simeon Barclay's The Ruin is an hour-long poem set around a night drive from his home town of Huddersfield.",
+      "published": "2026-12-10T19:57:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/844a/live/ee76d960-f4aa-11f1-adce-d13ac0b54061.jpg",
+      "first_seen_ts": 1796935137.3212895,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1796933117684261",
+      "title": "Construction jobs shielded as visa rules tightened further",
+      "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o",
+      "summary": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
+      "published": "2026-12-10T19:49:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6a6/live/83ee98f0-f4c6-11f1-9328-4b2948afd13d.png",
+      "first_seen_ts": 1796935137.3212895,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1796933117684260",
+      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko",
+      "summary": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
+      "published": "2026-12-10T19:28:58+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0ef/live/5d6d3eb0-f3a5-11f1-b64c-832f19e17473.jpg",
+      "first_seen_ts": 1796935137.3212895,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1796933117684258",
+      "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o",
+      "summary": "Nine people were still missing following the attack on Wednesday, local authorities said.",
+      "published": "2026-12-10T19:23:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3b3/live/efecbb40-f4d0-11f1-9160-45f9eb3457b6.jpg",
+      "first_seen_ts": 1796935137.3212895,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9498931",
-      "title": "Glasgow City Council unable to confirm next steps if staff reject new equal pay terms",
-      "link": "https://www.glasgowworld.com/news/glasgow-city-council-leader-pay-and-grading-scheme-9498931",
-      "clean_link": "https://www.glasgowworld.com/news/glasgow-city-council-leader-pay-and-grading-scheme-9498931",
-      "summary": "<p>  Council leader Ricky Bell refused to give an \"unequivocal guarantee\" that staff who do not voluntarily sign up to the new pay and grading scheme before April will not face action.  </p>",
-      "published": "2026-12-10T16:36:35+00:00",
-      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjIxZDAxNGYyLTcxZjItNDliZC04NTg0LWRkMjlkMTEwYmE3MToyMDU3M2EyMC1kMmY1LTQ2NzEtOTA4OS04NmUxYWI0YTliODA=.jpg?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1796923533.627393,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "9493720",
-      "title": "A romantic weekend for couples who never get a night to themselves",
-      "link": "https://www.glasgowworld.com/recommended/romantic-weekend-break-hilton-sale-dates-9493720",
-      "clean_link": "https://www.glasgowworld.com/recommended/romantic-weekend-break-hilton-sale-dates-9493720",
-      "summary": "<p>  A drink in Oxford\u2019s Morse Bar or a night out in Marylebone can give a rare weekend together a sense of occasion.  </p>",
-      "published": "2026-12-10T16:30:15+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/04/5/48/hilton-botree-london-lavo.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "first_seen_ts": 1796923533.627393,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
-  "google": [
-    {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "title": "Accurate, robust transcription for real-world audio",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "clean_link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-      "summary": "Text \"Introducing Gemini Transcribe Live 1 and Gemini Transcribe 1\" all over a light blue background with a person icon and the Gemini spark",
-      "published": "2026-12-10T17:00:00+00:00",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-.max-600x600.format-webp.webp",
-      "first_seen_ts": 1796923533.627393,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-      "title": "Hand off more to-dos with new connected apps in Gemini.",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
-      "clean_link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp\" />We\u2019ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c\u2026",
-      "published": "2026-12-10T17:00:00+00:00",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp",
-      "first_seen_ts": 1796923533.627393,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    }
-  ],
+  "google": [],
   "google_sports": [],
   "dcrainmaker": [],
-  "the5krunner": [
-    {
-      "id": "https://the5krunner.com/?p=150265",
-      "title": "Apple Watch heart rate can\u2019t pace 400m reps",
-      "link": "https://the5krunner.com/2026/12/10/apple-watch-heart-rate-reps/",
-      "clean_link": "https://the5krunner.com/2026/12/10/apple-watch-heart-rate-reps",
-      "summary": "<p><img alt=\"Apple Watch heart rate can&#8217;t pace 400m reps\" class=\"attachment-large size-large\" height=\"341\" src=\"https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/12/unnamed.png/w=512,h=341\" style=\"height: auto;\" width=\"512\" /></p>\n<p>The number on your wrist lags your legs by 20 seconds or more, so a short, fast interval is over before the beat catches the work. Read the stopwatch on the track and leave the pulse for afterwards.</p>\n<p>Read the full post at <a href=\"https://the5krunner.com/2026/12/10/apple-watch-heart-rate-reps/\">Apple Watch heart rate can&#8217;t pace 400m reps</a>. <a href=\"https://the5krunner.com\">the5krunner</a> is an independent endurance sports technology publication by tfk, with in-depth reviews of GPS watches, fitness trackers and cycling computers since 2010.</p>\n<p>If you use the5krunner professionally or find it valuable, please <a href=\"https://the5krunner.com/subscribe/\">support the site</a> (removes ads).</p>\n<p><a href=\"https://the5krunner.com/login/\">Supporter Login</a></p>\n<a href=\"https://the5krunner.com/rss-check-7h2k/\" rel=\"nofollow\"></a>",
-      "published": "2026-12-10T16:23:07+00:00",
-      "image_url": "https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/12/unnamed.png/w=512,h=341",
-      "first_seen_ts": 1796919931.6618357,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://the5krunner.com/?p=150218",
-      "title": "Huawei Watch Air goes on sale outside China on 16 December",
-      "link": "https://the5krunner.com/2026/12/10/quick-read-huawei-watch-air-global/",
-      "clean_link": "https://the5krunner.com/2026/12/10/quick-read-huawei-watch-air-global",
-      "summary": "<p><img alt=\"Huawei Watch Air goes on sale outside China on 16 December\" class=\"attachment-large size-large\" height=\"480\" src=\"https://the5krunner.com/wp-content/uploads/2026/12/huawei-watch-air-global-launch.png\" style=\"height: auto;\" width=\"378\" /></p>\n<p>A 27g titanium case and a one-number readiness score suit sleep and all-day wear. Divers and anyone wanting X-TAP sensing should stay with the earlier model.</p>\n<p>Read the full post at <a href=\"https://the5krunner.com/2026/12/10/quick-read-huawei-watch-air-global/\">Huawei Watch Air goes on sale outside China on 16 December</a>. <a href=\"https://the5krunner.com\">the5krunner</a> is an independent endurance sports technology publication by tfk, with in-depth reviews of GPS watches, fitness trackers and cycling computers since 2010.</p>\n<p>If you use the5krunner professionally or find it valuable, please <a href=\"https://the5krunner.com/subscribe/\">support the site</a> (removes ads).</p>\n<p><a href=\"https://the5krunner.com/login/\">Supporter Login</a></p>\n<a href=\"https://the5krunner.com/rss-check-7h2k/\" rel=\"nofollow\"></a>",
-      "published": "2026-12-10T16:10:24+00:00",
-      "image_url": "https://the5krunner.com/wp-content/uploads/2026/12/huawei-watch-air-global-launch.png",
-      "first_seen_ts": 1796919931.6618357,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://the5krunner.com/?p=149731",
-      "title": "Garmin Fitness Age can sit years below your real age",
-      "link": "https://the5krunner.com/2026/12/10/garmin-fitness-age-lower/",
-      "clean_link": "https://the5krunner.com/2026/12/10/garmin-fitness-age-lower",
-      "summary": "<p><img alt=\"Garmin Fitness Age can sit years below your real age\" class=\"attachment-large size-large\" height=\"370\" src=\"https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2025/11/9-fitness_age-desktop1.jpg/w=1110,h=370\" style=\"height: auto;\" width=\"1110\" /></p>\n<p>Resting heart rate, body mass and weeks of vigorous exercise move the number, so it shifts with a training block. The page shows what lowers it and why it can suddenly rise.</p>\n<p>Read the full post at <a href=\"https://the5krunner.com/2026/12/10/garmin-fitness-age-lower/\">Garmin Fitness Age can sit years below your real age</a>. <a href=\"https://the5krunner.com\">the5krunner</a> is an independent endurance sports technology publication by tfk, with in-depth reviews of GPS watches, fitness trackers and cycling computers since 2010.</p>\n<p>If you use the5krunner professionally or find it valuable, please <a href=\"https://the5krunner.com/subscribe/\">support the site</a> (removes ads).</p>\n<p><a href=\"https://the5krunner.com/login/\">Supporter Login</a></p>\n<a href=\"https://the5krunner.com/rss-check-7h2k/\" rel=\"nofollow\"></a>",
-      "published": "2026-12-10T14:15:00+00:00",
-      "image_url": "https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2025/11/9-fitness_age-desktop1.jpg/w=1110,h=370",
-      "first_seen_ts": 1796919931.6618357,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    }
-  ]
+  "the5krunner": []
 }

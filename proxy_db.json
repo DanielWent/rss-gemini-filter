@@ -921,6 +921,18 @@
     "description": "AI Filtered Google Blog Updates.",
     "articles": [
       {
+        "id": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
+        "title": "Hand off more to-dos with new connected apps in Gemini.",
+        "link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps",
+        "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp\" />We\u2019ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c\u2026",
+        "dedup_excerpt": "Hand off more to-dos with new connected apps in Gemini. We\u2019ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you can now delegate everyday to-dos all in one place. Rolling out today, you can connect new tools to Gemini across a variety of categories: - Productivity and work: Manage calend",
+        "published": "2026-12-10T17:00:00+00:00",
+        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Connected_Apps_social.max-600x600.format-webp.webp",
+        "substance_score": 6,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
         "title": "Bringing Nano Banana 3 to Google Flow",
         "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
