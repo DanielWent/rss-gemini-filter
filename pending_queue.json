@@ -1,78 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#1",
-      "title": "2027 already predicted to be world's hottest on record, Met Office warns",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no",
-      "summary": "El Ni\u00f1o stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
-      "published": "2026-12-10T11:22:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2583/live/a9dacd80-f486-11f1-82ed-d7a9ea026b70.jpg",
-      "first_seen_ts": 1796905530.674018,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c69vw2ek217do#4",
-      "title": "Strictly Come Dancing's Neil Jones to leave show after 11 series",
-      "link": "https://www.bbc.co.uk/news/articles/c69vw2ek217do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c69vw2ek217do",
-      "summary": "He is one of the show's longest-serving professional dancers and will bow out in this year's Christmas special.",
-      "published": "2026-12-10T11:35:03+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d32/live/282e83f0-f489-11f1-82ed-d7a9ea026b70.jpg",
-      "first_seen_ts": 1796905530.674018,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo#1",
-      "title": "Putin says conquest of east Ukraine 'inevitable' despite slow advance in war",
-      "link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo",
-      "summary": "In his annual marathon phone-in, Russia's leader vows to continue the war until victory.",
-      "published": "2026-12-10T12:25:53+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d746/live/8a5fd0d0-f48c-11f1-95e4-7551c3b45a6e.jpg",
-      "first_seen_ts": 1796907330.111979,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o#8",
-      "title": "Rizwan claims Pakistan police took phone against his will during England tour",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o",
-      "summary": "Pakistan cricketer Muhammad Rizwan claims a senior Pakistan police officer took his phone against his will at a London hotel after the Lord's Test against England in August.",
-      "published": "2026-12-10T06:14:18+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e590/live/8f78d910-ea49-11f1-b220-b9f21129b546.jpg",
-      "first_seen_ts": 1796907330.111979,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/sailing/articles/cqglr3xp4r5ko#8",
-      "title": "Ainslie to helm final GB America's Cup challenge",
-      "link": "https://www.bbc.co.uk/sport/sailing/articles/cqglr3xp4r5ko?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/sailing/articles/cqglr3xp4r5ko",
-      "summary": "Sir Ben Ainslie will make a final attempt to win a first America's Cup for Great Britain in 2027, announcing he will co-helm the boat of his GB1 team.",
-      "published": "2026-12-10T13:00:43+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7afd/live/9ea24300-f493-11f1-95e4-7551c3b45a6e.jpg",
-      "first_seen_ts": 1796909130.9974012,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo#8",
-      "title": "England told to stay vigilant after armed robbery near hotel",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo",
-      "summary": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
-      "published": "2026-12-10T13:44:16+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a3c/live/0678b4a0-f49e-11f1-9cf6-916ee17e48f6.jpg",
-      "first_seen_ts": 1796910932.213433,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o#4",
       "title": "Auschwitz survivor Ginette Kolinka dies aged 101",
       "link": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss",
@@ -107,18 +35,66 @@
       "first_seen_ts": 1796903728.0065122,
       "stage1_passed": true,
       "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no#1",
+      "title": "2027 already predicted to be world's hottest on record, Met Office warns",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no",
+      "summary": "El Ni\u00f1o stacked on top of human-induced climate change is forecast to raise global temperatures to new levels.",
+      "published": "2026-12-10T11:22:42+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2583/live/a9dacd80-f486-11f1-82ed-d7a9ea026b70.jpg",
+      "first_seen_ts": 1796905530.674018,
+      "stage1_passed": true,
+      "scrape_attempts": 0
     }
   ],
   "strict": [
     {
-      "id": "1796912116312644",
-      "title": "England told to stay vigilant after armed robbery near hotel",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo",
-      "summary": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
-      "published": "2026-12-10T13:44:16+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a3c/live/0678b4a0-f49e-11f1-9cf6-916ee17e48f6.jpg",
+      "id": "1796912116312645",
+      "title": "Rangers ultra jailed for assaulting Ibrox steward",
+      "link": "https://www.bbc.co.uk/news/articles/crn4kdqn9xjdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crn4kdqn9xjdo",
+      "summary": "Cameron Coughtrie punched Ian Paul unconscious after the Scottish Cup quarter-final at Ibrox on 8 March.",
+      "published": "2026-12-10T13:50:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5de0/live/931ad1a0-1b09-11f1-870b-03d961994130.jpg",
       "first_seen_ts": 1796912730.5440218,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796913611816418",
+      "title": "Are West Ham's top-two hopes over before Christmas?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o",
+      "summary": "Scott Parker's comments after West Ham's defeat by Middlesbrough prompt the question: are the Hammers' top-two hopes already over?",
+      "published": "2026-12-10T14:09:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee36/live/7fafb7d0-f3f7-11f1-a443-271e54337b63.jpg",
+      "first_seen_ts": 1796914534.2537854,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796913611816417",
+      "title": "UK life expectancy at highest-ever level but north-south divide widens",
+      "link": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo",
+      "summary": "New data says UK women will on average live for 83 years and men 79, although people born in Glasgow and Blackpool are set to have shorter lives.",
+      "published": "2026-12-10T14:04:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a9e/live/54feed50-f49a-11f1-a11e-7d1d67700488.jpg",
+      "first_seen_ts": 1796914534.2537854,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796913611816416",
+      "title": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o",
+      "summary": "Tactics: How Real Madrid beat Arsenal in Champions League.",
+      "published": "2026-12-10T13:47:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3613/live/a71413c0-f483-11f1-aca7-67635249aad1.jpg",
+      "first_seen_ts": 1796914534.2537854,
       "stage1_passed": true,
       "scrape_attempts": 0
     },
@@ -195,6 +171,18 @@
       "scrape_attempts": 0
     },
     {
+      "id": "1796912116312644",
+      "title": "England told to stay vigilant after armed robbery near hotel",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo",
+      "summary": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
+      "published": "2026-12-10T13:44:16+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a3c/live/0678b4a0-f49e-11f1-9cf6-916ee17e48f6.jpg",
+      "first_seen_ts": 1796912730.5440218,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
       "id": "1796912116312646",
       "title": "Galbraith 'wasn't ready' for Man United pressure",
       "link": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo?at_medium=RSS&at_campaign=rss",
@@ -202,18 +190,6 @@
       "summary": "Northern Ireland midfielder Ethan Galbraith says he was \"really struggling\" with the weight of expectation after joining Manchester United as a teenager.",
       "published": "2026-12-10T14:08:50+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8114/live/2bca64f0-f300-11f1-b77b-4144a083dc41.jpg",
-      "first_seen_ts": 1796912730.5440218,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796912116312645",
-      "title": "Rangers ultra jailed for assaulting Ibrox steward",
-      "link": "https://www.bbc.co.uk/news/articles/crn4kdqn9xjdo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crn4kdqn9xjdo",
-      "summary": "Cameron Coughtrie punched Ian Paul unconscious after the Scottish Cup quarter-final at Ibrox on 8 March.",
-      "published": "2026-12-10T13:50:31+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5de0/live/931ad1a0-1b09-11f1-870b-03d961994130.jpg",
       "first_seen_ts": 1796912730.5440218,
       "stage1_passed": true,
       "scrape_attempts": 0
@@ -268,6 +244,18 @@
       "published": "2026-12-10T13:58:02+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/14/44/Victim-Norman-Christie.jpeg?width=1200&auto=webp&trim=44%2C0%2C106%2C0",
       "first_seen_ts": 1796912730.5440218,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "9498314",
+      "title": "Popular Glasgow Green fireworks display could return in 2027 as council confirms discussions",
+      "link": "https://www.glasgowworld.com/news/glasgow-firework-display-reintroduced-9498314",
+      "clean_link": "https://www.glasgowworld.com/news/glasgow-firework-display-reintroduced-9498314",
+      "summary": "<p>Glasgow council leader Ricky Bell has confirmed that Glasgow Life will look to reintroduce the popular event at Glasgow Green, with a tender to be launched early next year for a regulated firework display.</p>",
+      "published": "2026-12-10T14:28:53+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2024/11/05/10/42/Glasgow-Green-fireworks.jpeg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1796914534.2537854,
       "stage1_passed": false,
       "scrape_attempts": 0
     }
