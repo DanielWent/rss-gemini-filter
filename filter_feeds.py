@@ -57,6 +57,7 @@ PENDING_MIN_BATCH = 5
 PENDING_MAX_WAIT_SECONDS = 3 * 3600  # 3 Hours Maximum Buffer Wait
 MAX_PROMPT_CONTENT_CHARS = 4000
 MIN_SCRAPED_CHARS = 250
+EMBEDDED_FULLTEXT_MIN_CHARS = 1000
 MAX_SCRAPE_RETRIES = 3
 DEDUP_EXCERPT_CHARS = 400
 DEDUP_WINDOW_HOURS = 72
@@ -476,6 +477,7 @@ PIPELINES = [
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
         "fulltext_prefilter_regex": RUNABC_LOCAL_PATTERN,
+        "pending_min_batch": 1,
         "min_score": 5,
         "lookback_days": 1,
         "stage2_models": STAGE1_MODELS
@@ -509,6 +511,7 @@ PIPELINES = [
         "criteria_file": os.path.join(CRITERIA_DIR, "sports_tech.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
+        "pending_min_batch": 1,
         "min_score": 6,
         "lookback_days": 7,
         "stage2_models": STAGE2_MODELS
@@ -521,6 +524,7 @@ PIPELINES = [
         "criteria_file": os.path.join(CRITERIA_DIR, "sports_tech.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
+        "pending_min_batch": 1,
         "min_score": 7,
         "lookback_days": 7,
         "stage2_models": STAGE2_MODELS
@@ -636,6 +640,39 @@ def strip_html_text(raw_html: str) -> str:
     text = BeautifulSoup(unescaped, "html.parser").get_text(separator=" ", strip=True)
     return re.sub(r"\s+", " ", text).strip()
 
+def extract_embedded_full_text(entry) -> str:
+    """Extracts cleaned multi-paragraph prose from RSS content/summary fields when embedded."""
+    raw_chunks = []
+    content_val = entry.get("content")
+    if content_val:
+        if isinstance(content_val, list):
+            for c in content_val:
+                if isinstance(c, dict) and c.get("value"):
+                    raw_chunks.append(str(c["value"]))
+                elif isinstance(c, str):
+                    raw_chunks.append(c)
+        elif isinstance(content_val, dict) and content_val.get("value"):
+            raw_chunks.append(str(content_val["value"]))
+        elif isinstance(content_val, str):
+            raw_chunks.append(content_val)
+
+    if not raw_chunks:
+        fallback_val = entry.get("summary") or entry.get("description") or ""
+        if isinstance(fallback_val, dict):
+            fallback_val = fallback_val.get("value", "")
+        if fallback_val:
+            raw_chunks.append(str(fallback_val))
+
+    if not raw_chunks:
+        return ""
+
+    combined_html = html_lib.unescape("\n".join(raw_chunks))
+    soup = BeautifulSoup(combined_html, "html.parser")
+    for tag in soup(["script", "style", "figure", "svg", "noscript", "iframe"]):
+        tag.decompose()
+    text = soup.get_text(separator="\n\n", strip=True)
+    return re.sub(r"\n{3,}", "\n\n", text).strip()
+
 def clean_article_url(url: str) -> str:
     if not url:
         return ""
@@ -729,7 +766,7 @@ def format_article_for_stage1(idx: int, art: dict) -> str:
     )
 
 def format_article_for_stage2(idx: int, art: dict, max_chars: int = MAX_PROMPT_CONTENT_CHARS) -> str:
-    """Formats an article for Stage 2 evaluation using verified scraped full text only."""
+    """Formats an article for Stage 2 evaluation using verified full text only."""
     link = art.get("clean_link") or art.get("link", "")
     domain = "Unknown"
     if link:
@@ -789,7 +826,13 @@ def save_pending_queues(filepath, pending_queues):
         for art in items:
             if art.get("first_seen_ts", time.time()) <= cutoff_ts:
                 continue
-            item_copy = {k: v for k, v in art.items() if k != "cached_full_text"}
+            item_copy = {}
+            for k, v in art.items():
+                if k == "cached_full_text":
+                    if art.get("from_embedded_feed") and v:
+                        item_copy[k] = v[:MAX_PROMPT_CONTENT_CHARS]
+                else:
+                    item_copy[k] = v
             cleaned_items.append(item_copy)
         cleaned[key] = cleaned_items
     atomic_save_json(filepath, cleaned)
@@ -1515,14 +1558,15 @@ def run_grouped_deduplication(
     )
 
 # =========================================================================
-# STAGE 2 SCRAPING HELPER (WITH RE-QUEUEING ON FAILURE)
+# STAGE 2 SCRAPING HELPER (WITH EMBEDDED FULL-TEXT & RE-QUEUEING FALLBACK)
 # =========================================================================
 
 def scrape_articles_for_stage2(articles: list[dict], archive_set: dict, now_ts: float, stats: dict):
     """
-    Scrapes full article text for Stage 2.
-    - Returns (ready_articles, requeued_articles).
-    - Never passes empty/stub content to Stage 2.
+    Prepares full article text for Stage 2:
+    - Uses full embedded RSS content immediately when >= EMBEDDED_FULLTEXT_MIN_CHARS.
+    - Otherwise scrapes webpage via trafilatura, falling back to embedded RSS text (>= MIN_SCRAPED_CHARS)
+      or re-queueing up to MAX_SCRAPE_RETRIES on transient scrape failures.
     """
     ready = []
     requeued = []
@@ -1533,6 +1577,8 @@ def scrape_articles_for_stage2(articles: list[dict], archive_set: dict, now_ts: 
         art_id = str(art.get("id", link))
 
         if art.get("cached_full_text") and len(art["cached_full_text"]) >= MIN_SCRAPED_CHARS:
+            if art.get("from_embedded_feed"):
+                stats["embedded_used"] += 1
             ready.append(art)
             continue
 
@@ -1543,7 +1589,17 @@ def scrape_articles_for_stage2(articles: list[dict], archive_set: dict, now_ts: 
         if status == "ok":
             art["cached_full_text"] = text
             ready.append(art)
-        elif status == "permanent_error":
+            continue
+
+        fallback_text = (art.get("embedded_fallback_text") or "").strip()
+        if len(fallback_text) >= MIN_SCRAPED_CHARS:
+            art["cached_full_text"] = fallback_text
+            stats["embedded_used"] += 1
+            ready.append(art)
+            print(f"  -> [Scrape Fallback -> Embedded RSS Text] {art_title}", flush=True)
+            continue
+
+        if status == "permanent_error":
             archive_article(archive_set, art_id, art.get("clean_link", ""), art_title, now_ts)
             stats["scrape_abandoned"] += 1
             print(f"  -> [Scrape Abandoned - Permanent] {art_title}", flush=True)
@@ -1653,6 +1709,7 @@ def main():
             "prefilter_rejected": 0,
             "s1_pass": 0,
             "s1_reject": 0,
+            "embedded_used": 0,
             "scrape_requeued": 0,
             "scrape_abandoned": 0,
             "s2_accepted": 0,
@@ -1734,6 +1791,10 @@ def main():
                     print(f"  -> [Noise Pre-Filter REJECT] {entry_title}", flush=True)
                     continue
 
+                embedded_text = extract_embedded_full_text(entry)
+                has_full_embedded = len(embedded_text) >= EMBEDDED_FULLTEXT_MIN_CHARS
+                has_fallback_embedded = (not has_full_embedded) and (len(embedded_text) >= MIN_SCRAPED_CHARS)
+
                 queued_item = {
                     "id": entry_id,
                     "title": entry_title or "No Title",
@@ -1744,8 +1805,14 @@ def main():
                     "image_url": extract_image_from_entry(entry),
                     "first_seen_ts": now_ts,
                     "stage1_passed": not requires_stage1,
-                    "scrape_attempts": 0
+                    "scrape_attempts": 0,
+                    "from_embedded_feed": has_full_embedded
                 }
+                if has_full_embedded:
+                    queued_item["cached_full_text"] = embedded_text
+                elif has_fallback_embedded:
+                    queued_item["embedded_fallback_text"] = embedded_text
+
                 current_queue.append(queued_item)
                 pending_ids.add(entry_id)
                 if clean_link:
@@ -1845,7 +1912,7 @@ def main():
             continue
 
         print(
-            f"--- [Stage 2 Flushing] {pipeline['name']}: scraping {len(s2_to_process)} candidate articles "
+            f"--- [Stage 2 Flushing] {pipeline['name']}: preparing {len(s2_to_process)} candidate articles "
             f"({len(s2_deferred)} deferred) ---",
             flush=True
         )
@@ -2133,7 +2200,7 @@ def main():
     for s in pipeline_summaries:
         print(
             f"  {s['name']}: ingested={s['ingested']}, prefilter_rej={s['prefilter_rejected']}, "
-            f"s1={s['s1_pass']} pass/{s['s1_reject']} rej, "
+            f"s1={s['s1_pass']} pass/{s['s1_reject']} rej, embedded={s['embedded_used']}, "
             f"scrape_requeue={s['scrape_requeued']}/abandoned={s['scrape_abandoned']}, "
             f"s2={s['s2_accepted']} acc/{s['s2_rejected']} rej, buffered={s['buffered_end']}",
             flush=True
