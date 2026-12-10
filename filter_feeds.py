@@ -137,7 +137,7 @@ RUNABC_LOCAL_PATTERN = re.compile(
 
 # Zero-cost pre-filter for high-noise Glasgow tabloids (URL path & unambiguous off-topic title markers)
 GLASGOW_REJECT_URL_PATTERN = re.compile(
-    r"/(sport/football|football|rangers|celtic|showbiz|celebs|tv|whats-on/film|whats-on/music|shopping|affiliate|deals|horoscopes|puzzles|schools-education|education)/",
+    r"/(sport/football|football|rangers|celtic|showbiz|celebs|tv|whats-on/film|whats-on/music|shopping|affiliate|deals|horoscopes|puzzles|schools-education|education|sponsored)/",
     re.IGNORECASE
 )
 
@@ -147,21 +147,26 @@ GLASGOW_REJECT_TITLE_PATTERN = re.compile(
     r"love island|strictly come dancing|big brother|coronation street|eastenders|emmerdale|"
     r"im a celeb|i'm a celeb|x factor|britain's got talent|kardashian|martin lewis|"
     r"amazon prime day|black friday deal|shein|primark shoppers|b&m shoppers|home bargains shoppers|"
-    r"aldi shoppers|lidl shoppers|dunelm shoppers"
+    r"aldi shoppers|lidl shoppers|dunelm shoppers|christmas markets?"
     r")\b",
+    re.IGNORECASE
+)
+
+SPONSORED_PATTERN = re.compile(
+    r"\b(sponsored|advertorial|paid post|paid content|partner content|promoted post|brand studio)\b",
     re.IGNORECASE
 )
 
 # =========================================================================
 # PROMPT TEMPLATES
 # =========================================================================
-READER_COMPLEXITY_PROFILE = """READER KNOWLEDGE & COMPLEXITY CALIBRATION:
-Evaluate whether the article's depth and technical complexity are well-matched to this reader:
+READER_COMPLEXITY_PROFILE = """READER KNOWLEDGE, TOPIC SCOPE & COMPLEXITY CALIBRATION:
+Evaluate whether the article's subject matter and depth match this reader:
 - Astrophysics, space/plasma physics, core physics, undergraduate mathematics: Strong conceptual and quantitative fluency. Substantive conceptual/quantitative coverage is welcome, but REJECT narrow specialist research papers, niche sub-field formalisms (e.g. specialist condensed-matter/particle theory or lab instrumentation), or articles requiring active domain research background to follow.
-- Chemistry & general science: A-Level / technically literate depth. Clear conceptual mechanisms are welcome; REJECT specialist academic journal methodology or dense domain-specific jargon.
-- History, archaeology, natural history, Earth science, philosophy of science: Educated layperson depth. Rigorous, concrete narrative and conceptual explanation are welcome; REJECT dense academic historiography or specialist technical reports.
+- Chemistry & physical/Earth/natural sciences: A-Level / technically literate depth. Welcome concrete astronomy, physics, Earth/climate science, geology, palaeontology, evolutionary/ecological natural history, and substantive chemistry. REJECT pop-science trivia and human-interest fluff disguised as science—including pop-psychology/neuroscience of everyday habits (e.g. "what happens in your brain when you budget"), interactive brain-anatomy promos, household hygiene/germ-spread trivia (e.g. bathroom viruses), quirky lifestyle/insect/diet studies (e.g. beer/bed attracting mosquitoes), and pop-linguistics or digital-etiquette essays (e.g. emoticons/emojis).
+- History, archaeology, philosophy of science: Educated layperson depth. Rigorous, concrete narrative and conceptual explanation are welcome; REJECT dense academic historiography or specialist technical reports.
 - AI, Home Assistant, smart home, wearables, EVs: Practical capability, user-facing features, real-world integration workflows, and clear conceptual explanations are welcome; REJECT low-level programming syntax tutorials, ML architecture mathematics, or developer-only API/SDK internals.
-- Education & schools: The reader has NO personal interest in education (it is strictly their day job). REJECT general education, schools, exams, teaching, or curriculum policy articles unless the story is purely about an immediate local transport/planning disruption matching a local rule.
+- Education, schools & sponsored content: The reader has NO personal interest in education (strictly their day job) and NEVER wants sponsored/advertorial posts or lifestyle/shopping/market guides. REJECT general education/schools/exams articles and any sponsored, promotional, or lifestyle roundup content.
 """
 
 BROAD_PROMPT_TEMPLATE = """You are a fast first-pass triage filter evaluating ONLY the headline and URL path of each article (full text has not been scraped yet).
@@ -171,7 +176,7 @@ USER'S BROAD INTERESTS:
 
 INSTRUCTIONS FOR STAGE 1 TITLE + URL TRIAGE:
 1. You only see the Source, Title, and URL Path. Do NOT guess missing details.
-2. REJECT (`matches_broad_interest: false`) ONLY if the title and URL path are unmistakably outside scope (e.g. competitive team sports/football, celebrity gossip, TV/entertainment, shopping deals, routine party politics, education/schools/exams, generic diet/lifestyle advice, or wildlife nuisance stories).
+2. REJECT (`matches_broad_interest: false`) ONLY if the title and URL path are unmistakably outside scope (e.g. competitive team sports/football, celebrity gossip, TV/entertainment, shopping/market guides, sponsored/advertorial posts, routine party politics, education/schools/exams, generic diet/lifestyle/hygiene advice, pop-psychology/self-help, or wildlife nuisance stories).
 3. PASS (`matches_broad_interest: true`) if the title/URL matches a broad interest, bridges multiple interests (e.g. AI + wearables/Strava/Garmin, AI + smart home/Home Assistant/Google Home), OR is genuinely ambiguous/vaguely worded so full text should be inspected in Stage 2.
 4. Set `article_index` to the exact integer from `--- Article N ---`, write your brief justification FIRST in `reason`, then set `matches_broad_interest`.
 
@@ -191,23 +196,23 @@ Evaluate each article independently by completing the fields in this exact order
    Exact integer matching `--- Article N ---`.
 
 2. exclusion_reason & triggers_exclusion:
-   Be strictly objective. Check whether the article triggers ANY "REJECT" rule (within a specific category OR within MACRO-EXCLUSIONS), or is primarily about education/schools/exams. Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
+   Be strictly objective. Check whether the article triggers ANY "REJECT" rule (within a specific category OR within MACRO-EXCLUSIONS), or falls into any excluded category above (sponsored/advertorial/lifestyle guides, education/schools/exams, or pop-science/everyday-habit/psychology/hygiene/linguistics trivia). Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
 
 3. match_reason & primary_subject_match:
    Check whether the CORE SUBJECT of the article satisfies at least ONE explicit "INCLUDE" rule.
    - CROSS-INTEREST OVERLAPS: Explicitly value articles bridging multiple user interests—such as AI tools connecting LLMs to Strava, Garmin, or biometric data, smart home AI integrations (Home Assistant, Google Home, Matter), or substantive functional updates in those ecosystems.
-   - FEATURES & EXPLAINERS: Well-researched feature articles and accessible scientific/historical explainers within an included domain qualify even without a breaking news peg.
+   - FEATURES & EXPLAINERS: Well-researched feature articles and accessible scientific/historical explainers within an included domain qualify even without a breaking news peg, provided the underlying subject is genuinely within the reader's core domains (NOT pop-psychology, personal habits, hygiene trivia, or quirky lifestyle studies).
    Write your reasoning FIRST in `match_reason` (quoting the exact INCLUDE category and rule matched, or "None"), then set `primary_subject_match` (true/false).
 
 4. complexity_reason & appropriate_complexity:
-   Check the article against READER KNOWLEDGE & COMPLEXITY CALIBRATION above. Reject articles that are either too specialist/academic/developer-heavy for the reader's stated level in that topic, or too thin/dumbed-down to be worthwhile. Write your reasoning FIRST in `complexity_reason`, then set `appropriate_complexity` (true/false).
+   Check the article against READER KNOWLEDGE, TOPIC SCOPE & COMPLEXITY CALIBRATION above. Reject articles that are either too specialist/academic/developer-heavy for the reader's stated level in that topic, or trivial pop-sci/lifestyle fluff. Write your reasoning FIRST in `complexity_reason`, then set `appropriate_complexity` (true/false).
 
 5. substance_reason & substance_score (1 to 10):
-   Write your reasoning FIRST in `substance_reason`, then assign `substance_score` (integer 1 to 10) based on editorial rigour, concrete real-world impact, or clear conceptual synthesis at the appropriate complexity level (NOT raw technical density):
-   - 1-3: Clickbait, trivial novelty/gamified apps, affiliate deals, quizzes, podcast promos, listicles, routine local crime/roadworks, or anecdotal human-interest warnings lacking concrete policy or practical substance.
-   - 4-5: Brief news blurb, minor routine update, or surface-level local/product summary.
-   - 6-7: Solid, well-reported article with concrete facts, practical user value, clear conceptual explanation, or a direct disruption/amenity in the user's immediate home neighbourhood.
-   - 8-10: High-impact real-world development, major user-facing product/model milestone, official legislative/regulatory action, major city/council policy & infrastructure shift, or an exceptional accessible feature/explainer.
+   Write your reasoning FIRST in `substance_reason`, then assign `substance_score` (integer 1 to 10) based on editorial rigour, concrete real-world impact, or clear conceptual synthesis at the appropriate complexity level. Do NOT award 6+ merely because an article is a longform magazine essay or cites a scientific study; if the topic is everyday-habit neuroscience, quirky lifestyle/health findings, household trivia, or a local lifestyle guide, score it 2-4:
+   - 1-3: Clickbait, sponsored/advertorial content, lifestyle/market guides, trivial novelty/gamified apps, affiliate deals, quizzes, listicles, routine local crime/roadworks, or pop-sci/everyday-habit trivia lacking significant scientific, policy, or practical weight.
+   - 4-5: Brief news blurb, minor routine update, surface-level summary, or well-written magazine essay on a minor/quirky curiosity.
+   - 6-7: Solid, well-reported article with concrete facts, practical user value, clear conceptual explanation in a core domain, or a direct disruption/amenity in the user's immediate home neighbourhood.
+   - 8-10: High-impact real-world development, major user-facing product/model milestone, official legislative/regulatory action, major city/council policy & infrastructure shift, or an exceptional accessible feature/explainer in a core interest area.
 
 Return exactly {batch_len} evaluations, one for every article_index from 1 to {batch_len}.
 """
@@ -227,19 +232,19 @@ Complete the fields for each article in this exact order:
    Exact integer matching `--- Article N ---`.
 
 2. exclusion_reason & triggers_exclusion:
-   Be strictly objective. Check whether the article triggers ANY "REJECT" rule (within a specific category OR within MACRO-EXCLUSIONS), or is primarily about education/schools/exams. Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
+   Be strictly objective. Check whether the article triggers ANY "REJECT" rule (within a specific category OR within MACRO-EXCLUSIONS), or falls into any excluded category above (sponsored/advertorial/lifestyle guides, education/schools/exams, or pop-science/everyday-habit/psychology/hygiene/linguistics trivia). Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
 
 3. match_reason & primary_subject_match:
    Check whether the underlying event or core subject satisfies at least ONE explicit "INCLUDE" rule, including cross-interest overlaps (e.g. AI integrations for smart home automation or fitness/wearable apps) and substantive accessible features in included topics. Write your reasoning FIRST in `match_reason` (quoting the exact INCLUDE category and rule matched, or "None"), then set `primary_subject_match` (true/false).
 
 4. complexity_reason & appropriate_complexity:
-   Check the article against READER KNOWLEDGE & COMPLEXITY CALIBRATION above. Reject pieces that are either impenetrable specialist/developer jargon or shallow fluff without real explanation. Write your reasoning FIRST in `complexity_reason`, then set `appropriate_complexity` (true/false).
+   Check the article against READER KNOWLEDGE, TOPIC SCOPE & COMPLEXITY CALIBRATION above. Reject pieces that are impenetrable specialist/developer jargon, trivial pop-sci/lifestyle fluff, or shallow summaries without real explanation. Write your reasoning FIRST in `complexity_reason`, then set `appropriate_complexity` (true/false).
 
 5. substance_reason & substance_score (1 to 10):
-   Write your reasoning FIRST in `substance_reason`, then assign `substance_score` (integer 1 to 10) based on editorial rigour, confirmed real-world impact, or clear conceptual synthesis (NOT raw technical density):
-   - 1-3: Anecdotal fearmongering, individual warnings/opinions without official action, clickbait, listicles, or trivial consumer fluff.
-   - 4-5: Thin news summary or routine coverage with minimal concrete detail.
-   - 6-7: Substantive report on a confirmed event, scientific finding, official warning, or strong accessible feature.
+   Write your reasoning FIRST in `substance_reason`, then assign `substance_score` (integer 1 to 10) based on editorial rigour, confirmed real-world impact, or clear conceptual synthesis (NOT raw technical density or essay word count):
+   - 1-3: Anecdotal fearmongering, individual warnings/opinions without official action, clickbait, sponsored content, listicles, or trivial consumer/lifestyle fluff.
+   - 4-5: Thin news summary, routine coverage, or minor quirky study with minimal concrete impact.
+   - 6-7: Substantive report on a confirmed event, major scientific finding in a core domain, official warning, or strong accessible feature.
    - 8-10: Major official policy/legislative decision, significant user-facing technological breakthrough, major scientific/archaeological discovery, or high-impact regional event.
 
 Return exactly {batch_len} evaluations, one for every article_index from 1 to {batch_len}.
@@ -389,7 +394,7 @@ PIPELINES = [
         "criteria_file": os.path.join(CRITERIA_DIR, "bbc_interests_strict.txt"),
         "template": STRICT_PROMPT_TEMPLATE,
         "requires_stage1": False,
-        "min_score": 6,
+        "min_score": 7,
         "lookback_days": 1,
         "stage2_models": HIGH_REASONING_MODELS
     },
@@ -880,9 +885,9 @@ def is_valid_article_item(entry):
     link = entry.get("link", "").lower()
     title = entry.get("title", "").lower().strip()
 
-    if any(media in link for media in ["/sounds/play/", "/videos/", "/iplayer/", "/podcasts/", "/quiz/"]):
+    if any(media in link for media in ["/sounds/play/", "/videos/", "/iplayer/", "/podcasts/", "/quiz/", "/sponsored/"]):
         return False
-    if title.startswith(("watch:", "video:", "podcast:", "audio:", "quiz:")):
+    if title.startswith(("watch:", "video:", "podcast:", "audio:", "quiz:", "sponsored:")):
         return False
 
     tags = [
@@ -890,7 +895,11 @@ def is_valid_article_item(entry):
         for t in entry.get("tags", [])
         if isinstance(t, dict) and t.get("term")
     ]
-    if any(tag in {"deals", "deal", "discount", "watch faces", "watchface"} for tag in tags):
+    if any(tag in {"deals", "deal", "discount", "watch faces", "watchface", "sponsored", "advertorial"} for tag in tags):
+        return False
+
+    summary_text = strip_html_text(entry.get("summary") or entry.get("description") or "")
+    if SPONSORED_PATTERN.search(title) or SPONSORED_PATTERN.search(summary_text[:300]):
         return False
 
     return True
@@ -1105,7 +1114,6 @@ def fetch_article_details(url: str) -> tuple[str, str, str]:
                 print(f"  [Scrape Warn] trafilatura failed on {url}: {te}", flush=True)
 
         if len(text) < MIN_SCRAPED_CHARS:
-            # Clean fallback using BeautifulSoup if trafilatura returned short/empty content
             for tag in soup(["script", "style", "header", "footer", "nav", "aside", "form", "figure", "picture", "svg", "noscript"]):
                 tag.decompose()
             main_content = soup.find("article") or soup.find("main") or soup.find("body")
@@ -1384,11 +1392,9 @@ def run_grouped_deduplication(
     if len(candidates) <= 1 and not reference_feed_ids:
         return
 
-    # Sort newest first and cap candidate window
     candidates.sort(key=lambda c: c["pub_dt"], reverse=True)
     candidates = candidates[:MAX_DEDUP_ARTICLES]
 
-    # Add read-only reference items (e.g. recent BBC articles for Glasgow local feeds)
     ref_items = []
     for ref_fid in reference_feed_ids:
         for art in proxy_db.get(ref_fid, {}).get("articles", []):
@@ -1719,7 +1725,7 @@ def main():
                 if pub_dt is not None and pub_dt < lookback_cutoff:
                     continue
 
-                # Zero-cost URL / Title noise rejection (e.g. football/showbiz on Glasgow tabloids)
+                # Zero-cost URL / Title noise rejection
                 if (reject_url_regex and clean_link and reject_url_regex.search(clean_link)) or (
                     reject_title_regex and entry_title and reject_title_regex.search(entry_title)
                 ):
@@ -1974,7 +1980,6 @@ def main():
     print("--- Running Database Maintenance & Shared Semantic Deduplication ---", flush=True)
 
     for feed_id, feed_data in proxy_db.items():
-        # Exact title dedup within each feed (preferring already-published entries)
         articles_sorted = sorted(
             feed_data.get("articles", []),
             key=lambda a: (not a.get("published_to_rss", True), -get_pub_time(a).timestamp())
