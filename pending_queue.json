@@ -53,6 +53,45 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c6lymen0034zo#1",
+      "title": "Thomas Markle pleads not guilty in Los Angeles on charges of possessing child sex abuse images",
+      "link": "https://www.bbc.co.uk/news/articles/c6lymen0034zo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6lymen0034zo",
+      "summary": "Markle, the estranged father of Meghan, Duchess of Sussex, was arrested last month on two counts of possessing child sexual abuse material.",
+      "published": "2026-12-10T23:23:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5b5/live/90f371b0-f43a-11f1-b671-57f4817ca5e4.png",
+      "first_seen_ts": 1796945134.6728814,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o#8",
+      "title": "Ex-UFC fighters charged with match-fixing",
+      "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c3vg2qd49488o",
+      "summary": "Former UFC fighter and coach James Krause as well as competitors Darrick Minner and Jeff Molina are facing charges of fixing fights in an American federal court.",
+      "published": "2026-12-10T22:28:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbe7/live/ad98dbc0-f4da-11f1-9690-a19d81317bb9.jpg",
+      "first_seen_ts": 1796945134.6728814,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo#8",
+      "title": "Will Celtic take Europa League chance after another late winner?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c5vg2lk8km4eo",
+      "summary": "After another dramatic Europa League away win, Celtic give themselves a chance to progress - but will they take it?",
+      "published": "2026-12-10T22:11:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa0/live/383db370-f4e2-11f1-b049-71404b6b1b11.jpg",
+      "first_seen_ts": 1796945134.6728814,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#2",
       "title": "AI firms want Australia to change copyright laws - artists are crying foul",
       "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
@@ -66,53 +105,27 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1796937642342691",
-      "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo",
-      "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-      "published": "2026-12-10T21:05:53+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f32/live/5683be20-f4d2-11f1-9160-45f9eb3457b6.jpg",
-      "first_seen_ts": 1796937938.7176456,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1796940611223190",
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
-      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
-      "published": "2026-12-10T21:51:00+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5e0/live/664f9c50-f4d9-11f1-8217-1bce93877980.jpg",
-      "first_seen_ts": 1796941533.732346,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1796940611223189",
-      "title": "Don McLean, singer of American Pie, dies at 81",
-      "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo",
-      "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
-      "published": "2026-12-10T21:43:47+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/394f/live/ac4befc0-f4e2-11f1-b049-71404b6b1b11.jpg",
-      "first_seen_ts": 1796941533.732346,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
   "glasgow_world": [],
   "runabc_scotland": [],
-  "google": [],
+  "google": [
+    {
+      "id": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
+      "title": "Fitbit Air adds 12 new workouts, swim heart rate tracking, and more",
+      "link": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates/",
+      "clean_link": "https://blog.google/products-and-platforms/devices/fitbit/fitbit-air-december-updates",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.max-600x600.format-webp.webp\" />Google Fitbit Air adds swim heart rate tracking, 12 new workouts, and improved stats to help track your fitness. Get the details.",
+      "published": "2026-12-10T23:00:00+00:00",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.max-600x600.format-webp.webp",
+      "first_seen_ts": 1796945134.6728814,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "google_sports": [],
   "dcrainmaker": [],
   "the5krunner": []
