@@ -73,6 +73,10 @@
       "gemini-4-hydrogen": {
         "daily_requests": 1,
         "exhausted": false
+      },
+      "gemini-3.8-flash": {
+        "daily_requests": 1,
+        "exhausted": false
       }
     },
     "f540f7bc05bc955e": {

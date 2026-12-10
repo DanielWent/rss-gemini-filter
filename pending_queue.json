@@ -83,42 +83,6 @@
       "first_seen_ts": 1796867733.1705105,
       "stage1_passed": false,
       "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go#1",
-      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-      "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go",
-      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
-      "published": "2026-12-09T23:14:14+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e8/live/76fd2e60-f424-11f1-a177-cdd300155b36.jpg",
-      "first_seen_ts": 1796858731.81057,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo#1",
-      "title": "Next year 'virtually certain' to be world's hottest on record, says Met Office",
-      "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo",
-      "summary": "The warming effect of El Ni\u00f1o stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
-      "published": "2026-12-10T00:31:09+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png",
-      "first_seen_ts": 1796864130.3218584,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po#2",
-      "title": "Why this super El Ni\u00f1o is raising new questions about our changing climate",
-      "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
-      "summary": "A whopper, a monster, and on steroids. But is human-caused climate change making El Ni\u00f1o stronger?",
-      "published": "2026-12-10T00:27:23+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg",
-      "first_seen_ts": 1796864130.3218584,
-      "stage1_passed": true,
-      "scrape_attempts": 0
     }
   ],
   "strict": [
