@@ -14,6 +14,45 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o#1",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "published": "2026-12-10T21:51:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg",
+      "first_seen_ts": 1796941533.732346,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo#1",
+      "title": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+      "link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo",
+      "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
+      "published": "2026-12-10T21:37:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c55b/live/44047760-f4d9-11f1-8195-9b194497d3ab.jpg",
+      "first_seen_ts": 1796941533.732346,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmregl3w379wo#1",
+      "title": "Don McLean, singer of American Pie, dies at 81",
+      "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo",
+      "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+      "published": "2026-12-10T21:43:47+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/394f/live/ac4befc0-f4e2-11f1-b049-71404b6b1b11.jpg",
+      "first_seen_ts": 1796941533.732346,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko#2",
       "title": "AI firms want Australia to change copyright laws - artists are crying foul",
       "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
@@ -37,6 +76,32 @@
       "published": "2026-12-10T21:05:53+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f32/live/5683be20-f4d2-11f1-9160-45f9eb3457b6.jpg",
       "first_seen_ts": 1796937938.7176456,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1796940611223190",
+      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o",
+      "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
+      "published": "2026-12-10T21:51:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5e0/live/664f9c50-f4d9-11f1-8217-1bce93877980.jpg",
+      "first_seen_ts": 1796941533.732346,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1796940611223189",
+      "title": "Don McLean, singer of American Pie, dies at 81",
+      "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo",
+      "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+      "published": "2026-12-10T21:43:47+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/394f/live/ac4befc0-f4e2-11f1-b049-71404b6b1b11.jpg",
+      "first_seen_ts": 1796941533.732346,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
