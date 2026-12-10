@@ -23,22 +23,57 @@
       "first_seen_ts": 1796900133.9643316,
       "stage1_passed": false,
       "scrape_attempts": 0
-    }
-  ],
-  "strict": [
+    },
     {
-      "id": "1796900110870234",
-      "title": "Town's multi-million pound high school taking shape",
-      "link": "https://www.bbc.co.uk/news/articles/c60md27391gko?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c60md27391gko",
-      "summary": "Work started in March on the project to replace the current secondary school provision in Hawick.",
-      "published": "2026-12-10T09:53:50+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cba/live/8006f600-f3eb-11f1-8b6e-afff613566be.jpg",
-      "first_seen_ts": 1796900133.9643316,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o#1",
+      "title": "Eritrean nationals blocked from visiting UK",
+      "link": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw772ynrdl03o",
+      "summary": "The Home Office said the \u201cunprecedented response\u201d was as a result of the Eritrean government\u2019s refusal to take back criminals and failed asylum seekers.",
+      "published": "2026-12-10T11:23:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30fe/live/86c32970-f489-11f1-82ed-d7a9ea026b70.png",
+      "first_seen_ts": 1796901930.8228538,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o#1",
+      "title": "Subject of 'real-life Truman Show' says TV hoax left him angry and embarrassed",
+      "link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c59vw2yyp737o",
+      "summary": "Danish comedian Rasmus Wallbridge was told he was the subject of a documentary but it was an elaborate prank.",
+      "published": "2026-12-10T10:55:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cb7/live/12b4aec0-f478-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1796901930.8228538,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o#4",
+      "title": "Auschwitz survivor Ginette Kolinka dies aged 101",
+      "link": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq20xydjgpp4o",
+      "summary": "She devoted the later part of her life to educating younger generations about the Holocaust.",
+      "published": "2026-12-10T11:11:34+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdcc/live/b5e7f700-f482-11f1-aca7-67635249aad1.jpg",
+      "first_seen_ts": 1796901930.8228538,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o#8",
+      "title": "Bristol City sack Skubala after Derby defeat",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o",
+      "summary": "Bristol City sack manager Michael Skubala after a run of just one win in 12 games.",
+      "published": "2026-12-10T10:35:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c55/live/3d4094f0-dae3-11f1-88f9-d3c2139f8619.jpg",
+      "first_seen_ts": 1796901930.8228538,
+      "stage1_passed": false,
       "scrape_attempts": 0
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -100,6 +135,18 @@
       "published": "2026-12-10T09:07:50+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/9/27/Img-1-1.jpg?width=1200&auto=webp&trim=0%2C90%2C0%2C332",
       "first_seen_ts": 1796894867.4951463,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "9497640",
+      "title": "Victor finds forever home in South Lanarkshire after Dogs Trust rescue",
+      "link": "https://www.glasgowworld.com/news/victor-dogs-trust-south-lanarkshire-9497640",
+      "clean_link": "https://www.glasgowworld.com/news/victor-dogs-trust-south-lanarkshire-9497640",
+      "summary": "<p>Victor, a nine-year-old Labrador crossbreed, has been adopted by Matthew Hooks and Anna Clark from Braehead, South Lanarkshire, after being rescued by the Dogs Trust from a stray dogs pound in Northern Ireland</p>",
+      "published": "2026-12-10T11:18:55+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/11/23/Matthew-with-Victor-enjoying-a-walk-adopted-from-Dogs-Trust-Glasgow.jpeg?width=1200&auto=webp&trim=75%2C10%2C1035%2C0",
+      "first_seen_ts": 1796901930.8228538,
       "stage1_passed": false,
       "scrape_attempts": 0
     }
