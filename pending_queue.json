@@ -111,6 +111,18 @@
   ],
   "strict": [
     {
+      "id": "1796912116312644",
+      "title": "England told to stay vigilant after armed robbery near hotel",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo",
+      "summary": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
+      "published": "2026-12-10T13:44:16+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a3c/live/0678b4a0-f49e-11f1-9cf6-916ee17e48f6.jpg",
+      "first_seen_ts": 1796912730.5440218,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
       "id": "1796909117905619",
       "title": "Holders Coleraine to face Ards in Irish Cup sixth round",
       "link": "https://www.bbc.co.uk/sport/articles/cw33gy15v4exo?at_medium=RSS&at_campaign=rss",
@@ -181,6 +193,30 @@
       "first_seen_ts": 1796910932.213433,
       "stage1_passed": true,
       "scrape_attempts": 0
+    },
+    {
+      "id": "1796912116312646",
+      "title": "Galbraith 'wasn't ready' for Man United pressure",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cjwy523317qyo",
+      "summary": "Northern Ireland midfielder Ethan Galbraith says he was \"really struggling\" with the weight of expectation after joining Manchester United as a teenager.",
+      "published": "2026-12-10T14:08:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8114/live/2bca64f0-f300-11f1-b77b-4144a083dc41.jpg",
+      "first_seen_ts": 1796912730.5440218,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796912116312645",
+      "title": "Rangers ultra jailed for assaulting Ibrox steward",
+      "link": "https://www.bbc.co.uk/news/articles/crn4kdqn9xjdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crn4kdqn9xjdo",
+      "summary": "Cameron Coughtrie punched Ian Paul unconscious after the Scottish Cup quarter-final at Ibrox on 8 March.",
+      "published": "2026-12-10T13:50:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5de0/live/931ad1a0-1b09-11f1-870b-03d961994130.jpg",
+      "first_seen_ts": 1796912730.5440218,
+      "stage1_passed": true,
+      "scrape_attempts": 0
     }
   ],
   "grassroots_running": [],
@@ -220,6 +256,18 @@
       "published": "2026-12-10T13:25:05+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/07/10/55/GettyImages-2287758816-(1).jpeg?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
       "first_seen_ts": 1796910932.213433,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "9498196",
+      "title": "Police name man killed in Glasgow - now murder inquiry. Two arrested",
+      "link": "https://www.glasgowworld.com/news/police-name-man-killed-in-glasgow-now-murder-inquiry-two-arrested-9498196",
+      "clean_link": "https://www.glasgowworld.com/news/police-name-man-killed-in-glasgow-now-murder-inquiry-two-arrested-9498196",
+      "summary": "<p>Police say victim was \u201ca man simply enjoying a night out on a visit to Glasgow\u201d</p>",
+      "published": "2026-12-10T13:58:02+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/14/44/Victim-Norman-Christie.jpeg?width=1200&auto=webp&trim=44%2C0%2C106%2C0",
+      "first_seen_ts": 1796912730.5440218,
       "stage1_passed": false,
       "scrape_attempts": 0
     }
