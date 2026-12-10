@@ -23,6 +23,18 @@
       "first_seen_ts": 1796927139.9808123,
       "stage1_passed": false,
       "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo#8",
+      "title": "Fired-up Fury refuses to shake Joshua's hand at weigh-in",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cmx20j718vqyo",
+      "summary": "A charged-up Tyson Fury uses obscene language and refuses to shake Anthony Joshua's hand after weighing in 17lb heavier than his fellow Briton for their long-awaited heavyweight showdown.",
+      "published": "2026-12-10T18:53:57+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e44f/live/87a414f0-f4c8-11f1-9328-4b2948afd13d.jpg",
+      "first_seen_ts": 1796928932.4586997,
+      "stage1_passed": false,
+      "scrape_attempts": 0
     }
   ],
   "strict": [],
