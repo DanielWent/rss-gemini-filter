@@ -1,42 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo#1",
-      "title": "Apprentice star made 'millions' selling unproven treatment for illness and disease",
-      "link": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c39m1gwwdlgo",
-      "summary": "Experts reject Jessica Cunningham's claim that Belief Coding is \"science backed\".",
-      "published": "2026-12-10T00:54:07+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/126d/live/9d103f50-a84a-11f1-80f8-c33181935c5a.png",
-      "first_seen_ts": 1796865938.1649265,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do#2",
-      "title": "What can Germany's far-right AfD do with its new power in the east?",
-      "link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do",
-      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
-      "published": "2026-12-10T00:26:50+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/278e/live/3f9cd330-f3f7-11f1-a443-271e54337b63.jpg",
-      "first_seen_ts": 1796865938.1649265,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm75295er2d1o#2",
-      "title": "The Papers: '400K homeless for Christmas' and 'Nandy signals return of Elgin Marbles'",
-      "link": "https://www.bbc.co.uk/news/articles/cm75295er2d1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm75295er2d1o",
-      "summary": "New data on the number of people facing homelessness this Christmas leads Thursday's papers.",
-      "published": "2026-12-10T01:15:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4058/live/ee7fc890-f432-11f1-a177-cdd300155b36.jpg",
-      "first_seen_ts": 1796865938.1649265,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/c5m2lppz194no#2",
       "title": "GCHQ reveals code-cracking challenge in this year's Christmas card",
       "link": "https://www.bbc.co.uk/news/articles/c5m2lppz194no?at_medium=RSS&at_campaign=rss",
@@ -45,7 +9,7 @@
       "published": "2026-12-10T01:33:05+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3f9/live/fd5353c0-f3db-11f1-b3ea-7d6e4c523b25.jpg",
       "first_seen_ts": 1796867733.1705105,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0
     },
     {
@@ -57,31 +21,7 @@
       "published": "2026-12-10T01:27:35+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0153/live/c1141b50-f3fa-11f1-a443-271e54337b63.jpg",
       "first_seen_ts": 1796867733.1705105,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo#2",
-      "title": "I started a campaign to spot fake make-up after foundation bought online felt like burning",
-      "link": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo",
-      "summary": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
-      "published": "2026-12-10T01:28:27+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78f4/live/100102f0-f324-11f1-99b6-a35a62fa4264.jpg",
-      "first_seen_ts": 1796867733.1705105,
-      "stage1_passed": false,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo#2",
-      "title": "Militarised and fractured: 20 years of Mexico's drug war",
-      "link": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo",
-      "summary": "Joint Operation Michoac\u00e1n was meant to crush Mexico\u2019s violent organised crime gangs - but two decades later, the killings continue.",
-      "published": "2026-12-10T00:27:48+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b39/live/29be84f0-f3e8-11f1-bdba-ebb1423ae681.jpg",
-      "first_seen_ts": 1796867733.1705105,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0
     }
   ],
@@ -121,6 +61,18 @@
       "first_seen_ts": 1796867733.1705105,
       "stage1_passed": true,
       "scrape_attempts": 0
+    },
+    {
+      "id": "1796815222447679",
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o",
+      "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+      "published": "2026-12-10T03:04:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b19d/live/75a18410-f426-11f1-98bd-7b8833281694.jpg",
+      "first_seen_ts": 1796873128.14865,
+      "stage1_passed": true,
+      "scrape_attempts": 0
     }
   ],
   "grassroots_running": [],
@@ -131,42 +83,5 @@
   "google": [],
   "google_sports": [],
   "dcrainmaker": [],
-  "the5krunner": [
-    {
-      "id": "https://the5krunner.com/?p=150076",
-      "title": "STRYD adds heart rate straps \u2013 and maybe more sensors",
-      "link": "https://the5krunner.com/2026/12/10/stryd-heart-rate-monitor/",
-      "clean_link": "https://the5krunner.com/2026/12/10/stryd-heart-rate-monitor",
-      "summary": "<p><img alt=\"STRYD adds heart rate straps &#8211; and maybe more sensors\" class=\"attachment-large size-large\" height=\"471\" src=\"https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/09/data-src-image-d583dbbb-2929-43a6-9983-e57251b4b4401.png/w=1110,h=471\" style=\"height: auto;\" width=\"1110\" /></p>\n<p>Runners using only the phone app finally see pulse beside power. The bigger signal is that the Apple Watch app now handles Bluetooth pairing itself, which hints at CORE and muscle oxygen next.</p>\n<p>Read the full post at <a href=\"https://the5krunner.com/2026/12/10/stryd-heart-rate-monitor/\">STRYD adds heart rate straps &#8211; and maybe more sensors</a>. <a href=\"https://the5krunner.com\">the5krunner</a> is an independent endurance sports technology publication by tfk, with in-depth reviews of GPS watches, fitness trackers and cycling computers since 2010.</p>\n<p>If you use the5krunner professionally or find it valuable, please <a href=\"https://the5krunner.com/subscribe/\">support the site</a> (removes ads).</p>\n<p><a href=\"https://the5krunner.com/login/\">Supporter Login</a></p>\n<a href=\"https://the5krunner.com/rss-check-7h2k/\" rel=\"nofollow\"></a>",
-      "published": "2026-12-10T00:21:55+00:00",
-      "image_url": "https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/09/data-src-image-d583dbbb-2929-43a6-9983-e57251b4b4401.png/w=1110,h=471",
-      "first_seen_ts": 1796862327.9495487,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://the5krunner.com/?p=150104",
-      "title": "Forerunner 70 vs Forerunner 170 \u2013 what $50 more buys",
-      "link": "https://the5krunner.com/2026/12/10/forerunner-70-vs-170/",
-      "clean_link": "https://the5krunner.com/2026/12/10/forerunner-70-vs-170",
-      "summary": "<p><img alt=\"Forerunner 70 vs Forerunner 170 &#8211; what $50 more buys\" class=\"attachment-large size-large\" height=\"661\" src=\"https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/08/FR170-FR70-comparison-.jpg/w=1110,h=661\" style=\"height: auto;\" width=\"1110\" /></p>\n<p>Both run identical training software, so the extra money pays for hardware: a barometric altimeter, Garmin Pay, open water swimming and cycling power meter support. Parkrunners lose nothing by choosing the cheaper watch.</p>\n<p>Read the full post at <a href=\"https://the5krunner.com/2026/12/10/forerunner-70-vs-170/\">Forerunner 70 vs Forerunner 170 &#8211; what $50 more buys</a>. <a href=\"https://the5krunner.com\">the5krunner</a> is an independent endurance sports technology publication by tfk, with in-depth reviews of GPS watches, fitness trackers and cycling computers since 2010.</p>\n<p>If you use the5krunner professionally or find it valuable, please <a href=\"https://the5krunner.com/subscribe/\">support the site</a> (removes ads).</p>\n<p><a href=\"https://the5krunner.com/login/\">Supporter Login</a></p>\n<a href=\"https://the5krunner.com/rss-check-7h2k/\" rel=\"nofollow\"></a>",
-      "published": "2026-12-10T00:49:54+00:00",
-      "image_url": "https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/08/FR170-FR70-comparison-.jpg/w=1110,h=661",
-      "first_seen_ts": 1796864130.3218584,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "https://the5krunner.com/?p=150134",
-      "title": "Has Strava just topped $500m revenue?",
-      "link": "https://the5krunner.com/2026/12/10/strava-valuation-revenue-500m/",
-      "clean_link": "https://the5krunner.com/2026/12/10/strava-valuation-revenue-500m",
-      "summary": "<p><img alt=\"Has Strava just topped $500m revenue?\" class=\"attachment-large size-large\" height=\"581\" src=\"https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/01/strava-logo-files-for-ipo-image.png/w=1110,h=581\" style=\"height: auto;\" width=\"1110\" /></p>\n<p>Employees sold shares at $1bn more than the May 2025 price. The company never announced the milestone, and if it has missed it, buyers paid more for slower growth.</p>\n<p>Read the full post at <a href=\"https://the5krunner.com/2026/12/10/strava-valuation-revenue-500m/\">Has Strava just topped $500m revenue?</a>. <a href=\"https://the5krunner.com\">the5krunner</a> is an independent endurance sports technology publication by tfk, with in-depth reviews of GPS watches, fitness trackers and cycling computers since 2010.</p>\n<p>If you use the5krunner professionally or find it valuable, please <a href=\"https://the5krunner.com/subscribe/\">support the site</a> (removes ads).</p>\n<p><a href=\"https://the5krunner.com/login/\">Supporter Login</a></p>\n<a href=\"https://the5krunner.com/rss-check-7h2k/\" rel=\"nofollow\"></a>",
-      "published": "2026-12-10T01:43:22+00:00",
-      "image_url": "https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2026/01/strava-logo-files-for-ipo-image.png/w=1110,h=581",
-      "first_seen_ts": 1796867733.1705105,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    }
-  ]
+  "the5krunner": []
 }
