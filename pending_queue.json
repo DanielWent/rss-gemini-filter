@@ -47,6 +47,30 @@
       "first_seen_ts": 1796893964.5141594,
       "stage1_passed": false,
       "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo#4",
+      "title": "Labour Party investigating potential hack of members' details",
+      "link": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo",
+      "summary": "A party spokesperson said they had \"taken steps\" to contain the incident and reported it to authorities.",
+      "published": "2026-12-10T01:10:17+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b70/live/e0db3700-f406-11f1-a443-271e54337b63.jpg",
+      "first_seen_ts": 1796896527.8208282,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o#8",
+      "title": "Fury v Joshua - heavyweight title fight predictions",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/c6n4kql8x759o",
+      "summary": "Boxing stars and pundits predict who will come out on top when Tyson Fury and Anthony Joshua finally meet in their long-awaited heavyweight showdown.",
+      "published": "2026-12-10T09:46:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0be0/live/49489ad0-f3f8-11f1-a443-271e54337b63.jpg",
+      "first_seen_ts": 1796896527.8208282,
+      "stage1_passed": false,
+      "scrape_attempts": 0
     }
   ],
   "strict": [
@@ -83,6 +107,18 @@
       "published": "2026-12-09T16:38:46+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8968/live/b23bb720-f3ee-11f1-b8ff-c92a45682c89.jpg",
       "first_seen_ts": 1796894867.4951463,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796895634475690",
+      "title": "Labour Party investigating potential hack of members' details",
+      "link": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo",
+      "summary": "A party spokesperson said they had \"taken steps\" to contain the incident and reported it to authorities.",
+      "published": "2026-12-10T01:10:17+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b70/live/e0db3700-f406-11f1-a443-271e54337b63.jpg",
+      "first_seen_ts": 1796896527.8208282,
       "stage1_passed": true,
       "scrape_attempts": 0
     }
