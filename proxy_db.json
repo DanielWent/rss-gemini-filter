@@ -5,6 +5,30 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1796862913759983",
+        "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+        "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo",
+        "description": "The warming effect of El Ni\u00f1o stacked on top of human-induced climate change is forecast to raise global temperatures to unprecedented levels in 2027.",
+        "dedup_excerpt": "- Published The world is \"virtually certain\" to have its hottest year on record in 2027, according to climate scientists at the Met Office. Overall global temperatures are forecast to be between 1.58 and 1.82C above the average recorded in the years 1850-1900. This will surpass the current record - set in 2024 - by a significant margin. This is partly due to the warming effects of the strongest El",
+        "published": "2026-12-10T00:31:09+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
+        "id": "1796862913759982",
+        "title": "Why this super El Ni\u00f1o is raising new questions about our changing climate",
+        "link": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
+        "description": "A whopper, a monster, and on steroids. But is human-caused climate change making El Ni\u00f1o stronger?",
+        "dedup_excerpt": "Mind-blowing, jaw-dropping and unprecedented. A whopper, a monster, and on steroids. Climate scientists are generally quite cautious in their language. They agonise over individual words to carefully calibrate them with the evidence. So when they use those kinds of expressions, you take notice. They're talking about El Ni\u00f1o, one of the most important weather phenomena on Earth, which brings higher",
+        "published": "2026-12-10T00:27:23+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caa3/live/e2ee8240-f3e8-11f1-8195-9b194497d3ab.jpg",
+        "substance_score": 8,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/cr8943k4890lo#4",
         "title": "Elephant grave offers rare glimpse into life of early humans",
         "link": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
@@ -884,24 +908,6 @@
         "description": "Global walker Karl Bushby is almost within sight of his journey's end after 28 years away.",
         "published": "Sat, 31 Oct 2026 00:04:06 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/840c/live/7d897fe0-d12e-11f1-a94e-6dd2aca774ac.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cwdd8q8e9e9yo#5",
-        "title": "Canada stops using 'avalanche dogs' for rescues in Rocky Mountains, stirring outrage",
-        "link": "https://www.bbc.co.uk/news/articles/cwdd8q8e9e9yo?at_medium=RSS&at_campaign=rss",
-        "description": "A 55-year-old dog rescue programme that has found missing hikers and children in the Canadian wilderness was axed as part of government budget cuts.",
-        "published": "Fri, 30 Oct 2026 17:00:32 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b89/live/21c0d320-d485-11f1-a701-fddedf244c16.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cj04032rp5wro#5",
-        "title": "Gruffalo illustrator considering legal action against AI firms",
-        "link": "https://www.bbc.co.uk/news/articles/cj04032rp5wro?at_medium=RSS&at_campaign=rss",
-        "description": "Axel Scheffler believes firms breach copyright by reproducing his work in AI-generated Gruffalo images.",
-        "published": "Fri, 30 Oct 2026 05:49:37 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3305/live/7cbf47b0-d3c3-11f1-93e1-3b657b665bcf.jpg",
         "published_to_rss": true
       }
     ],
