@@ -51,54 +51,6 @@
   ],
   "strict": [
     {
-      "id": "1796912116312645",
-      "title": "Rangers ultra jailed for assaulting Ibrox steward",
-      "link": "https://www.bbc.co.uk/news/articles/crn4kdqn9xjdo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crn4kdqn9xjdo",
-      "summary": "Cameron Coughtrie punched Ian Paul unconscious after the Scottish Cup quarter-final at Ibrox on 8 March.",
-      "published": "2026-12-10T13:50:31+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5de0/live/931ad1a0-1b09-11f1-870b-03d961994130.jpg",
-      "first_seen_ts": 1796912730.5440218,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796913611816418",
-      "title": "Are West Ham's top-two hopes over before Christmas?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o",
-      "summary": "Scott Parker's comments after West Ham's defeat by Middlesbrough prompt the question: are the Hammers' top-two hopes already over?",
-      "published": "2026-12-10T14:09:46+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee36/live/7fafb7d0-f3f7-11f1-a443-271e54337b63.jpg",
-      "first_seen_ts": 1796914534.2537854,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796913611816417",
-      "title": "UK life expectancy at highest-ever level but north-south divide widens",
-      "link": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo",
-      "summary": "New data says UK women will on average live for 83 years and men 79, although people born in Glasgow and Blackpool are set to have shorter lives.",
-      "published": "2026-12-10T14:04:30+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a9e/live/54feed50-f49a-11f1-a11e-7d1d67700488.jpg",
-      "first_seen_ts": 1796914534.2537854,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796913611816416",
-      "title": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o",
-      "summary": "Tactics: How Real Madrid beat Arsenal in Champions League.",
-      "published": "2026-12-10T13:47:11+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3613/live/a71413c0-f483-11f1-aca7-67635249aad1.jpg",
-      "first_seen_ts": 1796914534.2537854,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
       "id": "1796909117905619",
       "title": "Holders Coleraine to face Ards in Irish Cup sixth round",
       "link": "https://www.bbc.co.uk/sport/articles/cw33gy15v4exo?at_medium=RSS&at_campaign=rss",
@@ -171,6 +123,18 @@
       "scrape_attempts": 0
     },
     {
+      "id": "1796912116312645",
+      "title": "Rangers ultra jailed for assaulting Ibrox steward",
+      "link": "https://www.bbc.co.uk/news/articles/crn4kdqn9xjdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crn4kdqn9xjdo",
+      "summary": "Cameron Coughtrie punched Ian Paul unconscious after the Scottish Cup quarter-final at Ibrox on 8 March.",
+      "published": "2026-12-10T13:50:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5de0/live/931ad1a0-1b09-11f1-870b-03d961994130.jpg",
+      "first_seen_ts": 1796912730.5440218,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
       "id": "1796912116312644",
       "title": "England told to stay vigilant after armed robbery near hotel",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
@@ -191,6 +155,78 @@
       "published": "2026-12-10T14:08:50+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8114/live/2bca64f0-f300-11f1-b77b-4144a083dc41.jpg",
       "first_seen_ts": 1796912730.5440218,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796913611816418",
+      "title": "Are West Ham's top-two hopes over before Christmas?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c84gn5yd6qq2o",
+      "summary": "Scott Parker's comments after West Ham's defeat by Middlesbrough prompt the question: are the Hammers' top-two hopes already over?",
+      "published": "2026-12-10T14:09:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee36/live/7fafb7d0-f3f7-11f1-a443-271e54337b63.jpg",
+      "first_seen_ts": 1796914534.2537854,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796913611816417",
+      "title": "UK life expectancy at highest-ever level but north-south divide widens",
+      "link": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmrlgwj2w19eo",
+      "summary": "New data says UK women will on average live for 83 years and men 79, although people born in Glasgow and Blackpool are set to have shorter lives.",
+      "published": "2026-12-10T14:04:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a9e/live/54feed50-f49a-11f1-a11e-7d1d67700488.jpg",
+      "first_seen_ts": 1796914534.2537854,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796913611816416",
+      "title": "'We knew how to exploit their DNA' - how Mourinho undid Arsenal's press",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmq8l10qykl3o",
+      "summary": "Tactics: How Real Madrid beat Arsenal in Champions League.",
+      "published": "2026-12-10T13:47:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3613/live/a71413c0-f483-11f1-aca7-67635249aad1.jpg",
+      "first_seen_ts": 1796914534.2537854,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796915128473036",
+      "title": "Two men arrested after man murdered on night out in Glasgow",
+      "link": "https://www.bbc.co.uk/news/articles/c64gny8mxww3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c64gny8mxww3o",
+      "summary": "Police say Norman Christie, 58, from Aberdeen was pronounced dead in the early hours of Tuesday.",
+      "published": "2026-12-10T14:48:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49eb/live/40f4f8d0-f4aa-11f1-8a37-6ddfb44ce7fc.jpg",
+      "first_seen_ts": 1796916333.7961442,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796915128473034",
+      "title": "Burnham says BBC funding leaks were unfortunate but could help shape plans",
+      "link": "https://www.bbc.co.uk/news/articles/ckqx51e1prvgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckqx51e1prvgo",
+      "summary": "The government is set to publish a white paper on the future funding of the BBC next week.",
+      "published": "2026-12-10T14:19:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d99/live/7fa8e020-f49e-11f1-9cf6-916ee17e48f6.png",
+      "first_seen_ts": 1796916333.7961442,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "1796915128473033",
+      "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+      "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo",
+      "summary": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+      "published": "2026-12-10T14:17:21+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31e/live/e363a8a0-f4a0-11f1-8195-9b194497d3ab.jpg",
+      "first_seen_ts": 1796916333.7961442,
       "stage1_passed": true,
       "scrape_attempts": 0
     }
@@ -256,6 +292,30 @@
       "published": "2026-12-10T14:28:53+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2024/11/05/10/42/Glasgow-Green-fireworks.jpeg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1796914534.2537854,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "9498578",
+      "title": "Exclusive D\u2019YAVOL X x Golden Goose trainers sell out",
+      "link": "https://www.glasgowworld.com/must-read/exclusive-dyavol-x-x-golden-goose-trainers-sell-out-9498578",
+      "clean_link": "https://www.glasgowworld.com/must-read/exclusive-dyavol-x-x-golden-goose-trainers-sell-out-9498578",
+      "summary": "<p>The D'YAVOL X and Golden Goose collaboration has had a great response from consumers, with both of its exclusive Super-Star sneaker styles selling out a couple of days after the launch.  </p>",
+      "published": "2026-12-10T15:20:41+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/15/11/D-YAVOL-X-and-Golden-Goose-Collaboration-Sees-Both-Exclusive-Super-Star-Sty.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "first_seen_ts": 1796916333.7961442,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "9498523",
+      "title": "AJ vs Fury: Do fans really care?",
+      "link": "https://www.glasgowworld.com/must-read/aj-vs-fury-do-fans-really-care-9498523",
+      "clean_link": "https://www.glasgowworld.com/must-read/aj-vs-fury-do-fans-really-care-9498523",
+      "summary": "<p>Despite years of build-up, a majority of Brits say they won't watch Friday's fight in Cardiff </p>",
+      "published": "2026-12-10T15:09:51+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/15/23/unnamed.jpg?width=1200&auto=webp&trim=0%2C1%2C3%2C0",
+      "first_seen_ts": 1796916333.7961442,
       "stage1_passed": false,
       "scrape_attempts": 0
     }
