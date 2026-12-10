@@ -1,5 +1,18 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo#1",
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
+      "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+      "published": "2026-12-10T05:49:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+      "first_seen_ts": 1796882132.0426009,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    }
+  ],
   "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
@@ -9,5 +22,18 @@
   "google": [],
   "google_sports": [],
   "dcrainmaker": [],
-  "the5krunner": []
+  "the5krunner": [
+    {
+      "id": "https://the5krunner.com/?p=150157",
+      "title": "#9 Trademark & Patent Filing: Week Ending 10 December 2026",
+      "link": "https://the5krunner.com/2026/12/10/9-trademark-patent-filing-week-ending-10-december-2026/",
+      "clean_link": "https://the5krunner.com/2026/12/10/9-trademark-patent-filing-week-ending-10-december-2026",
+      "summary": "<p><img alt=\"#9 Trademark &#038; Patent Filing: Week Ending 10 December 2026\" class=\"attachment-large size-large\" height=\"583\" src=\"https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2010/06/Deep-dive-Fix-Files-Asset-2The-Deep-Dive-Fix-files.png/w=1110,h=583\" style=\"height: auto;\" width=\"1110\" /></p>\n<p>Log in to read the rest The opening of every post is free for everyone. What follows here is for Followers. It is also protected against AI scraping and content&#8230; </p>\n<p>Read the full post at <a href=\"https://the5krunner.com/2026/12/10/9-trademark-patent-filing-week-ending-10-december-2026/\">#9 Trademark &#038; Patent Filing: Week Ending 10 December 2026</a>. <a href=\"https://the5krunner.com\">the5krunner</a> is an independent endurance sports technology publication by tfk, with in-depth reviews of GPS watches, fitness trackers and cycling computers since 2010.</p>\n<p>If you use the5krunner professionally or find it valuable, please <a href=\"https://the5krunner.com/subscribe/\">support the site</a> (removes ads).</p>\n<p><a href=\"https://the5krunner.com/login/\">Supporter Login</a></p>\n<a href=\"https://the5krunner.com/rss-check-7h2k/\" rel=\"nofollow\"></a>",
+      "published": "2026-12-10T05:51:21+00:00",
+      "image_url": "https://imagedelivery.net/_jGo7Cp8DLHLbI9FzBn6-Q/the5krunner.com/2010/06/Deep-dive-Fix-Files-Asset-2The-Deep-Dive-Fix-files.png/w=1110,h=583",
+      "first_seen_ts": 1796882132.0426009,
+      "stage1_passed": true,
+      "scrape_attempts": 0
+    }
+  ]
 }
