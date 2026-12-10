@@ -59,54 +59,42 @@
       "first_seen_ts": 1796885729.4982955,
       "stage1_passed": false,
       "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o#4",
+      "title": "'I thought I was going to drown': Factory worker's ordeal in pit of cheese waste",
+      "link": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm20qkgk41k3o",
+      "summary": "Ian McLatchie spent 10 minutes submerged up to his chest in effluent at a dairy plant in Scotland.",
+      "published": "2026-12-10T06:13:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa38/live/d7975450-e36f-11f1-a094-5fdc692f3e33.jpg",
+      "first_seen_ts": 1796887534.244585,
+      "stage1_passed": false,
+      "scrape_attempts": 0
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go#4",
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go",
+      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+      "published": "2026-12-10T06:56:45+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/523a/live/b4d8de80-f462-11f1-a11e-7d1d67700488.jpg",
+      "first_seen_ts": 1796887534.244585,
+      "stage1_passed": false,
+      "scrape_attempts": 0
     }
   ],
   "strict": [
     {
-      "id": "1796883610836353",
-      "title": "Andrew Tate charged in UK with sexual activity with a child",
-      "link": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6jeqpj7zvwjo",
-      "summary": "Prosecutors say there is sufficient evidence to bring charges against the former kickboxer who is in custody in the US.",
-      "published": "2026-12-09T17:20:29+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01f4/live/c6713ac0-f426-11f1-8195-9b194497d3ab.jpg",
-      "first_seen_ts": 1796885729.4982955,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796882116246964",
-      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
-      "link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo",
-      "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
-      "published": "2026-12-10T05:49:20+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
-      "first_seen_ts": 1796885729.4982955,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796882116246962",
-      "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
-      "link": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo",
-      "summary": "Vance\u2019s statements after the party's midterms defeat have rankled some, while others are waiting to see how the race shapes up.",
-      "published": "2026-12-10T00:30:51+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/270a/live/93a59830-f420-11f1-a11e-7d1d67700488.jpg",
-      "first_seen_ts": 1796885729.4982955,
-      "stage1_passed": true,
-      "scrape_attempts": 0
-    },
-    {
-      "id": "1796882116246961",
-      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
-      "link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o",
-      "summary": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
-      "published": "2026-12-10T00:28:17+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ba6/live/57d7a0f0-f3b7-11f1-a20d-45780e565f8f.jpg",
-      "first_seen_ts": 1796885729.4982955,
+      "id": "1796886611512088",
+      "title": "Turner Prize puts town in 'creative universe'",
+      "link": "https://www.bbc.co.uk/news/articles/crd91p4v03k9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crd91p4v03k9o",
+      "summary": "Thousands or people from all over the world visit Middlesbrough to see the Turner Prize exhibition.",
+      "published": "2026-12-10T06:09:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e4c/live/e709fbf0-f3fe-11f1-a443-271e54337b63.jpg",
+      "first_seen_ts": 1796887534.244585,
       "stage1_passed": true,
       "scrape_attempts": 0
     }
