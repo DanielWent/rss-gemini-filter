@@ -1,5 +1,32 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo#1",
+      "title": "MP Sultana quits Your Party she founded with Corbyn",
+      "link": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo",
+      "summary": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\".",
+      "published": "2026-12-11T21:53:55+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bade/live/e5164670-4df3-11f1-8191-8bac3ae59130.jpg",
+      "first_seen_ts": 1797029727.5947456,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o#8",
+      "title": "Littler sweeps past Kist to start Worlds title defence",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o",
+      "summary": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
+      "published": "2026-12-11T22:52:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88c9/live/ec26b3b0-f5ae-11f1-a91f-914b36730f79.jpg",
+      "first_seen_ts": 1797029727.5947456,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1797026117403191",
@@ -23,6 +50,19 @@
       "published": "2026-12-11T21:21:32+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b6/live/e7535550-f590-11f1-9a25-eb54c6bfc352.jpg",
       "first_seen_ts": 1797027929.7947564,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797029127588507",
+      "title": "Littler sweeps past Kist to start Worlds title defence",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o",
+      "summary": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
+      "published": "2026-12-11T22:25:42+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88c9/live/ec26b3b0-f5ae-11f1-a91f-914b36730f79.jpg",
+      "first_seen_ts": 1797029727.5947456,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
