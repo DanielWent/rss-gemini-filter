@@ -64,75 +64,9 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o#1",
-      "title": "Is a white Christmas forecast for the UK this year?",
-      "link": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o",
-      "summary": "With a two weeks to go until Christmas Day, Simon King explains what the chances are of it being a white Christmas this year.",
-      "published": "2026-12-11T01:06:13+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c74f/live/86e89650-f48a-11f1-82ed-d7a9ea026b70.png",
-      "first_seen_ts": 1796952328.8462858,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1796952609979174",
-      "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-      "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo",
-      "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-      "published": "2026-12-11T00:00:21+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9598/live/bd17bb50-f4f5-11f1-8ada-9d5f32ac7284.jpg",
-      "first_seen_ts": 1796954127.9206545,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1796952609979172",
-      "title": "Weekly quiz: How much did Diana's 'revenge dress' sell for at auction?",
-      "link": "https://www.bbc.co.uk/news/articles/c6174ywj1dxyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6174ywj1dxyo",
-      "summary": "How much attention did you pay to what happened in the world over the past seven days?",
-      "published": "2026-12-10T18:53:13+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7192/live/10d9f450-f4c5-11f1-8195-9b194497d3ab.jpg",
-      "first_seen_ts": 1796954127.9206545,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1796958608388523",
-      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
-      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
-      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
-      "published": "2026-12-11T03:02:59+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ef1/live/e6818070-f50e-11f1-a177-cdd300155b36.jpg",
-      "first_seen_ts": 1796959528.6105773,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1796958608388521",
-      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
-      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-      "published": "2026-12-11T02:42:20+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
-      "first_seen_ts": 1796959528.6105773,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
