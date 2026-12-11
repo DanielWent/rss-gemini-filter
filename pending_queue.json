@@ -14,21 +14,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1796993112091660",
-      "title": "Believing the beauty blaggers cost me thousands of pounds",
-      "link": "https://www.bbc.co.uk/news/articles/c3x29nv59w07o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c3x29nv59w07o",
-      "summary": "A BBC investigation reveals the bosses linked to serious claims of financial loss and mis-selling.",
-      "published": "2026-12-11T06:11:02+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a29/live/d7d9ed30-ee94-11f1-abd1-5701c4c00f42.jpg",
-      "first_seen_ts": 1796995536.7044775,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
