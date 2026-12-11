@@ -53,6 +53,45 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o#1",
+      "title": "Labour Party systems offline over weekend after data hack",
+      "link": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o",
+      "summary": "The Information Commissioner's Office (ICO) confirmed Labour has made a formal report of a data breach.",
+      "published": "2026-12-11T18:21:16+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b70/live/e0db3700-f406-11f1-a443-271e54337b63.jpg",
+      "first_seen_ts": 1797013531.8257203,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo#1",
+      "title": "No decision has been made on BBC funding yet, says Burnham",
+      "link": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo",
+      "summary": "The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation.",
+      "published": "2026-12-11T18:06:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d79e/live/a5521cf0-f58a-11f1-9a25-eb54c6bfc352.jpg",
+      "first_seen_ts": 1797013531.8257203,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo#8",
+      "title": "What time are the ringwalks? All you need to know about Fury v Joshua",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/c83vg55exrgxo",
+      "summary": "All you need to know about the WBA 'super' heavyweight world-title fight between Tyson Fury and Anthony Joshua in Cardiff.",
+      "published": "2026-12-11T06:42:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e76/live/406cd0d0-e727-11f1-914b-6d226d813a52.jpg",
+      "first_seen_ts": 1797013531.8257203,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo#2",
       "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
       "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
@@ -66,34 +105,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797011111072942",
-      "title": "Duckett relishing 'fresh start' post Bazball",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no",
-      "summary": "England opener Ben Duckett is relishing a \"fresh start\" under new coach Stephen Fleming after acknowledging the Test side needed to evolve from the Bazball era.",
-      "published": "2026-12-11T17:38:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/288f/live/95e4c460-f581-11f1-9aeb-93c1e64a38f2.jpg",
-      "first_seen_ts": 1797011726.522779,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797011111072941",
-      "title": "Former Police Scotland worker raped two women while they slept",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgr8gmk0xpo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6kgr8gmk0xpo",
-      "summary": "The High Court in Glasgow heard that Derek Harvey also sexually assaulted another woman during his string of crimes.",
-      "published": "2026-12-11T17:27:31+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6cb0/live/dbe71a00-f584-11f1-9aeb-93c1e64a38f2.jpg",
-      "first_seen_ts": 1797011726.522779,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
