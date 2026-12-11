@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o#4",
+      "title": "Who is Time Person of The Year Dario Amodei?",
+      "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o",
+      "summary": "It comes as advances made by AI are triggering increased concerns about the technology.",
+      "published": "2026-12-11T04:44:15+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f21/live/e87a72a0-f500-11f1-9150-619ae925e2e7.jpg",
+      "first_seen_ts": 1796968530.7047017,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#4",
       "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
       "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
