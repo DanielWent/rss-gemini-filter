@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o#1",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "published": "2026-12-11T19:32:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg",
+      "first_seen_ts": 1797018928.35028,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo#2",
       "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
       "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
@@ -50,6 +63,32 @@
       "published": "2026-12-11T19:03:27+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/4e6f1ad0-ed8a-11f1-97fd-45a1fb62e199.jpg",
       "first_seen_ts": 1797017142.9773865,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797018616010511",
+      "title": "Eritrea threatens UK with 'reciprocal measures' over visa ban",
+      "link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck0evj8pw5j7o",
+      "summary": "The Eritrean government has accused the Home Secretary of misrepresenting its position on migrant returns.",
+      "published": "2026-12-11T19:32:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/717e/live/440bc720-f599-11f1-8f17-fd95af60f585.jpg",
+      "first_seen_ts": 1797018928.35028,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797018616010510",
+      "title": "Malta fail in request to switch Scotland date",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cvze72kx04y1o",
+      "summary": "Malta fail with their request to have their Euro 2028 qualifier at home to Scotland switched away from Good Friday.",
+      "published": "2026-12-11T19:27:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5258/live/30a95080-f599-11f1-8f17-fd95af60f585.jpg",
+      "first_seen_ts": 1797018928.35028,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
