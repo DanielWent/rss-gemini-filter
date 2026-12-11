@@ -14,6 +14,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo#2",
+      "title": "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
+      "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo",
+      "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death.",
+      "published": "2026-12-11T14:55:06+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60b2/live/6df26030-f56c-11f1-9d6e-911d62292df9.jpg",
+      "first_seen_ts": 1797002740.8919814,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o#8",
+      "title": "Man Utd 'on a race to believe' - Pochettino",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o",
+      "summary": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.",
+      "published": "2026-12-11T14:49:35+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76fd/live/992c2500-f572-11f1-9d6e-911d62292df9.jpg",
+      "first_seen_ts": 1797002740.8919814,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o#4",
       "title": "NHS contract with Palantir to cost three times original estimate",
       "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
@@ -27,47 +53,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1796997611360789",
-      "title": "Judges reject appeal for rapist Goodwillie to face private prosecution",
-      "link": "https://www.bbc.co.uk/news/articles/c6zjr8lm4pz8o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6zjr8lm4pz8o",
-      "summary": "A civil action previously found the former Scotland footballer raped Denise Clair at a flat in Armadale in January 2011.",
-      "published": "2026-12-11T13:46:44+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/146d/live/4762c9b0-f53e-11f1-9603-853cf5de6bc0.png",
-      "first_seen_ts": 1796999127.1826444,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797000617403838",
-      "title": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o",
-      "summary": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast.",
-      "published": "2026-12-11T14:42:38+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd0a/live/296e53e0-f56e-11f1-9c5a-ffdeb61614b4.jpg",
-      "first_seen_ts": 1797000933.5850759,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797000617403836",
-      "title": "Unpublished John le Carr\u00e9 Smiley novel discovered",
-      "link": "https://www.bbc.co.uk/news/articles/cm93r2v42xd6o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm93r2v42xd6o",
-      "summary": "The End of the Line was uncovered at the University of Oxford's Bodleian Libraries by an academic.",
-      "published": "2026-12-11T11:38:48+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b685/live/e1991c60-f551-11f1-a3b0-edb0cfb0b68a.jpg",
-      "first_seen_ts": 1797000933.5850759,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
