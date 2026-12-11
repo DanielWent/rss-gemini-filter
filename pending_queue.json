@@ -40,60 +40,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797014113749833",
-      "title": "Labour Party systems offline over weekend after data hack",
-      "link": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c39w92ww4qr2o",
-      "summary": "The Information Commissioner's Office (ICO) confirmed Labour has made a formal report of a data breach.",
-      "published": "2026-12-11T18:21:16+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b70/live/e0db3700-f406-11f1-a443-271e54337b63.jpg",
-      "first_seen_ts": 1797015334.9237094,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797014113749831",
-      "title": "First look at Ruth Jones and Steve Speirs comedy '35 years in the making'",
-      "link": "https://www.bbc.co.uk/news/articles/crpdwp031jn5o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crpdwp031jn5o",
-      "summary": "BBC comedy Better Later follows two unlikely friends as they navigate life and \"dodgy knees\".",
-      "published": "2026-12-11T18:08:17+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/221a/live/a1458f50-f41f-11f1-b8bd-d3908260e3b1.jpg",
-      "first_seen_ts": 1797015334.9237094,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797014113749830",
-      "title": "No decision has been made on BBC funding yet, says Burnham",
-      "link": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c95y1zyyvd1lo",
-      "summary": "The prime minister tells the BBC he wants to find a solution that maximises public support for the corporation.",
-      "published": "2026-12-11T18:06:30+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d79e/live/a5521cf0-f58a-11f1-9a25-eb54c6bfc352.jpg",
-      "first_seen_ts": 1797015334.9237094,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797014113749823",
-      "title": "Baby girl's rare condition spotted after she couldn't lift her head up",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg28ljg6njo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqvg28ljg6njo",
-      "summary": "Gracie-Jo's mum says she has been showing signs of improvement, even giggling for the first time.",
-      "published": "2026-12-11T06:25:09+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b4c/live/305c5c70-ee5b-11f1-b874-cd6f22e3a956.jpg",
-      "first_seen_ts": 1797015334.9237094,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
