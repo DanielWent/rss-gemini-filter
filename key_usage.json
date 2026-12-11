@@ -43,6 +43,10 @@
       "gemini-3.7-flash": {
         "daily_requests": 1,
         "exhausted": false
+      },
+      "gemini-3.8-flash": {
+        "daily_requests": 1,
+        "exhausted": false
       }
     },
     "552b9a0c435a4789": {

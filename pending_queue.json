@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o#4",
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+      "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "published": "2026-12-11T13:53:36+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
+      "first_seen_ts": 1796999127.1826444,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o#4",
       "title": "NHS contract with Palantir to cost three times original estimate",
       "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
@@ -14,7 +27,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1796997611360789",
+      "title": "Judges reject appeal for rapist Goodwillie to face private prosecution",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjr8lm4pz8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6zjr8lm4pz8o",
+      "summary": "A civil action previously found the former Scotland footballer raped Denise Clair at a flat in Armadale in January 2011.",
+      "published": "2026-12-11T13:46:44+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/146d/live/4762c9b0-f53e-11f1-9603-853cf5de6bc0.png",
+      "first_seen_ts": 1796999127.1826444,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
