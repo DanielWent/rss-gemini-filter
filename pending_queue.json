@@ -1,28 +1,15 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o#1",
-      "title": "Professional footballers face 'double the risk' of motor neurone disease",
-      "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o",
-      "summary": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
-      "published": "2026-12-11T00:18:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc06/live/2021cfe0-f494-11f1-95e4-7551c3b45a6e.jpg",
-      "first_seen_ts": 1796948744.9618156,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o#8",
-      "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o",
-      "summary": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
-      "published": "2026-12-10T23:55:41+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c1f/live/46d4e890-f4f1-11f1-a5fc-d3cea71a83a2.png",
-      "first_seen_ts": 1796948744.9618156,
-      "stage1_passed": false,
+      "id": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o#1",
+      "title": "Is a white Christmas forecast for the UK this year?",
+      "link": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o",
+      "summary": "With a two weeks to go until Christmas Day, Simon King explains what the chances are of it being a white Christmas this year.",
+      "published": "2026-12-11T01:06:13+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c74f/live/86e89650-f48a-11f1-82ed-d7a9ea026b70.png",
+      "first_seen_ts": 1796952328.8462858,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
@@ -37,6 +24,32 @@
       "published": "2026-12-11T00:18:04+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc06/live/2021cfe0-f494-11f1-95e4-7551c3b45a6e.jpg",
       "first_seen_ts": 1796950526.7479818,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1796951115249529",
+      "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+      "link": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo",
+      "summary": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
+      "published": "2026-12-11T01:04:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c57/live/d23603b0-f3ed-11f1-8b6e-afff613566be.png",
+      "first_seen_ts": 1796952328.8462858,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1796951115249528",
+      "title": "The Papers: 'Titan of TV' and 'Passports of Royals and ex-PMs hacked'",
+      "link": "https://www.bbc.co.uk/news/articles/cv98x29wnxnjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cv98x29wnxnjo",
+      "summary": "Many of the papers focus on the death of Eamonn Holmes, one of the UK's best-know daytime TV presenters.",
+      "published": "2026-12-11T00:57:41+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e560/live/83f058c0-f4e9-11f1-8b27-0d794c29198a.png",
+      "first_seen_ts": 1796952328.8462858,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
