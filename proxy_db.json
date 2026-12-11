@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1796969108918737",
+        "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+        "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o",
+        "description": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+        "dedup_excerpt": "- Published Scientists are attempting to solve a skeleton mystery at the Tower of London. Last year, archaeologists discovered the remains of more than 20 individuals in the biggest excavation at the Royal palace for 30 years. The skeletons span 600 years, dating from the 11th Century, around the time the Tower was built, to the 17th Century. Now the BBC has been given exclusive access to the rese",
+        "published": "2026-12-11T06:02:24+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cea5/live/199b8860-eff7-11f1-94e8-f5fc2bd6120d.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1796862913759983",
         "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
         "link": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo",
@@ -899,15 +911,6 @@
         "description": "The amount of debt held by data centres is measured in the tens of billions of pounds.",
         "published": "Sun, 01 Nov 2026 01:37:26 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16f5/live/d2c08770-d493-11f1-93e1-3b657b665bcf.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cq8rz38jr50go#2",
-        "title": "He left 28 years ago, now after 36,000 miles Karl Bushby is almost home",
-        "link": "https://www.bbc.co.uk/news/articles/cq8rz38jr50go?at_medium=RSS&at_campaign=rss",
-        "description": "Global walker Karl Bushby is almost within sight of his journey's end after 28 years away.",
-        "published": "Sat, 31 Oct 2026 00:04:06 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/840c/live/7d897fe0-d12e-11f1-a94e-6dd2aca774ac.jpg",
         "published_to_rss": true
       }
     ],
