@@ -141,6 +141,10 @@
       "gemini-3.5-flash-lite": {
         "daily_requests": 1,
         "exhausted": false
+      },
+      "gemini-3.8-flash": {
+        "daily_requests": 1,
+        "exhausted": false
       }
     },
     "b567919d0c3a5a85": {

@@ -40,7 +40,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797017111790642",
+      "title": "How quiet man Morrison put the boing back in the Baggies",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo",
+      "summary": "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.",
+      "published": "2026-12-11T19:03:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/4e6f1ad0-ed8a-11f1-97fd-45a1fb62e199.jpg",
+      "first_seen_ts": 1797017142.9773865,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
