@@ -14,6 +14,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cm752x02zy57o#1",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o",
+      "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+      "published": "2026-12-11T06:02:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cea5/live/199b8860-eff7-11f1-94e8-f5fc2bd6120d.jpg",
+      "first_seen_ts": 1796970325.4176946,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o#2",
+      "title": "'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o",
+      "summary": "Father Luke Dobson is at odds with his congregation over his participation in \u2018Christian nationalism\u2019 events.",
+      "published": "2026-12-11T06:00:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c528/live/506e68e0-f4bf-11f1-a11e-7d1d67700488.png",
+      "first_seen_ts": 1796970325.4176946,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#4",
       "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
       "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
@@ -27,7 +53,34 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1796969108918737",
+      "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+      "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o",
+      "summary": "The remains span 600 years, from when the Tower was built in the 11th Century to the 17th Century.",
+      "published": "2026-12-11T06:02:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cea5/live/199b8860-eff7-11f1-94e8-f5fc2bd6120d.jpg",
+      "first_seen_ts": 1796970325.4176946,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1796969108918734",
+      "title": "'We've been hijacked' - parishioners' anger over vicar's speech at Tommy Robinson event",
+      "link": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqgkl6rgvjv3o",
+      "summary": "Father Luke Dobson is at odds with his congregation over his participation in \u2018Christian nationalism\u2019 events.",
+      "published": "2026-12-11T06:00:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c528/live/506e68e0-f4bf-11f1-a11e-7d1d67700488.png",
+      "first_seen_ts": 1796970325.4176946,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
