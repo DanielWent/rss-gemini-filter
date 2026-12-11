@@ -14,6 +14,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o#4",
+      "title": "Senate moves closer to averting US government shutdown",
+      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+      "summary": "The Senate advances spending legislation already passed by the House, paving the way for a final vote later on Friday.",
+      "published": "2026-12-11T19:48:16+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+      "first_seen_ts": 1797020732.1740704,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo#2",
       "title": "Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems",
       "link": "https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss",
@@ -92,6 +105,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797020111103922",
+      "title": "Senate moves closer to averting US government shutdown",
+      "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o",
+      "summary": "The Senate advances spending legislation already passed by the House, paving the way for a final vote later on Friday.",
+      "published": "2026-12-11T19:48:16+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+      "first_seen_ts": 1797020732.1740704,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
@@ -120,6 +146,19 @@
       "published": "2026-12-11T18:30:26+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/11/05/17/53/Marti-Pellow-will-star-in-Scrooge-the-Musical-at-the-SEC-Armadillo-in-Glasgow.jpeg?width=1200&auto=webp&trim=125%2C695%2C629%2C816",
       "first_seen_ts": 1797015334.9237094,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9490248",
+      "title": "Boots\u2019 latest \u00a335 Beauty Icons gift set contains more than \u00a385 worth of viral ONE/SIZE makeup",
+      "link": "https://www.glasgowworld.com/recommended/boots-beauty-icons-gift-set-boots-one-size-gift-set-one-size-makeup-boots-christmas-gifts-2026-boots-beauty-deals-festive-9500989",
+      "clean_link": "https://www.glasgowworld.com/recommended/boots-beauty-icons-gift-set-boots-one-size-gift-set-one-size-makeup-boots-christmas-gifts-2026-boots-beauty-deals-festive-9500989",
+      "summary": "<p>Boots has teamed up with cult makeup brand ONE/SIZE for its latest Beauty Icons drop, offering shoppers a saving of more than \u00a350.</p>",
+      "published": "2026-12-11T20:00:22+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/07/12/41/Festive-ONE_SIZE-Beauty-Gift-Set.png?width=1200&auto=webp&trim=0%2C30%2C0%2C340",
+      "first_seen_ts": 1797020732.1740704,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
