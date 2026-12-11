@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o#8",
+      "title": "Have Newcastle made a mistake letting Woltemade go?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o",
+      "summary": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.",
+      "published": "2026-12-11T07:45:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddb0/live/17636040-f3a8-11f1-b64c-832f19e17473.png",
+      "first_seen_ts": 1796977528.638234,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o#4",
       "title": "Who is Time Person of The Year Dario Amodei?",
       "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
@@ -40,6 +53,32 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1796976611319908",
+      "title": "Have Newcastle made a mistake letting Woltemade go?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o",
+      "summary": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.",
+      "published": "2026-12-11T07:45:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddb0/live/17636040-f3a8-11f1-b64c-832f19e17473.png",
+      "first_seen_ts": 1796977528.638234,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1796976611319907",
+      "title": "Too late to sign Fernandes? FPL gameweek 15 dilemmas",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cr868ey95edeo",
+      "summary": "Bring in Bruno Fernandes? Stick with the Arsenal defence? The dilemmas facing Fantasy Premier League managers for gameweek 15.",
+      "published": "2026-12-11T07:44:16+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df1f/live/7a5ef390-f24e-11f1-ab47-41c52e61b6df.png",
+      "first_seen_ts": 1796977528.638234,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
@@ -55,6 +94,19 @@
       "published": "2026-12-11T07:30:35+00:00",
       "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjZjYmFlOTIzLTQ2M2EtNGRiNS04NDlhLTEwM2QxNTU1OTA4MjozMzNjYWUwYi01NWNkLTQ4YjEtOGMyZS1iYTY4ZTU3M2U2Nzc=.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1796975729.4440067,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9497550",
+      "title": "The beauty gadgets worth spending money on this Christmas, including a clever LED face mask and smart ring",
+      "link": "https://www.glasgowworld.com/recommended/beauty-gadgets-christmas-led-face-mask-smart-ring-9499502",
+      "clean_link": "https://www.glasgowworld.com/recommended/beauty-gadgets-christmas-led-face-mask-smart-ring-9499502",
+      "summary": "<p>Whether you're shopping for a beauty lover, a fitness enthusiast or someone who loves a bit of clever technology, these Renpho gadgets make interesting Christmas gift ideas.</p>",
+      "published": "2026-12-11T07:58:58+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/10/23/14/18/RENPHO-Artemis-LED-Light-Soft-Mask.jpeg?width=1200&auto=webp&trim=0%2C52%2C0%2C52",
+      "first_seen_ts": 1796977528.638234,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
