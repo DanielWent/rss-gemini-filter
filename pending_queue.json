@@ -40,6 +40,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo#1",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+      "published": "2026-12-11T03:02:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ef1/live/e6818070-f50e-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1796959528.6105773,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o#4",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "published": "2026-12-11T02:42:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+      "first_seen_ts": 1796959528.6105773,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o#1",
       "title": "Is a white Christmas forecast for the UK this year?",
       "link": "https://www.bbc.co.uk/weather/articles/cv36gywrn4w8o?at_medium=RSS&at_campaign=rss",
@@ -76,6 +102,32 @@
       "published": "2026-12-10T18:53:13+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7192/live/10d9f450-f4c5-11f1-8195-9b194497d3ab.jpg",
       "first_seen_ts": 1796954127.9206545,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1796958608388523",
+      "title": "Government investigating breach appearing to expose royals and ex-PMs' passports",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo",
+      "summary": "The security researcher at the centre of the breach has shared redacted documents he says belong to the Duke and Duchess of Sussex.",
+      "published": "2026-12-11T03:02:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ef1/live/e6818070-f50e-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1796959528.6105773,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1796958608388521",
+      "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
+      "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o",
+      "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+      "published": "2026-12-11T02:42:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+      "first_seen_ts": 1796959528.6105773,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
