@@ -25,23 +25,35 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    }
-  ],
-  "strict": [
+    },
     {
-      "id": "1797059110560282",
-      "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo",
-      "summary": "Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.",
-      "published": "2026-12-12T06:21:30+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f83e/live/7887bcb0-f5ea-11f1-b778-0da7cfac2053.jpg",
-      "first_seen_ts": 1797060331.2707832,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o#4",
+      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
+      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+      "published": "2026-12-12T07:42:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
+      "first_seen_ts": 1797062131.827919,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo#8",
+      "title": "Busy schedule exposes Liverpool squad - will they act in January?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo",
+      "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+      "published": "2026-12-12T07:33:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg",
+      "first_seen_ts": 1797062131.827919,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
