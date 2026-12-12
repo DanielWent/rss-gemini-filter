@@ -1,5 +1,19 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo#9",
+      "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
+      "link": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo",
+      "summary": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.",
+      "published": "2026-12-12T21:19:01+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8477/live/de1ba2d0-f66c-11f1-87da-8f7c42777607.jpg",
+      "first_seen_ts": 1797112529.1801186,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1797108311497131",
