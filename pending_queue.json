@@ -92,21 +92,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797093314788509",
-      "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
-      "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo",
-      "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
-      "published": "2026-12-12T16:06:32+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea81/live/37dddcb0-f641-11f1-833f-a5afe60d6389.jpg",
-      "first_seen_ts": 1797094531.7471356,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
