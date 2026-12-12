@@ -51,13 +51,54 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro#8",
+      "title": "Maresca faces Chelsea reunion after bitter separation",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro",
+      "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+      "published": "2026-12-12T07:54:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b218/live/1d872f20-f555-11f1-a3b0-edb0cfb0b68a.jpg",
+      "first_seen_ts": 1797063926.931898,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797063610616861",
+      "title": "Maresca faces Chelsea reunion after bitter separation",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro",
+      "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+      "published": "2026-12-12T07:54:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b218/live/1d872f20-f555-11f1-a3b0-edb0cfb0b68a.jpg",
+      "first_seen_ts": 1797063926.931898,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9494097",
+      "title": "The beauty gift that comes with a \u00a335 question",
+      "link": "https://www.glasgowworld.com/recommended/renpho-artemis-ii-aer-cordless-mask-christmas-gift-9494097",
+      "clean_link": "https://www.glasgowworld.com/recommended/renpho-artemis-ii-aer-cordless-mask-christmas-gift-9494097",
+      "summary": "<p>  RENPHO lists the Artemis II A\u00ebr at \u00a3194.99 against \u00a3229.99. Its gift appeal rests on how it fits into the recipient\u2019s routine.  </p>",
+      "published": "2026-12-12T08:00:30+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/02/14/59/Artemis-II-Ar-LED-Light-Soft-Mask.jpeg?width=1200&auto=webp&trim=0%2C2%2C40%2C0",
+      "first_seen_ts": 1797063926.931898,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
