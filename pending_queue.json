@@ -1,84 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no#1",
-      "title": "Burnham insists 10-year-plan will show he can face up to decisions",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm5y1zypdy9no",
-      "summary": "The prime minister is due to set out his long-term vision for the country next week.",
-      "published": "2026-12-12T06:00:06+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c25/live/31503250-f5ae-11f1-8195-9b194497d3ab.jpg",
-      "first_seen_ts": 1797056730.9865384,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo#8",
-      "title": "Fury and Joshua - the end of an era, but not the farewell boxing wanted",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cwlyleql832lo",
-      "summary": "Anthony Joshua and Tyson Fury brought the curtain down on a golden era of British heavyweight boxing but it was not the farewell boxing wanted, writes Kal Sajad.",
-      "published": "2026-12-12T06:21:30+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f83e/live/7887bcb0-f5ea-11f1-b778-0da7cfac2053.jpg",
-      "first_seen_ts": 1797058540.0293221,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o#4",
-      "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o",
-      "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
-      "published": "2026-12-12T07:42:08+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6220/live/84d6cd00-f5ed-11f1-8981-cf290249d81b.jpg",
-      "first_seen_ts": 1797062131.827919,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo#8",
-      "title": "Busy schedule exposes Liverpool squad - will they act in January?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo",
-      "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
-      "published": "2026-12-12T07:33:23+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg",
-      "first_seen_ts": 1797062131.827919,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro#8",
-      "title": "Maresca faces Chelsea reunion after bitter separation",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro",
-      "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
-      "published": "2026-12-12T07:54:23+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b218/live/1d872f20-f555-11f1-a3b0-edb0cfb0b68a.jpg",
-      "first_seen_ts": 1797063926.931898,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo#8",
-      "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo",
-      "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
-      "published": "2026-12-12T08:31:45+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c5/live/bb2df070-f568-11f1-9834-4106e3e29939.jpg",
-      "first_seen_ts": 1797065727.573635,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1797063610616861",
@@ -105,6 +26,32 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797067836007637",
+      "title": "Scotland's papers: Questions over 'unpublished' reports and fixer 'wrong choice'",
+      "link": "https://www.bbc.co.uk/news/articles/cq0md7zd8y1go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq0md7zd8y1go",
+      "summary": "A review of the front page stories from the daily newspapers in Scotland.",
+      "published": "2026-12-12T09:28:05+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b78d/live/0562e110-f60d-11f1-a177-cdd300155b36.png",
+      "first_seen_ts": 1797069329.4483318,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797067836007636",
+      "title": "Celtic keep eye on striker Chiakha - gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c64gnv81v858o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c64gnv81v858o",
+      "summary": "Celtic linked with January moves for forwards in Norway and Israel...",
+      "published": "2026-12-12T09:19:38+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bfe/live/e04e62f0-f60c-11f1-8195-9b194497d3ab.png",
+      "first_seen_ts": 1797069329.4483318,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
@@ -120,6 +67,19 @@
       "published": "2026-12-12T08:00:30+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/02/14/59/Artemis-II-Ar-LED-Light-Soft-Mask.jpeg?width=1200&auto=webp&trim=0%2C2%2C40%2C0",
       "first_seen_ts": 1797063926.931898,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9501121",
+      "title": "Students in the North East are the most homesick, study finds",
+      "link": "https://www.glasgowworld.com/read-this/students-in-the-north-east-are-the-most-homesick-study-finds-9501121",
+      "clean_link": "https://www.glasgowworld.com/read-this/students-in-the-north-east-are-the-most-homesick-study-finds-9501121",
+      "summary": "<p>The university regions with the most homesick students have been revealed.</p>",
+      "published": "2026-12-12T09:30:01+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/11/15/59/One-in-10-Londoners-miss-the-familiarity-of-home.jpeg?width=1200&auto=webp&trim=0%2C9%2C7%2C0",
+      "first_seen_ts": 1797069329.4483318,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
