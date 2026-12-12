@@ -40,6 +40,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo#8",
+      "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo",
+      "summary": "Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.",
+      "published": "2026-12-12T03:17:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3846/live/25b12cc0-f5da-11f1-bbb1-07f270c962c7.jpg",
+      "first_seen_ts": 1797045936.7480521,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o#1",
       "title": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
       "link": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
@@ -76,6 +89,19 @@
       "published": "2026-12-12T00:50:33+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbad/live/86f9a9a0-f5c4-11f1-8bbc-79c0a06177e5.jpg",
       "first_seen_ts": 1797044138.0010612,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797045610558521",
+      "title": "Joshua outpoints Fury as anticlimactic showdown ends in jeers",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cry86e9jv18wo",
+      "summary": "Anthony Joshua outpoints a subdued Tyson Fury to become a three-time heavyweight world champion on an anticlimactic night in Cardiff.",
+      "published": "2026-12-12T03:08:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb7a/live/5c0f70d0-6139-11ee-ac8c-9d18dbc280ea.png",
+      "first_seen_ts": 1797045936.7480521,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
