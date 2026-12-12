@@ -118,6 +118,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797078311300314",
+      "title": "Burst water main causes major flooding in Rutherglen",
+      "link": "https://www.bbc.co.uk/news/articles/c85y1vqn9v41o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c85y1vqn9v41o",
+      "summary": "Scottish Water engineers are on the scene and water tankers have been sent to give supply to a number of affected properties.",
+      "published": "2026-12-12T12:18:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d01/live/c2cf89c0-f625-11f1-96c0-674ea22168dc.jpg",
+      "first_seen_ts": 1797078334.332728,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
