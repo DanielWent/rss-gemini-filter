@@ -64,6 +64,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo#8",
+      "title": "Is teenage superstar Lamine Yamal at risk of burnout?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cw33gygd82nyo",
+      "summary": "Barcelona and Spain have a generational talent in Lamine Yamal, but a growing list of fitness problems and a huge workload are raising questions about how carefully his career is being managed.",
+      "published": "2026-12-12T08:31:45+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c5/live/bb2df070-f568-11f1-9834-4106e3e29939.jpg",
+      "first_seen_ts": 1797065727.573635,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
