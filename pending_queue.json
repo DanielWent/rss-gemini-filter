@@ -1,58 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo#1",
-      "title": "MP Sultana quits Your Party she founded with Corbyn",
-      "link": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cq2e8l7mvkelo",
-      "summary": "Coventry South MP Zarah Sultana says she was \"subjected to smears and character assassination\".",
-      "published": "2026-12-11T21:53:55+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bade/live/e5164670-4df3-11f1-8191-8bac3ae59130.jpg",
-      "first_seen_ts": 1797029727.5947456,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o#8",
-      "title": "Littler sweeps past Kist to start Worlds title defence",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/c3qj51jk1dx4o",
-      "summary": "Luke Littler starts his PDC World Championship title defence with a comfortable 3-0 victory over Christian Kist.",
-      "published": "2026-12-11T22:52:14+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88c9/live/ec26b3b0-f5ae-11f1-a91f-914b36730f79.jpg",
-      "first_seen_ts": 1797029727.5947456,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o#1",
-      "title": "Outdated 'no water' advice for surgery patients scrapped by NHS",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o",
-      "summary": "Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.",
-      "published": "2026-12-12T00:11:39+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/11eb/live/570f6140-f55f-11f1-a67a-55122d942ca0.jpg",
-      "first_seen_ts": 1797035130.2617438,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro#1",
-      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
-      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro",
-      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
-      "published": "2026-12-11T23:53:09+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
-      "first_seen_ts": 1797035130.2617438,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o#1",
       "title": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
       "link": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
@@ -61,20 +9,7 @@
       "published": "2026-12-12T01:03:27+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3e7/live/b4cd3d80-f559-11f1-a3b0-edb0cfb0b68a.jpg",
       "first_seen_ts": 1797038739.2422261,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro#2",
-      "title": "This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished",
-      "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro",
-      "summary": "Jessica Lancini, who was serving 30 years for murdering her husband, has been on the run since Sunday.",
-      "published": "2026-12-12T00:32:35+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/465e/live/83e804a0-f547-11f1-a177-cdd300155b36.jpg",
-      "first_seen_ts": 1797038739.2422261,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
@@ -102,6 +37,32 @@
       "published": "2026-12-12T00:32:35+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/465e/live/83e804a0-f547-11f1-a177-cdd300155b36.jpg",
       "first_seen_ts": 1797038739.2422261,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797039609192184",
+      "title": "Ministers urged to 'get a grip' on wellness industry",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdyvekl0jo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw1mdyvekl0jo",
+      "summary": "\"I genuinely believe that lives are at risk if the government doesn't,\" says health committee chair Layla Moran.",
+      "published": "2026-12-12T01:24:32+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/126d/live/9d103f50-a84a-11f1-80f8-c33181935c5a.png",
+      "first_seen_ts": 1797040548.1765285,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797039609192183",
+      "title": "We said goodbye to our brothers and never saw them alive again",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn9renx5go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm4gn9renx5go",
+      "summary": "Seventeen people were abducted, murdered and secretly buried by the IRA but, decades on, not all their bodies have been found - and time is running out.",
+      "published": "2026-12-12T00:11:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1117/live/4f7f6d60-f561-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797040548.1765285,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
