@@ -51,9 +51,62 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o#1",
+      "title": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
+      "link": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o",
+      "summary": "After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains.",
+      "published": "2026-12-12T01:03:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3e7/live/b4cd3d80-f559-11f1-a3b0-edb0cfb0b68a.jpg",
+      "first_seen_ts": 1797038739.2422261,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro#2",
+      "title": "This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro",
+      "summary": "Jessica Lancini, who was serving 30 years for murdering her husband, has been on the run since Sunday.",
+      "published": "2026-12-12T00:32:35+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/465e/live/83e804a0-f547-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797038739.2422261,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797038108818019",
+      "title": "Temperatures could reach 17C as exceptionally mild weather heads for the UK",
+      "link": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o",
+      "summary": "After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains.",
+      "published": "2026-12-12T01:03:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3e7/live/b4cd3d80-f559-11f1-a3b0-edb0cfb0b68a.jpg",
+      "first_seen_ts": 1797038739.2422261,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797038108818017",
+      "title": "This killer psychiatrist escaped prison by impersonating her daughter. Then she vanished",
+      "link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro",
+      "summary": "Jessica Lancini, who was serving 30 years for murdering her husband, has been on the run since Sunday.",
+      "published": "2026-12-12T00:32:35+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/465e/live/83e804a0-f547-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797038739.2422261,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
