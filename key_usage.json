@@ -56,6 +56,12 @@
         "daily_requests": 1,
         "exhausted": false
       }
+    },
+    "6c7f2bf297b8e3cf": {
+      "gemini-4-hydrogen": {
+        "daily_requests": 1,
+        "exhausted": false
+      }
     }
   }
 }
