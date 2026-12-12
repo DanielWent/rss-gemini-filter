@@ -25,6 +25,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o#1",
+      "title": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o",
+      "summary": "More than 100 rallies were held on Saturday in at least 84 cities as protesters demanded accountability for the killing of \"Jacky\" and better public safety.",
+      "published": "2026-12-12T23:17:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
+      "first_seen_ts": 1797117930.5279324,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo#9",
+      "title": "Britain's Smith beaten by Bivol as two-weight world title dream dashed",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cj3vg0en3d2qo",
+      "summary": "Callum Smith's dream of becoming a two-weight world champion looks over after he is comfortably outpointed by Dmitry Bivol.",
+      "published": "2026-12-12T18:06:22+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ee/live/beb557b0-f653-11f1-9ab6-f7189ec9eaff.jpg",
+      "first_seen_ts": 1797117930.5279324,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -58,21 +84,7 @@
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9502342",
-      "title": "Citroen Pawlingo review: I tested a van designed entirely for dogs",
-      "link": "https://www.glasgowworld.com/lifestyle/cars/citroen-pawlingo-berlingo-dogs-van-9502358",
-      "clean_link": "https://www.glasgowworld.com/lifestyle/cars/citroen-pawlingo-berlingo-dogs-van-9502358",
-      "summary": "<p>With air-conditioned dog crates, a portable shower, toys and even a treat station, Citroen's Pawlingo concept is designed with professional dog walkers in mind. I enlisted the help of my two dogs to put it to the test  </p>",
-      "published": "2026-12-12T19:53:37+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/12/17/39/WhatsApp-Image-2026-12-12-at-17-28-35-(3).jpeg?width=1200&auto=webp&trim=37%2C1%2C98%2C0",
-      "first_seen_ts": 1797105333.9029412,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
