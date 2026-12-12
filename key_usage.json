@@ -30,6 +30,16 @@
         "daily_requests": 1,
         "exhausted": false
       }
+    },
+    "f540f7bc05bc955e": {
+      "gemini-4-hydrogen": {
+        "daily_requests": 1,
+        "exhausted": false
+      },
+      "gemini-3.5-flash-lite": {
+        "daily_requests": 1,
+        "exhausted": false
+      }
     }
   }
 }
