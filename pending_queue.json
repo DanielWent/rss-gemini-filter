@@ -12,6 +12,45 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo#1",
+      "title": "Lacey Turner forced to withdraw from Strictly after injury",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo",
+      "summary": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.",
+      "published": "2026-12-12T19:24:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/34bf2a00-f661-11f1-8195-9b194497d3ab.jpg",
+      "first_seen_ts": 1797103533.7043777,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro#9",
+      "title": "Liverpool's goal-scoring problems prove costly for Iraola",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro",
+      "summary": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
+      "published": "2026-12-12T19:03:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1935/live/68b8b550-f653-11f1-9ab6-f7189ec9eaff.jpg",
+      "first_seen_ts": 1797103533.7043777,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#9",
+      "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo",
+      "summary": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
+      "published": "2026-12-12T18:51:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deb1/live/095be100-f657-11f1-9ab6-f7189ec9eaff.jpg",
+      "first_seen_ts": 1797103533.7043777,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -50,6 +89,19 @@
       "published": "2026-12-12T18:06:22+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ee/live/beb557b0-f653-11f1-9ab6-f7189ec9eaff.jpg",
       "first_seen_ts": 1797101730.6766603,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797102323064459",
+      "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo",
+      "summary": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
+      "published": "2026-12-12T18:51:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deb1/live/095be100-f657-11f1-9ab6-f7189ec9eaff.jpg",
+      "first_seen_ts": 1797103533.7043777,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
