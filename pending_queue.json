@@ -12,9 +12,49 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6jd7494ynp8o#3",
+      "title": "Boy, 17, arrested after two die in four-vehicle crash",
+      "link": "https://www.bbc.co.uk/news/articles/c6jd7494ynp8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6jd7494ynp8o",
+      "summary": "A 17-year-old boy is arrested on suspicion of causing death by dangerous driving, say police.",
+      "published": "2026-12-12T19:55:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f062/live/382d5f20-7161-11f1-909a-0f95894a566f.jpg",
+      "first_seen_ts": 1797116131.832857,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797115810824758",
+      "title": "From chronic pain to fight night: The women taking up boxing in their 40s",
+      "link": "https://www.bbc.co.uk/news/articles/cv36gz356y97o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cv36gz356y97o",
+      "summary": "Two people with very different stories are preparing for their first boxing match. They explain how experiences of illness and personal challenge led them into the ring.",
+      "published": "2026-12-12T22:32:42+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33dc/live/cf30ba30-f301-11f1-b77b-4144a083dc41.jpg",
+      "first_seen_ts": 1797116131.832857,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797115810824757",
+      "title": "Boy, 17, arrested after two die in four-vehicle crash",
+      "link": "https://www.bbc.co.uk/news/articles/c6jd7494ynp8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6jd7494ynp8o",
+      "summary": "A 17-year-old boy is arrested on suspicion of causing death by dangerous driving, say police.",
+      "published": "2026-12-12T19:55:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f062/live/382d5f20-7161-11f1-909a-0f95894a566f.jpg",
+      "first_seen_ts": 1797116131.832857,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
