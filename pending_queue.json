@@ -64,9 +64,49 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo#1",
+      "title": "Arrest made over Strictly Come Dancing lewd noises",
+      "link": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo",
+      "summary": "Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.",
+      "published": "2026-12-12T16:45:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a68/live/269a18a0-f647-11f1-998e-cbcd9eefb829.png",
+      "first_seen_ts": 1797094531.7471356,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo#9",
+      "title": "Chelsea hammer rivals Lionesses as London remains royal blue",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo",
+      "summary": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
+      "published": "2026-12-12T16:36:17+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a4d/live/6ec2df70-f644-11f1-a11e-7d1d67700488.jpg",
+      "first_seen_ts": 1797094531.7471356,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797093314788509",
+      "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+      "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo",
+      "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
+      "published": "2026-12-12T16:06:32+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea81/live/37dddcb0-f641-11f1-833f-a5afe60d6389.jpg",
+      "first_seen_ts": 1797094531.7471356,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
