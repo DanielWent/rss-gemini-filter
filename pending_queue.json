@@ -51,6 +51,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo#1",
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "published": "2026-12-12T11:25:39+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+      "first_seen_ts": 1797076531.2014496,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o#9",
+      "title": "FIA rejects McLaren bid to overturn Norris penalty",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o",
+      "summary": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
+      "published": "2026-12-12T11:27:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
+      "first_seen_ts": 1797076531.2014496,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -66,12 +92,52 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797075313375912",
+      "title": "FIA rejects McLaren bid to overturn Norris penalty",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o",
+      "summary": "F1's governing body rejects McLaren's attempt to overturn a penalty for Lando Norris in Abu Dhabi that cost them third place in the constructors' championship.",
+      "published": "2026-12-12T11:27:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d37f/live/21b02a30-f617-11f1-9520-2f0ea40690d1.jpg",
+      "first_seen_ts": 1797076531.2014496,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797075313375910",
+      "title": "Gaza doctors save baby delivered after mother killed in Israeli air strike",
+      "link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "published": "2026-12-12T11:25:39+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+      "first_seen_ts": 1797076531.2014496,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9494121",
+      "title": "The Christmas postage bill that can swallow your eBay profit",
+      "link": "https://www.glasgowworld.com/recommended/parcel2go-smart-send-half-price-first-ten-parcels-ebay-etsy-9494121",
+      "clean_link": "https://www.glasgowworld.com/recommended/parcel2go-smart-send-half-price-first-ten-parcels-ebay-etsy-9494121",
+      "summary": "<p>  Eligible new Smart Send customers can get 50% off shipping on their first ten parcels, a potential saving for small sellers in the Christmas rush.  </p>",
+      "published": "2026-12-12T11:30:02+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/11/23/12/50/p2g_lifestyle_christmas-(1).jpg?width=1200&auto=webp&trim=0%2C117%2C0%2C117",
+      "first_seen_ts": 1797076531.2014496,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
