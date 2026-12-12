@@ -40,7 +40,47 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797090313292718",
+      "title": "Ospreys edge out Harlequins to boost knockout hopes",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6782gzx5v2jo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6782gzx5v2jo",
+      "summary": "Ospreys edge Harlequins in a gritty Anglo-Welsh encounter to boost their Challenge Cup knockout hopes.",
+      "published": "2026-12-12T15:34:19+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/feaa/live/fd8e73e0-f63f-11f1-bbc1-63997c6f5d9c.jpg",
+      "first_seen_ts": 1797090926.8389583,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797090313292716",
+      "title": "Nick Robinson: Burnham's big plan for Britain has been a lifetime in the making",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwvg2mgzy88yo",
+      "summary": "Burnham's 10-year plan is due to be published next week - but will it be credible with pledges, dates and prices?",
+      "published": "2026-12-12T15:14:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1cc/live/a8bc6740-f61d-11f1-8195-9b194497d3ab.jpg",
+      "first_seen_ts": 1797090926.8389583,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797090313292715",
+      "title": "Madara beats Meetmebythesea in December Gold Cup",
+      "link": "https://www.bbc.co.uk/sport/horse-racing/articles/ckyvdl8gr3j0o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/horse-racing/articles/ckyvdl8gr3j0o",
+      "summary": "Dan Skelton-trained Madara wins the December Gold Cup, denying favourite Meetmebythesea the chance to complete a rare double at Cheltenham.",
+      "published": "2026-12-12T15:05:02+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb81/live/b4c392f0-f63d-11f1-bbc1-63997c6f5d9c.jpg",
+      "first_seen_ts": 1797090926.8389583,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
