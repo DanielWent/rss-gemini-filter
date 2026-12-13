@@ -64,36 +64,22 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1797202511164737",
-      "title": "England's Fitzpatrick and Woad win Grant Thornton Invitational",
-      "link": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/golf/articles/c8dx15nd75zko",
-      "summary": "English pair Alex Fitzpatrick and Lottie Woad finish 28 under to win the 2026 Grant Thornton Invitational.",
-      "published": "2026-12-13T22:33:12+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/751b/live/13b44700-f742-11f1-9e3f-41890290fd3d.jpg",
-      "first_seen_ts": 1797202534.7226844,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
     },
     {
-      "id": "1797201012355503",
-      "title": "We have no money to keep national theatre going, says Michael Sheen",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o",
-      "summary": "Actor Michael Sheen says he's put \"life on hold\" for the company, but it can't continue as it is.",
-      "published": "2026-12-13T21:58:44+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a528/live/893d1b60-f48f-11f1-95e4-7551c3b45a6e.jpg",
-      "first_seen_ts": 1797202534.7226844,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo#8",
+      "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo",
+      "summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
+      "published": "2026-12-13T23:23:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33a7/live/bdb57300-f747-11f1-b2c3-0597e7915f29.jpg",
+      "first_seen_ts": 1797206138.678436,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
