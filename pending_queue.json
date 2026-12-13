@@ -14,7 +14,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797177026500423",
+      "title": "Pledges to change rape investigations and support due to 'industrial' drug-assisted abuse",
+      "link": "https://www.bbc.co.uk/news/articles/cqly4klp7ye8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqly4klp7ye8o",
+      "summary": "Police and rape support services say they will need to evolve to cope with the complex crimes, which are facilitated through online forums.",
+      "published": "2026-12-13T15:47:28+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/654a/live/da0f9560-f6f9-11f1-a177-cdd300155b36.png",
+      "first_seen_ts": 1797177328.5460176,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
