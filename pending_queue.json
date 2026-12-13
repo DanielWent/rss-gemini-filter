@@ -38,6 +38,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro#3",
+      "title": "JK Rowling to skip Harry Potter premiere citing 'family stuff'",
+      "link": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck8dvnnr6dmro",
+      "summary": "The author behind the massively popular series will not be on the red carpet at the Leicester Square premier as she has \"family stuff on\".",
+      "published": "2026-12-13T08:38:41+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25bb/live/828a9e60-79a6-11f0-a7e9-1ba858cfd910.jpg",
+      "first_seen_ts": 1797152129.926601,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
