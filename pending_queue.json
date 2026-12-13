@@ -25,6 +25,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo#9",
+      "title": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo",
+      "summary": "BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too.",
+      "published": "2026-12-13T07:39:01+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5502/live/86ba6420-f4bb-11f1-adce-d13ac0b54061.jpg",
+      "first_seen_ts": 1797148526.7511415,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -37,6 +50,32 @@
       "published": "2026-12-13T06:56:33+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/80a4/live/4d475860-f6b9-11f1-9b04-774d81fbcce5.jpg",
       "first_seen_ts": 1797146724.2963161,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797147311255721",
+      "title": "Delivery driver tells of 'vulnerable' and 'stressful' conditions for women",
+      "link": "https://www.bbc.co.uk/news/articles/cmx201qxzx4yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmx201qxzx4yo",
+      "summary": "One driver describes feeling \"vulnerable\" and \"stressed\" as a study reveals some even face sexual harassment.",
+      "published": "2026-12-13T07:11:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b2a/live/c4a9bfa0-f3c2-11f1-aa6d-cfaee771ca81.jpg",
+      "first_seen_ts": 1797148526.7511415,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797147311255717",
+      "title": "What we know about the deadly Serbia factory blast",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo",
+      "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
+      "published": "2026-12-13T06:34:05+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a655/live/968e8880-f6ab-11f1-825e-613b42714aa6.jpg",
+      "first_seen_ts": 1797148526.7511415,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
