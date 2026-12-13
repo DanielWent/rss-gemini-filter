@@ -40,6 +40,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo#1",
+      "title": "Wife of The Killers guitarist says she jumped from a window carrying infant during burglary",
+      "link": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq23j55pjzryo",
+      "summary": "Los Angeles police confirmed a break-in at a Brentwood home but declined to identify the victims.",
+      "published": "2026-12-13T02:20:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f28/live/330d12c0-f699-11f1-b569-e3341985c705.jpg",
+      "first_seen_ts": 1797130531.0108776,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o#3",
+      "title": "Escaped tiger recaptured alive in India after a week on loose",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o",
+      "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+      "published": "2026-12-13T02:25:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/632f/live/8acd1ec0-f693-11f1-8f90-d52a49eac251.jpg",
+      "first_seen_ts": 1797130531.0108776,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o#2",
       "title": "The hunt for missing flight MH370 is back on - but would finding it solve the mystery?",
       "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
@@ -53,21 +79,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797126309135721",
-      "title": "How to keep your parcels safe from thieves ahead of Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo",
-      "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-      "published": "2026-12-13T01:30:35+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a510/live/4295cdc0-f53d-11f1-9603-853cf5de6bc0.jpg",
-      "first_seen_ts": 1797126932.6806076,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
