@@ -12,6 +12,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o#1",
+      "title": "Television actor Lee Majors dies aged 87",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o",
+      "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+      "published": "2026-12-13T16:07:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/268c/live/aec4b030-f70c-11f1-a901-6b7ba727c513.jpg",
+      "first_seen_ts": 1797179136.8977528,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o#9",
+      "title": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o",
+      "summary": "How Arsenal and Bournemouth's players rated in their Premier League match.",
+      "published": "2026-12-13T15:56:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c62a/live/68a73f30-f70e-11f1-a901-6b7ba727c513.jpg",
+      "first_seen_ts": 1797179136.8977528,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -24,6 +50,45 @@
       "published": "2026-12-13T15:47:28+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/654a/live/da0f9560-f6f9-11f1-a177-cdd300155b36.png",
       "first_seen_ts": 1797177328.5460176,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797178513755513",
+      "title": "Gago scores twice as West Ham beat Aston Villa",
+      "link": "https://www.bbc.co.ukundefined/?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.ukundefined/",
+      "summary": "West Ham beat Aston Villa 2-1 in the Women's Super League, courtesy of two goals from Kelly Gago.",
+      "published": "2026-12-13T15:57:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58fc/live/4e5832e0-f70b-11f1-a901-6b7ba727c513.jpg",
+      "first_seen_ts": 1797179136.8977528,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797178513755512",
+      "title": "Odegaard 9/10 but who got 4? Player ratings for Arsenal v Bournemouth",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqd018zk9781o",
+      "summary": "How Arsenal and Bournemouth's players rated in their Premier League match.",
+      "published": "2026-12-13T15:56:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c62a/live/68a73f30-f70e-11f1-a901-6b7ba727c513.jpg",
+      "first_seen_ts": 1797179136.8977528,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797178513755510",
+      "title": "Two in hospital after crash between car, van and tractor in Aberdeenshire",
+      "link": "https://www.bbc.co.uk/news/articles/crd61800dqnpo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crd61800dqnpo",
+      "summary": "Police were called to the scene on the A90 Dundee to Aberdeen road, at the junction for Drumlithie, on Saturday.",
+      "published": "2026-12-13T15:51:06+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc92/live/08e476c0-f70a-11f1-a901-6b7ba727c513.jpg",
+      "first_seen_ts": 1797179136.8977528,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
