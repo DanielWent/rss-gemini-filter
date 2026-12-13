@@ -1,5 +1,19 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo#1",
+      "title": "Palace warning over Andrew bankers' North Korea links",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+      "summary": "Buckingham Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "published": "2026-12-13T06:01:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/346a/live/dddafcc0-f56e-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797143129.5379431,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1797132308551044",
@@ -10,6 +24,19 @@
       "published": "2026-12-13T03:07:27+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67ed/live/fad34050-f693-11f1-a177-cdd300155b36.jpg",
       "first_seen_ts": 1797132336.3097906,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797142810100093",
+      "title": "Palace warning over Andrew bankers' North Korea links",
+      "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo",
+      "summary": "Buckingham Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+      "published": "2026-12-13T06:01:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/346a/live/dddafcc0-f56e-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797143129.5379431,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
