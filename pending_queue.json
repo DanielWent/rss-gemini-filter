@@ -64,6 +64,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o#9",
+      "title": "Wife's tip sparks Scutt fightback & Dekker downs Dobey",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/c6grevyvjjn4o",
+      "summary": "Connor Scutt thanks his wife for the coaching tip that sparked a stunning turnaround in his victory, while 16th seed Chris Dobey loses in sudden death to Cor Dekker.",
+      "published": "2026-12-13T17:24:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56cd/live/10b8d460-f70d-11f1-a901-6b7ba727c513.jpg",
+      "first_seen_ts": 1797182727.2502034,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
