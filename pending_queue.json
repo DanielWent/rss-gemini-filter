@@ -38,6 +38,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o#4",
+      "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+      "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o",
+      "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+      "published": "2026-12-13T23:00:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7656/live/54248350-f741-11f1-9e3f-41890290fd3d.jpg",
+      "first_seen_ts": 1797204333.9235187,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo#8",
+      "title": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo",
+      "summary": "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.",
+      "published": "2026-12-13T23:19:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36ab/live/f08e5cd0-f71d-11f1-a177-cdd300155b36.png",
+      "first_seen_ts": 1797204333.9235187,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
