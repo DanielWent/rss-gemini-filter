@@ -66,6 +66,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo#2",
+      "title": "All of the winners from Sports Personality 2026",
+      "link": "https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo",
+      "summary": "Find out who was honoured at the BBC Sports Personality of the Year 2026 awards show.",
+      "published": "2026-12-13T19:44:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50a2/live/07ef81e0-f72a-11f1-9e95-1bf3157f852a.jpg",
+      "first_seen_ts": 1797191734.7575793,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo#8",
+      "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo",
+      "summary": "It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.",
+      "published": "2026-12-13T19:35:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8272/live/967720c0-f72b-11f1-9e95-1bf3157f852a.jpg",
+      "first_seen_ts": 1797191734.7575793,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cm1j64l3z60yo#4",
       "title": "Police warning after stuck lorry blocks famous pass",
       "link": "https://www.bbc.co.uk/news/articles/cm1j64l3z60yo?at_medium=RSS&at_campaign=rss",
@@ -91,6 +117,45 @@
       "first_seen_ts": 1797186328.785163,
       "stage1_passed": true,
       "scrape_attempts": 2,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797190516995754",
+      "title": "Racing hammer youthful Gloucester in Paris",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw62p1p5vr2jo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw62p1p5vr2jo",
+      "summary": "Racing 92 hammer a youthful Gloucester side in Paris to leave the Prem club with work to do in order to reach the Champions Cup knockouts.",
+      "published": "2026-12-13T19:25:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/569e/live/ccc1b940-f723-11f1-8809-836296c609cb.jpg",
+      "first_seen_ts": 1797191734.7575793,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797190516995752",
+      "title": "All of the winners from Sports Personality 2026",
+      "link": "https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/articles/cwp9dl3j21rjo",
+      "summary": "Find out who was honoured at the BBC Sports Personality of the Year 2026 awards show.",
+      "published": "2026-12-13T19:23:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50a2/live/07ef81e0-f72a-11f1-9e95-1bf3157f852a.jpg",
+      "first_seen_ts": 1797191734.7575793,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797190516995747",
+      "title": "Remembering the sports figures we lost in 2026",
+      "link": "https://www.bbc.co.uk/sport/articles/c6y4j24mymj7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/articles/c6y4j24mymj7o",
+      "summary": "Remembering figures from the world of sport who died in 2026.",
+      "published": "2026-12-13T18:57:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/051e/live/e06912d0-f6fc-11f1-8356-f92457f632dc.jpg",
+      "first_seen_ts": 1797191734.7575793,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
@@ -120,6 +185,19 @@
       "published": "2026-12-13T17:59:35+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/11/18/47/GettyImages-1257899398.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
       "first_seen_ts": 1797186328.785163,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9503234",
+      "title": "Glasgow Commonwealth Games swim hero honoured at BBC SPOTY",
+      "link": "https://www.glasgowworld.com/news/glasgow-commonwealth-games-swim-hero-honoured-at-bbc-spoty-9503234",
+      "clean_link": "https://www.glasgowworld.com/news/glasgow-commonwealth-games-swim-hero-honoured-at-bbc-spoty-9503234",
+      "summary": "<p>Archie Goodburn presented award for brain cancer advocacy</p>",
+      "published": "2026-12-13T19:34:57+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/11/14/02/v2-image-production-fe70417dd9af4f93f87b1b83c3f460acY29udGVudHNlYXJjaGFwaSwxNzk0Njc0NTQ2-2.86182833.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1797191734.7575793,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
