@@ -1,60 +1,6 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm1j64l3z60yo#4",
-      "title": "Police warning after stuck lorry blocks famous pass",
-      "link": "https://www.bbc.co.uk/news/articles/cm1j64l3z60yo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm1j64l3z60yo",
-      "summary": "Winnats Pass, which has a weight restriction, is known for its steep incline.",
-      "published": "2026-12-13T17:32:08+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f42/live/48476f50-f6e9-11f1-91c0-ddf3d670ffcc.jpg",
-      "first_seen_ts": 1797184532.202982,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1797193513722769",
-      "title": "O'Kane praises 'special' teenage talent McAllister",
-      "link": "https://www.bbc.co.uk/sport/articles/cq36gl0d6kxdo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/articles/cq36gl0d6kxdo",
-      "summary": "Dunloy camogie manager Gary O'Kane praises \"special\" forward Eobha McAllister after her stunning individual performance in their All-Ireland final defeat against Sarsfields.",
-      "published": "2026-12-13T19:47:11+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9770/live/2b539410-f72e-11f1-9e95-1bf3157f852a.jpg",
-      "first_seen_ts": 1797193530.3215296,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797192015596608",
-      "title": "McInnes hopes Rangers' cup final win is 'start of something'",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cklyej29l2g1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cklyej29l2g1o",
-      "summary": "Rangers manager Derek McInnes hopes Sunday's League Cup triumph is \"the start of something\" for the Ibrox outfit.",
-      "published": "2026-12-13T19:57:05+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c605/live/f2db18b0-f72d-11f1-9e95-1bf3157f852a.jpg",
-      "first_seen_ts": 1797193530.3215296,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797192015596602",
-      "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo",
-      "summary": "It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.",
-      "published": "2026-12-13T19:35:00+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8272/live/967720c0-f72b-11f1-9e95-1bf3157f852a.jpg",
-      "first_seen_ts": 1797193530.3215296,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
