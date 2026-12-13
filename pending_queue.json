@@ -79,6 +79,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797166820803564",
+      "title": "Rare species of spider found in Wales for the first time",
+      "link": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o",
+      "summary": "A Rosser's sac spider has been found for the first time in Wales at Crymlyn Bog wetlands.",
+      "published": "2026-12-13T12:50:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2bd/live/cba98f40-f572-11f1-9d6e-911d62292df9.jpg",
+      "first_seen_ts": 1797168324.8597908,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
