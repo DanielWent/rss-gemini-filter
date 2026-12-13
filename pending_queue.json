@@ -1,5 +1,19 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o#9",
+      "title": "Hansen stars as Connacht battle past Exeter",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/crwy4z92gdj5o",
+      "summary": "Connacht hold on to secure back-to-back Champions Cup wins and leave Exeter without a victory in Pool Two.",
+      "published": "2026-12-13T15:08:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14a5/live/2395e800-f705-11f1-8356-f92457f632dc.jpg",
+      "first_seen_ts": 1797175527.6554615,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
