@@ -12,9 +12,36 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo#9",
+      "title": "Lopes knocks out Oliveira in 58 seconds to win BMF title",
+      "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo",
+      "summary": "Diego Lopes produces a career-best performance to knock out champion Charles Oliveira in 58 seconds and win the BMF title at UFC 335 in Las Vegas.",
+      "published": "2026-12-13T06:56:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/80a4/live/4d475860-f6b9-11f1-9b04-774d81fbcce5.jpg",
+      "first_seen_ts": 1797146724.2963161,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797145811109301",
+      "title": "Lopes knocks out Oliveira in 58 seconds to win BMF title",
+      "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c5lyk8wg2w1jo",
+      "summary": "Diego Lopes produces a career-best performance to knock out champion Charles Oliveira in 58 seconds and win the BMF title at UFC 335 in Las Vegas.",
+      "published": "2026-12-13T06:56:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/80a4/live/4d475860-f6b9-11f1-9b04-774d81fbcce5.jpg",
+      "first_seen_ts": 1797146724.2963161,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
