@@ -1,6 +1,45 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro#1",
+      "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro",
+      "summary": "In his first major speech, Yair Lapid says the plight of Palestinians in the Strip \"contributed nothing to Israel's security\".",
+      "published": "2026-12-13T18:45:13+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20a8/live/b489eaa0-f714-11f1-a901-6b7ba727c513.jpg",
+      "first_seen_ts": 1797188134.3117032,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go#8",
+      "title": "Title feels like a formality for Arsenal side yet to hit top gear",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go",
+      "summary": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?",
+      "published": "2026-12-13T18:24:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73d4/live/79487520-f71d-11f1-8809-836296c609cb.jpg",
+      "first_seen_ts": 1797188134.3117032,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo#8",
+      "title": "A plea that moved the PM - swimmer Goodburn wins Helen Rollason award",
+      "link": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/swimming/articles/cw8r72n8n58lo",
+      "summary": "Archie Goodburn is presented the Helen Rollason Award after his impassioned plea to the Prime Minister to invest more into brain cancer research.",
+      "published": "2026-12-13T18:44:52+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1e5/live/09b47ea0-f562-11f1-87e6-5905f318c370.jpg",
+      "first_seen_ts": 1797188134.3117032,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cm1j64l3z60yo#4",
       "title": "Police warning after stuck lorry blocks famous pass",
       "link": "https://www.bbc.co.uk/news/articles/cm1j64l3z60yo?at_medium=RSS&at_campaign=rss",
@@ -39,6 +78,19 @@
       "first_seen_ts": 1797186328.785163,
       "stage1_passed": true,
       "scrape_attempts": 1,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797187512056917",
+      "title": "Chawinga voted BBC Women's Footballer of the Year",
+      "link": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo",
+      "summary": "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.",
+      "published": "2026-12-13T18:35:22+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/816f/live/245642e0-f6e6-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797188134.3117032,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
