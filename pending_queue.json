@@ -1,6 +1,73 @@
 {
-  "lenient": [],
-  "strict": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o#1",
+      "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
+      "link": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o",
+      "summary": "The PM says he has acted with \"full transparency\" in declaring the events he attended during his time as Mayor of Greater Manchester.",
+      "published": "2026-12-13T21:00:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d95/live/11d5e180-f72b-11f1-9e95-1bf3157f852a.jpg",
+      "first_seen_ts": 1797197128.023606,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko#8",
+      "title": "Aston Martin ditch sponsor that supplies Israeli army",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko",
+      "summary": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
+      "published": "2026-12-13T21:14:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
+      "first_seen_ts": 1797197128.023606,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
+  "strict": [
+    {
+      "id": "1797196512587645",
+      "title": "Who 'blended into the bleakness'? Palace v Man Utd player ratings",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo",
+      "summary": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
+      "published": "2026-12-13T21:01:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fd0/live/130ac8f0-f734-11f1-8195-9b194497d3ab.jpg",
+      "first_seen_ts": 1797197128.023606,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797196512587643",
+      "title": "Burnham rejects claims his Man City dealings look 'dodgy'",
+      "link": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cry86zpj7vy5o",
+      "summary": "The PM says he has acted with \"full transparency\" in declaring the events he attended during his time as Mayor of Greater Manchester.",
+      "published": "2026-12-13T21:00:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d95/live/11d5e180-f72b-11f1-9e95-1bf3157f852a.jpg",
+      "first_seen_ts": 1797197128.023606,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797196512587641",
+      "title": "Journey drummer Deen Castronovo dies aged 62",
+      "link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6n4ekm4j18vo",
+      "summary": "Days after announcing that he was stepping away from the US rock band, Castronovo experienced a medical emergency at an event in Arizona.",
+      "published": "2026-12-13T20:10:42+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e707/live/dd516b60-f724-11f1-8809-836296c609cb.jpg",
+      "first_seen_ts": 1797197128.023606,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
