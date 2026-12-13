@@ -66,52 +66,25 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797198013931450",
+      "title": "Aston Martin ditch sponsor that supplies Israeli army",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/formula1/articles/c6zxvznrkvpko",
+      "summary": "Aston Martin has ended its sponsorship contract with a company that makes drones for the Israeli army.",
+      "published": "2026-12-13T21:14:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a72e/live/7b4768b0-f739-11f1-8851-fd9b8f0869f1.jpg",
+      "first_seen_ts": 1797198935.9090805,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9500119",
-      "title": "The Christmas orders that come in when the market stall closes",
-      "link": "https://www.glasgowworld.com/recommended/etsy-shopify-market-stall-christmas-paid-orders-parcel2go-smartsend-9500119",
-      "clean_link": "https://www.glasgowworld.com/recommended/etsy-shopify-market-stall-christmas-paid-orders-parcel2go-smartsend-9500119",
-      "summary": "<p>  A late batch of orders can turn a weekend market into a Monday spent sending parcels. Here\u2019s where the postage saving could come in.  </p>",
-      "published": "2026-12-13T18:10:18+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/11/23/12/50/p2g_lifestyle_christmas-(1).jpg?width=1200&auto=webp&trim=0%2C117%2C0%2C117",
-      "first_seen_ts": 1797186328.785163,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9503153",
-      "title": "Woman suffers life-threatening injuries after being hit by car in Inverkip",
-      "link": "https://www.glasgowworld.com/news/woman-with-life-threatening-injuries-after-being-hit-by-car-in-inverkip-9503153",
-      "clean_link": "https://www.glasgowworld.com/news/woman-with-life-threatening-injuries-after-being-hit-by-car-in-inverkip-9503153",
-      "summary": "<p>Police appealing for information after Saturday\u2019s crash</p>",
-      "published": "2026-12-13T17:59:35+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/11/18/47/GettyImages-1257899398.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "first_seen_ts": 1797186328.785163,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9503234",
-      "title": "Glasgow Commonwealth Games swim hero honoured at BBC SPOTY",
-      "link": "https://www.glasgowworld.com/news/glasgow-commonwealth-games-swim-hero-honoured-at-bbc-spoty-9503234",
-      "clean_link": "https://www.glasgowworld.com/news/glasgow-commonwealth-games-swim-hero-honoured-at-bbc-spoty-9503234",
-      "summary": "<p>Archie Goodburn presented award for brain cancer advocacy</p>",
-      "published": "2026-12-13T19:34:57+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/11/14/02/v2-image-production-fe70417dd9af4f93f87b1b83c3f460acY29udGVudHNlYXJjaGFwaSwxNzk0Njc0NTQ2-2.86182833.jpg?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1797191734.7575793,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
