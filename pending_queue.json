@@ -1,5 +1,32 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9y7rz2ym7pno#4",
+      "title": "Transport minister defends using Welsh government car 100 times in six months",
+      "link": "https://www.bbc.co.uk/news/articles/c9y7rz2ym7pno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c9y7rz2ym7pno",
+      "summary": "Plaid Cymru's Mark Hooper previously described private car use as \"a massive problem\".",
+      "published": "2026-12-14T19:04:13+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a314/live/7558ccb0-f7d3-11f1-8195-9b194497d3ab.jpg",
+      "first_seen_ts": 1797276327.3475592,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o#8",
+      "title": "Fury does not need to fight anymore - Warren",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o",
+      "summary": "Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to fight again - but a rematch with Anthony Joshua could still happen.",
+      "published": "2026-12-14T19:03:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8128/live/7dbafe80-f7ee-11f1-955c-975520b26ff2.jpg",
+      "first_seen_ts": 1797276327.3475592,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1797273630671814",
@@ -67,6 +94,19 @@
       "published": "2026-12-14T17:00:56+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/14/33/Christmas-haircare-gift-sets-for-anyone-who-loves-Redken-Olaplex-and-salon-worthy-hair.png?width=1200&auto=webp&trim=0%2C8%2C0%2C0",
       "first_seen_ts": 1797272727.5490127,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9505627",
+      "title": "Stacey Solomon\u2019s \u00a324 travel backpack could make the perfect Christmas gift and it\u2019s now 35% off",
+      "link": "https://www.glasgowworld.com/recommended/stacey-solomon-recommends-this-mens-travel-backpack-as-a-christmas-gift-35-off-on-amazon-9505918",
+      "clean_link": "https://www.glasgowworld.com/recommended/stacey-solomon-recommends-this-mens-travel-backpack-as-a-christmas-gift-35-off-on-amazon-9505918",
+      "summary": "<p>Struggling to find the perfect Christmas gift for the men in your life? Stacey Solomon has suggested this practical travel backpack, which is currently reduced by 35% on Amazon - but not for long.  </p>",
+      "published": "2026-12-14T19:08:35+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/16/13/Stacey-Solomon-sons-and-Joe-Swash.jpeg?width=1200&auto=webp&trim=0%2C19%2C0%2C86",
+      "first_seen_ts": 1797276327.3475592,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
