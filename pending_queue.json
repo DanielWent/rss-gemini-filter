@@ -27,6 +27,45 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o#1",
+      "title": "Russia confirms Christmas and New Year ceasefires in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o",
+      "summary": "If the December and January ceasefires are observed, Ukraine will have a total of six days of respite.",
+      "published": "2026-12-14T16:23:19+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg",
+      "first_seen_ts": 1797267334.6589854,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo#1",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo",
+      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "published": "2026-12-14T15:57:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02f/live/eb3f2570-f704-11f1-8356-f92457f632dc.jpg",
+      "first_seen_ts": 1797267334.6589854,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo#8",
+      "title": "Six-game ban is sad and weird - Springboks' Erasmus",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo",
+      "summary": "South Africa head coach Rassie Erasmus says a six-match ban, which means he will not be involved in Springboks' matchdays until next summer, is \"sad\".",
+      "published": "2026-12-14T16:25:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd69/live/01e57400-f7d7-11f1-81eb-0b0948ae7bf8.jpg",
+      "first_seen_ts": 1797267334.6589854,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cmg4690qy51po#2",
       "title": "US dictionary picks 'agency' as word of year, inspired by AI anxiety",
       "link": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
@@ -40,60 +79,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797261912554836",
-      "title": "US dictionary picks 'agency' as word of year, inspired by AI anxiety",
-      "link": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmg4690qy51po",
-      "summary": "As AI technology reaches new heights, agency is now an ability that humans share with machines, US linguists say.",
-      "published": "2026-12-14T14:20:27+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23d2/live/1c2a1450-f7bf-11f1-9602-df1e2a6c7f07.jpg",
-      "first_seen_ts": 1797263741.314976,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797264917206659",
-      "title": "Two men guilty of killing teenage girl in row over boy",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o",
-      "summary": "Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.",
-      "published": "2026-12-14T16:04:11+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4371/live/1211ed10-eefc-11f1-a5b4-fff2d6983830.jpg",
-      "first_seen_ts": 1797265532.4416008,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797264917206658",
-      "title": "Homes evacuated after 'historic ordnance' alert",
-      "link": "https://www.bbc.co.uk/news/articles/crgqxdpj3nv1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crgqxdpj3nv1o",
-      "summary": "Police Scotland said officers were called to a property on Westfield Loan, Fofar, at about 13:35.",
-      "published": "2026-12-14T16:02:30+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f84/live/01afb370-f7d6-11f1-b390-bfacab8ed0b3.jpg",
-      "first_seen_ts": 1797265532.4416008,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797264917206657",
-      "title": "UK must build more data centres to support AI, says ex-PM Blair",
-      "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo",
-      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
-      "published": "2026-12-14T15:57:56+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02f/live/eb3f2570-f704-11f1-8356-f92457f632dc.jpg",
-      "first_seen_ts": 1797265532.4416008,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
