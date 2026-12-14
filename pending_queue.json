@@ -64,6 +64,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o#8",
+      "title": "Afghan players may be barred from English cricket",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o",
+      "summary": "Afghanistan players could be blocked from playing in domestic English competitions in response to the England and Wales Cricket Board\u2019s stance on the Afghanistan Premier League.",
+      "published": "2026-12-14T14:28:57+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c70/live/55717ed0-f7c7-11f1-9602-df1e2a6c7f07.jpg",
+      "first_seen_ts": 1797260148.6237981,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -89,6 +102,19 @@
       "published": "2026-12-14T13:55:11+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3572/live/9fd67a00-f7c4-11f1-9602-df1e2a6c7f07.jpg",
       "first_seen_ts": 1797258333.5742545,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797258933662650",
+      "title": "Afghan players may be barred from English cricket",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o",
+      "summary": "Afghanistan players could be blocked from playing in domestic English competitions in response to the England and Wales Cricket Board\u2019s stance on the Afghanistan Premier League.",
+      "published": "2026-12-14T14:28:57+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c70/live/55717ed0-f7c7-11f1-9602-df1e2a6c7f07.jpg",
+      "first_seen_ts": 1797260148.6237981,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
@@ -123,6 +149,46 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "9505106",
+      "title": "Man sentenced to over five years in jail for sex attack on 77 year-old woman",
+      "link": "https://www.glasgowworld.com/news/man-sentences-to-over-five-years-in-jail-for-sex-attack-on-77-year-old-woman-9505106",
+      "clean_link": "https://www.glasgowworld.com/news/man-sentences-to-over-five-years-in-jail-for-sex-attack-on-77-year-old-woman-9505106",
+      "summary": "<p>Robert Johnston was previously jailed for other attacks</p>",
+      "published": "2026-12-14T14:43:38+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/14/29/Convicted-sex-attacker-Robert-Johnston.jpeg?width=1200&auto=webp&trim=89%2C1%2C17%2C0",
+      "first_seen_ts": 1797260148.6237981,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9505096",
+      "title": "Nation spends estimated \u00a3638m on Small Business Saturday",
+      "link": "https://www.glasgowworld.com/must-read/nation-spends-estimated-ps638m-on-small-business-saturday-9505096",
+      "clean_link": "https://www.glasgowworld.com/must-read/nation-spends-estimated-ps638m-on-small-business-saturday-9505096",
+      "summary": "<p>An estimated \u00a3638 million was spent on Small Business Saturday \u2013 an 8 per cent increase on last year, according to new research from American Express.   </p>",
+      "published": "2026-12-14T14:39:53+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/14/07/The-campaign-received-widespread-support-from-Government-and-local-communities-across-the-UK.jpeg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "first_seen_ts": 1797260148.6237981,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9505055",
+      "title": "JT Crop announces acquisition of Ascenza from Rovensa Group",
+      "link": "https://www.glasgowworld.com/must-read/jt-crop-announces-acquisition-of-ascenza-from-rovensa-group-9505055",
+      "clean_link": "https://www.glasgowworld.com/must-read/jt-crop-announces-acquisition-of-ascenza-from-rovensa-group-9505055",
+      "summary": "<p> Following a strategic review, Rovensa, SA (\"Rovensa Group\"), a market-leading provider of differentiated crop lifecycle management solutions, has entered into an agreement to sell its Crop Protection business, operating under the Ascenza and Selectis brands, to JT Crop Limited (\"JT Crop\"). </p>",
+      "published": "2026-12-14T14:30:19+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/14/47/JT-Crop-Reveal-Slide-6.jpg?width=1200&auto=webp&trim=205%2C67%2C238%2C97",
+      "first_seen_ts": 1797260148.6237981,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false,
+      "embedded_fallback_text": "Following a strategic review, Rovensa, SA (\"Rovensa Group\"), a market-leading provider of differentiated crop lifecycle management solutions, has entered into an agreement to sell its Crop Protection business, operating under the Ascenza and Selectis brands, to JT Crop Limited (\"JT Crop\")."
     }
   ],
   "runabc_scotland": [],
