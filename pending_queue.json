@@ -14,6 +14,58 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c6p9d30727jro#1",
+      "title": "39 dead in earthquake in north-west China - state media",
+      "link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6p9d30727jro",
+      "summary": "Dozens more are injured after a 5.8 magnitude earthquake struck Gansu province in China's north-west.",
+      "published": "2026-12-14T02:39:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+      "first_seen_ts": 1797216929.1929746,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo#1",
+      "title": "Survivors to address grooming gangs inquiry as public hearings begin",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo",
+      "summary": "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.",
+      "published": "2026-12-14T02:09:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6734/live/e5015b60-f556-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797216929.1929746,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o#1",
+      "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
+      "link": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o",
+      "summary": "The group argue the Duke of Sussex's protection should be considered as he is \"one of the most recognisable people in the world\".",
+      "published": "2026-12-14T01:44:41+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ed8/live/8d402940-f751-11f1-8ec1-fbfd4d9a5edf.jpg",
+      "first_seen_ts": 1797216929.1929746,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo#2",
+      "title": "The Papers: 'I will call out Putin' and 'Kane hits target'",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo",
+      "summary": "G20 summit tensions and Harry Kane's top sports honour make headlines in Monday's papers.",
+      "published": "2026-12-14T02:32:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a41d/live/bc9a13c0-f74e-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797216929.1929746,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo#1",
       "title": "What a \u00a3100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
       "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
@@ -27,47 +79,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797211213215150",
-      "title": "What a \u00a3100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
-      "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo",
-      "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
-      "published": "2026-12-14T01:09:17+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf3b/live/606f5c30-f547-11f1-a11e-7d1d67700488.jpg",
-      "first_seen_ts": 1797211527.4101896,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797209711555045",
-      "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo",
-      "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
-      "published": "2026-12-14T00:01:45+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg",
-      "first_seen_ts": 1797211527.4101896,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797212719272881",
-      "title": "Temperatures could touch 17C in unseasonably mild spell",
-      "link": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo",
-      "summary": "Temperatures could reach 17C this week with exceptionally mild air from the sub-tropics moving in across the UK, as Simon King explains.",
-      "published": "2026-12-14T01:31:57+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/660f/live/d2dac590-f716-11f1-a901-6b7ba727c513.png",
-      "first_seen_ts": 1797213331.649327,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],

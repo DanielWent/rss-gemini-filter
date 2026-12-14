@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1797211213215150",
+        "title": "What a \u00a3100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+        "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo",
+        "description": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
+        "dedup_excerpt": "In a sterile room in Stevenage hangs a machine that was built to reach another world. It is a squat, dark drum of carbon fibre, its decks edged in blue and studded with bolt holes. Patches of crinkled silver foil catch the light, like scales. This is the Orbit Insertion Module. It was designed for one decisive purpose - to help manoeuvre the European Space Agency's (ESA) Earth Return Orbiter, the ",
+        "published": "2026-12-14T01:09:17+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf3b/live/606f5c30-f547-11f1-a11e-7d1d67700488.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1796969108918737",
         "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
         "link": "https://www.bbc.co.uk/news/articles/cm752x02zy57o",
@@ -902,15 +914,6 @@
         "description": "Andreas Almgren continues his remarkable year by winning the New York Marathon on his debut over 26.2 miles.",
         "published": "Sun, 01 Nov 2026 19:10:11 +0100",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f32/live/542da830-d61d-11f1-905f-4bb31135b4e2.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cje36degrgv5o#3",
-        "title": "These firms you've never heard of are feeding fears the AI bubble could burst",
-        "link": "https://www.bbc.co.uk/news/articles/cje36degrgv5o?at_medium=RSS&at_campaign=rss",
-        "description": "The amount of debt held by data centres is measured in the tens of billions of pounds.",
-        "published": "Sun, 01 Nov 2026 01:37:26 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16f5/live/d2c08770-d493-11f1-93e1-3b657b665bcf.jpg",
         "published_to_rss": true
       }
     ],
