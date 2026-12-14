@@ -92,7 +92,34 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797249922262112",
+      "title": "Legal challenge threat forces strip club licence rethink",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2yd04001o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwvg2yd04001o",
+      "summary": "A fresh consultation could be held on the move to eventually phase out sexual entertainment venues.",
+      "published": "2026-12-14T11:30:52+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4d4/live/aefff070-a5f7-11f1-8348-fb0cb1cd9761.jpg",
+      "first_seen_ts": 1797251125.817351,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797249922262111",
+      "title": "King Mohammed welcomes first Israeli prime minister with Moroccan roots",
+      "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o",
+      "summary": "Gadi Eisenkot is the first prime minister from the Moroccan-Jewish community who make up about 10% of Israelis.",
+      "published": "2026-12-14T10:55:44+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b984/live/eefe1f70-f797-11f1-b408-ad166cb0a6eb.jpg",
+      "first_seen_ts": 1797251125.817351,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -172,6 +199,19 @@
       "published": "2026-12-14T11:00:10+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/04/15/05/imgi_66_c568ecab40afa1686f3d58b880529f2d.jpeg?width=1200&auto=webp&trim=0%2C533%2C0%2C67",
       "first_seen_ts": 1797247530.0327406,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9504426",
+      "title": "Glasgow shoppers could see ATMs running out of cash in lead-up to Christmas as key workers strike",
+      "link": "https://www.glasgowworld.com/news/glasgow-shoppers-could-see-atms-running-out-of-cash-in-lead-up-to-christmas-as-key-workers-strike-9504426",
+      "clean_link": "https://www.glasgowworld.com/news/glasgow-shoppers-could-see-atms-running-out-of-cash-in-lead-up-to-christmas-as-key-workers-strike-9504426",
+      "summary": "<p>Almost 2,000 workers in planned walkouts</p>",
+      "published": "2026-12-14T12:14:34+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/04/27/02/iconic-upload-1574095513698.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1797251125.817351,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
