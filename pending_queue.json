@@ -1,5 +1,19 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm70277e48j9o#2",
+      "title": "Andy was given HIV from infected blood aged seven \u2013 now he's got weeks to live",
+      "link": "https://www.bbc.co.uk/news/articles/cm70277e48j9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm70277e48j9o",
+      "summary": "The musician and campaigner was given infected blood at a children's hospital when he was aged seven.",
+      "published": "2026-12-14T06:21:45+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37b2/live/bed9fa60-f78a-11f1-8195-9b194497d3ab.jpg",
+      "first_seen_ts": 1797240328.9414368,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1797237937449746",
@@ -13,12 +27,53 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797239415885558",
+      "title": "Man City appeal against financial breaches verdict under way",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo",
+      "summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
+      "published": "2026-12-14T08:44:40+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4626/live/a44ae160-f793-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797240328.9414368,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9503606",
+      "title": "South's hospitality businesses at greater risk of failure, research reveals",
+      "link": "https://www.glasgowworld.com/must-read/souths-hospitality-businesses-at-greater-risk-of-failure-research-reveals-9503606",
+      "clean_link": "https://www.glasgowworld.com/must-read/souths-hospitality-businesses-at-greater-risk-of-failure-research-reveals-9503606",
+      "summary": "<p>New analysis from accountancy firm Price Bailey reveals that 23 per cent of hospitality businesses in the South have negative net assets, compared with 20 per cent in the North, as higher employment costs add to financial pressures.  </p>",
+      "published": "2026-12-14T09:15:21+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/9/45/shutterstock_2694649301.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "first_seen_ts": 1797240328.9414368,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9503581",
+      "title": "Thermomix launches Christmas gift box in support of food charities",
+      "link": "https://www.glasgowworld.com/must-read/thermomix-launches-christmas-gift-box-in-support-of-food-charities-9503581",
+      "clean_link": "https://www.glasgowworld.com/must-read/thermomix-launches-christmas-gift-box-in-support-of-food-charities-9503581",
+      "summary": "<p>This Christmas, Thermomix is turning one of the season's biggest gifts into a gift for others too. Anyone who buys a Thermomix TM7 with A Very Thermomix Christmas Gift Box this December will see the proceeds of their gift box donated to the food charities Felix in the UK, Jersey and Guernsey, and FoodCloud in Ireland.  </p>",
+      "published": "2026-12-14T09:07:37+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/9/45/Proceeds-from-every-A-Very-Thermomix-Christmas-Gift-Box-will-help-feed-families-across-the-UK-and-Ir.jpeg?width=1200&auto=webp&trim=21%2C0%2C147%2C2",
+      "first_seen_ts": 1797240328.9414368,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false,
+      "embedded_fallback_text": "This Christmas, Thermomix is turning one of the season's biggest gifts into a gift for others too. Anyone who buys a Thermomix TM7 with A Very Thermomix Christmas Gift Box this December will see the proceeds of their gift box donated to the food charities Felix in the UK, Jersey and Guernsey, and FoodCloud in Ireland."
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
