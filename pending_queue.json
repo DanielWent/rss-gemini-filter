@@ -77,6 +77,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmg4690qy51po#2",
+      "title": "US dictionary picks 'agency' as word of year, inspired by AI anxiety",
+      "link": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmg4690qy51po",
+      "summary": "As AI technology reaches new heights, agency is now an ability that humans share with machines, US linguists say.",
+      "published": "2026-12-14T14:20:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23d2/live/1c2a1450-f7bf-11f1-9602-df1e2a6c7f07.jpg",
+      "first_seen_ts": 1797261929.214697,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -115,6 +128,19 @@
       "published": "2026-12-14T14:28:57+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c70/live/55717ed0-f7c7-11f1-9602-df1e2a6c7f07.jpg",
       "first_seen_ts": 1797260148.6237981,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797260436551902",
+      "title": "EU sanctions include Russian athlete bans",
+      "link": "https://www.bbc.co.uk/sport/articles/cmkgvw0qzjq4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/articles/cmkgvw0qzjq4o",
+      "summary": "The European Union agrees to further sanctions which include banning Russian athletes from competing under their country's flag in EU member states.",
+      "published": "2026-12-14T14:44:38+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1033/live/8c52e6d0-f7c4-11f1-9602-df1e2a6c7f07.jpg",
+      "first_seen_ts": 1797261929.214697,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
@@ -189,6 +215,33 @@
       "scrape_attempts": 0,
       "from_embedded_feed": false,
       "embedded_fallback_text": "Following a strategic review, Rovensa, SA (\"Rovensa Group\"), a market-leading provider of differentiated crop lifecycle management solutions, has entered into an agreement to sell its Crop Protection business, operating under the Ascenza and Selectis brands, to JT Crop Limited (\"JT Crop\")."
+    },
+    {
+      "id": "9500842",
+      "title": "Harry Styles Wembley tickets Christmas gift options from lowest prices to high-end VIP packages",
+      "link": "https://www.glasgowworld.com/recommended/harry-styles-wembley-tickets-christmas-gift-options-from-lowest-prices-to-vip-packages-9500842",
+      "clean_link": "https://www.glasgowworld.com/recommended/harry-styles-wembley-tickets-christmas-gift-options-from-lowest-prices-to-vip-packages-9500842",
+      "summary": "<p>\u2018Seeing Harry Styles live </p>",
+      "published": "2026-12-14T15:09:19+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/10/08/9/07/GettyImages-2264088716.jpeg?width=1200&auto=webp&trim=9%2C0%2C9%2C0",
+      "first_seen_ts": 1797261929.214697,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9505195",
+      "title": "iFAST Global Bank launches enhanced AI Stella for conversational banking",
+      "link": "https://www.glasgowworld.com/must-read/ifast-global-bank-ai-stella-conversational-banking-9505195",
+      "clean_link": "https://www.glasgowworld.com/must-read/ifast-global-bank-ai-stella-conversational-banking-9505195",
+      "summary": "<p>The enhanced AI-powered banking co-pilot enables customers to prepare payments, manage everyday banking activities and gain insights into their spending through natural language interactions, while keeping customers firmly in control of their transactions.</p>",
+      "published": "2026-12-14T15:03:58+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/15/25/ifast_global_bank.png?width=1200&auto=webp&trim=0%2C214%2C0%2C0",
+      "first_seen_ts": 1797261929.214697,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false,
+      "embedded_fallback_text": "The enhanced AI-powered banking co-pilot enables customers to prepare payments, manage everyday banking activities and gain insights into their spending through natural language interactions, while keeping customers firmly in control of their transactions."
     }
   ],
   "runabc_scotland": [],
