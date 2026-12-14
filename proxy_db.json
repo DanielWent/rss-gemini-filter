@@ -927,6 +927,30 @@
     "description": "AI Filtered Google Blog Updates.",
     "articles": [
       {
+        "id": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+        "title": "Meet the new Gemini agent, built to stay steps ahead",
+        "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
+        "description": "Gemini capabilities rendering",
+        "dedup_excerpt": "Meet the new Gemini agent, built to stay steps ahead Every day, millions of people turn to Gemini to answer quick questions, work through tough problems, and cross errands off their list. Because real life rarely fits into neat boxes, those moments connect across your day: a school email changes your afternoon calendar, a quick lookup turns into a phone call you need to make, and a rough idea on y",
+        "published": "2026-12-14T17:00:00+00:00",
+        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-ac.max-600x600.format-webp.webp",
+        "substance_score": 8,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
+        "id": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+        "title": "The biggest upgrade to Gemini Live yet",
+        "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
+        "description": "Ask Gemini animation",
+        "dedup_excerpt": "The biggest upgrade to Gemini Live yet More people are turning to voice to think through their day, brainstorm ideas, and tackle everyday errands hands-free. In the last six months, the number of people using Gemini Live each day has doubled, and we\u2019ve worked to make voice responses more than 30 percent faster. Today, we\u2019re transforming Gemini Live from a helpful assistant that answers questions t",
+        "published": "2026-12-14T17:00:00+00:00",
+        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_gel-4_copy.max-600x600.format-webp.webp",
+        "substance_score": 8,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/",
         "title": "Hand off more to-dos with new connected apps in Gemini.",
         "link": "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps",

@@ -25,6 +25,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo#8",
+      "title": "Lack of response to Tarling death unbearable, says father",
+      "link": "https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo",
+      "summary": "The father of cyclist Fin Tarling, who died in a collision with a van during a race, says there has been an \"unbearable\" lack of subsequent action from the sport's world governing body.",
+      "published": "2026-12-14T21:12:15+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd85/live/2dff1f70-98d0-11f1-9687-fb984065014d.jpg",
+      "first_seen_ts": 1797283528.1715572,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -45,102 +58,9 @@
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9505760",
-      "title": "Glasgow and Boston to formally seal twinning at special Tartan Week 2027 event",
-      "link": "https://www.glasgowworld.com/news/glasgow-and-boston-to-formally-seal-twinning-at-special-tartan-week-2027-event-9505760",
-      "clean_link": "https://www.glasgowworld.com/news/glasgow-and-boston-to-formally-seal-twinning-at-special-tartan-week-2027-event-9505760",
-      "summary": "<p>The two cities will make it formal in spring</p>",
-      "published": "2026-12-14T17:11:07+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/06/18/15/v2-image-production-0cef1b8da5750f77fbc2d783237019f9Y29udGVudHNlYXJjaGFwaSwxNzgxODY5NzYw-2.84945986.jpg?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1797272727.5490127,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9504891",
-      "title": "Christmas haircare gift sets for anyone who loves Redken, Olaplex and salon-worthy hair",
-      "link": "https://www.glasgowworld.com/recommended/christmas-haircare-gift-sets-redken-olaplex-9504891",
-      "clean_link": "https://www.glasgowworld.com/recommended/christmas-haircare-gift-sets-redken-olaplex-9504891",
-      "summary": "<p>Redken, Olaplex and OSMO haircare gift sets make thoughtful presents for beauty lovers.</p>",
-      "published": "2026-12-14T17:00:56+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/14/33/Christmas-haircare-gift-sets-for-anyone-who-loves-Redken-Olaplex-and-salon-worthy-hair.png?width=1200&auto=webp&trim=0%2C8%2C0%2C0",
-      "first_seen_ts": 1797272727.5490127,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9505627",
-      "title": "Stacey Solomon\u2019s \u00a324 travel backpack could make the perfect Christmas gift and it\u2019s now 35% off",
-      "link": "https://www.glasgowworld.com/recommended/stacey-solomon-recommends-this-mens-travel-backpack-as-a-christmas-gift-35-off-on-amazon-9505918",
-      "clean_link": "https://www.glasgowworld.com/recommended/stacey-solomon-recommends-this-mens-travel-backpack-as-a-christmas-gift-35-off-on-amazon-9505918",
-      "summary": "<p>Struggling to find the perfect Christmas gift for the men in your life? Stacey Solomon has suggested this practical travel backpack, which is currently reduced by 35% on Amazon - but not for long.  </p>",
-      "published": "2026-12-14T19:08:35+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/16/13/Stacey-Solomon-sons-and-Joe-Swash.jpeg?width=1200&auto=webp&trim=0%2C19%2C0%2C86",
-      "first_seen_ts": 1797276327.3475592,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9504178",
-      "title": "The Christmas present for the DIY fan who can never find the right spanner",
-      "link": "https://www.glasgowworld.com/recommended/halfords-advanced-tool-storage-cabinets-christmas-gifts-9504178",
-      "clean_link": "https://www.glasgowworld.com/recommended/halfords-advanced-tool-storage-cabinets-christmas-gifts-9504178",
-      "summary": "<p>A proper home for the sockets, spanners and screwdrivers could make the next weekend project a lot easier.</p>",
-      "published": "2026-12-14T20:50:49+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/11/15/Halfords-Advanced-Workstation.png?width=1200&auto=webp&trim=0%2C114%2C0%2C147",
-      "first_seen_ts": 1797281730.822451,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9503910",
-      "title": "Two beach hotels worth a look if you\u2019re already fed up with the British winter",
-      "link": "https://www.glasgowworld.com/recommended/two-beach-hotels-worth-a-look-if-youre-already-fed-up-with-the-british-winter-9503910",
-      "clean_link": "https://www.glasgowworld.com/recommended/two-beach-hotels-worth-a-look-if-youre-already-fed-up-with-the-british-winter-9503910",
-      "summary": "<p>  From a beach in Cabo Verde to the Moroccan Atlantic coast, two hotels offer very different ways to escape for a few days.  </p>",
-      "published": "2026-12-14T20:16:39+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/04/4/24/hilton-cabo-verde-beach.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "first_seen_ts": 1797281730.822451,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
-  "google": [
-    {
-      "id": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "title": "Meet the new Gemini agent, built to stay steps ahead",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
-      "clean_link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",
-      "summary": "Gemini capabilities rendering",
-      "published": "2026-12-14T17:00:00+00:00",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_2784x1566_gemini-4-ac.max-600x600.format-webp.webp",
-      "first_seen_ts": 1797272727.5490127,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-      "title": "The biggest upgrade to Gemini Live yet",
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
-      "clean_link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent",
-      "summary": "Ask Gemini animation",
-      "published": "2026-12-14T17:00:00+00:00",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/thumbnail_gel-4_copy.max-600x600.format-webp.webp",
-      "first_seen_ts": 1797272727.5490127,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "google": [],
   "google_sports": [],
   "dcrainmaker": [],
   "the5krunner": []
