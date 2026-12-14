@@ -77,6 +77,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo#4",
+      "title": "Eamonn Holmes funeral taking place in Belfast",
+      "link": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5zjrzgm3evgo",
+      "summary": "The 67-year-old, who died on Thursday, was recovering from a stroke he had suffered in April 2026.",
+      "published": "2026-12-14T11:24:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5036/live/44bb6680-f7a6-11f1-869c-5d23039ffa10.jpg",
+      "first_seen_ts": 1797247530.0327406,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [],
@@ -146,6 +159,19 @@
       "published": "2026-12-14T10:16:58+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/15/02/Festive-Dermalux-Mask-Glow.png?width=1200&auto=webp&trim=0%2C371%2C0%2C0",
       "first_seen_ts": 1797243938.624453,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9440353",
+      "title": "DJI Osmo Pocket 4P review: Testing a clever camera that the creators absolutely love",
+      "link": "https://www.glasgowworld.com/recommended/dji-osmo-pocket-4p-review-dji-pocket-4p-vs-pocket-4-dji-osmo-pocket-4p-uk-price-dji-pocket-4p-3x-optical-zoom-pocket-gimbal-camera-review-9503688",
+      "clean_link": "https://www.glasgowworld.com/recommended/dji-osmo-pocket-4p-review-dji-pocket-4p-vs-pocket-4-dji-osmo-pocket-4p-uk-price-dji-pocket-4p-3x-optical-zoom-pocket-gimbal-camera-review-9503688",
+      "summary": "<p>The 4P can follow me around for a vlog, then pick out a reaction across the table with its 60mm lens, but there\u2019s a catch if I want to grade footage from both cameras together  </p>",
+      "published": "2026-12-14T11:00:10+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/04/15/05/imgi_66_c568ecab40afa1686f3d58b880529f2d.jpeg?width=1200&auto=webp&trim=0%2C533%2C0%2C67",
+      "first_seen_ts": 1797247530.0327406,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
