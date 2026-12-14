@@ -79,47 +79,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797242423157713",
-      "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
-      "link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
-      "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
-      "published": "2026-12-14T09:52:15+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
-      "first_seen_ts": 1797243938.624453,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797242423157712",
-      "title": "Carse recalled and in contention for first Test",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo",
-      "summary": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
-      "published": "2026-12-14T09:32:22+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0dc1/live/40082330-f79c-11f1-b408-ad166cb0a6eb.jpg",
-      "first_seen_ts": 1797243938.624453,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797242423157705",
-      "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
-      "link": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crz9dln5z720o",
-      "summary": "Opposition arrests and tensions with the Catholic Church fuel fears for Zambia's democratic future.",
-      "published": "2026-12-14T00:28:12+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a884/live/ecb310f0-f679-11f1-8195-9b194497d3ab.png",
-      "first_seen_ts": 1797243938.624453,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
