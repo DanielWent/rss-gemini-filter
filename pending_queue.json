@@ -66,7 +66,34 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797257412621166",
+      "title": "No court action over Ann Widdecombe death comments",
+      "link": "https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo",
+      "summary": "An Aberdeen University employee was charged over social media comments about the death of the former MP.",
+      "published": "2026-12-14T14:03:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99fe/live/586f3910-7f63-11f1-9609-01288c52c40a.jpg",
+      "first_seen_ts": 1797258333.5742545,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797257412621165",
+      "title": "Rangers lose \u00a314.7m despite profit on player sales",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo",
+      "summary": "Rangers post a loss of \u00a314.7m to the year ending in June - almost identical to the previous year - despite enjoying a \u00a310.9m profit on player sales.",
+      "published": "2026-12-14T13:55:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3572/live/9fd67a00-f7c4-11f1-9602-df1e2a6c7f07.jpg",
+      "first_seen_ts": 1797258333.5742545,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -80,6 +107,19 @@
       "published": "2026-12-14T12:55:14+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/12/18/Rutherglen-burst-excavation-2.png?width=1200&auto=webp&trim=358%2C0%2C7%2C0",
       "first_seen_ts": 1797254738.3220406,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9505006",
+      "title": "Brits give themselves a C for money management after missing savings goals",
+      "link": "https://www.glasgowworld.com/must-read/brits-give-themselves-a-c-for-money-management-after-missing-savings-goals-9505006",
+      "clean_link": "https://www.glasgowworld.com/must-read/brits-give-themselves-a-c-for-money-management-after-missing-savings-goals-9505006",
+      "summary": "<p>New research reveals 58 per cent of Brits fell short of their savings goals in 2026, while almost three quarters admit to financial regrets.  </p>",
+      "published": "2026-12-14T14:21:10+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/14/30/Financial-Report-Card-FINAL.jpg?width=1200&auto=webp&trim=38%2C0%2C870%2C12",
+      "first_seen_ts": 1797258333.5742545,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
