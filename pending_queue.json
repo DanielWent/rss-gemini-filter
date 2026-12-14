@@ -77,36 +77,22 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1797233711671731",
-      "title": "'Exceptional' McCann proving key man for Ulster",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm62p9wrzp9go?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm62p9wrzp9go",
-      "summary": "Ulster head coach Richie Murphy believes David McCann is \"maturing\" as a player  this season.",
-      "published": "2026-12-14T07:26:24+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1166/live/5a98b8c0-f654-11f1-9ab6-f7189ec9eaff.jpg",
-      "first_seen_ts": 1797234931.8871229,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
     },
     {
-      "id": "1797233711671730",
-      "title": "Bills deny Packers as 49ers book play-off spot - NFL week 14",
-      "link": "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/american-football/articles/c6m25rl79my2o",
-      "summary": "The Buffalo Bills bounce back to beat the Green Bay Packers while the San Francisco 49ers become the first team to book their spot in the NFL play-offs.",
-      "published": "2026-12-14T07:12:50+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b9f/live/f7013360-f788-11f1-8d5a-a56af8f29de8.jpg",
-      "first_seen_ts": 1797234931.8871229,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o#8",
+      "title": "New Zealand superstar Barrett to join Bristol",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c9n70dez2v31o",
+      "summary": "Bristol Bears announce a deal to bring New Zealand star Beauden Barrett to English Prem Rugby next season.",
+      "published": "2026-12-14T08:12:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d569/live/cf6abec0-e8b5-11f1-9e64-bddd508b9881.jpg",
+      "first_seen_ts": 1797236738.2101665,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
