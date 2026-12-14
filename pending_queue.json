@@ -79,7 +79,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797217212248377",
+      "title": "The Papers: 'I will call out Putin' and 'Kane hits target'",
+      "link": "https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqx2xz0l9e0xo",
+      "summary": "G20 summit tensions and Harry Kane's top sports honour make headlines in Monday's papers.",
+      "published": "2026-12-14T02:32:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a41d/live/bc9a13c0-f74e-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797218736.2779522,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
