@@ -1,6 +1,32 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o#4",
+      "title": "Two men guilty of killing teenage girl in row over boy",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o",
+      "summary": "Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.",
+      "published": "2026-12-14T16:15:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4371/live/1211ed10-eefc-11f1-a5b4-fff2d6983830.jpg",
+      "first_seen_ts": 1797265532.4416008,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo#4",
+      "title": "No court action over Ann Widdecombe death comments",
+      "link": "https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjwy5zwxw4leo",
+      "summary": "The University of Aberdeen employee was charged over social media comments about the death of the former MP.",
+      "published": "2026-12-14T15:27:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/99fe/live/586f3910-7f63-11f1-9609-01288c52c40a.jpg",
+      "first_seen_ts": 1797265532.4416008,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cmg4690qy51po#2",
       "title": "US dictionary picks 'agency' as word of year, inspired by AI anxiety",
       "link": "https://www.bbc.co.uk/news/articles/cmg4690qy51po?at_medium=RSS&at_campaign=rss",
@@ -24,6 +50,45 @@
       "published": "2026-12-14T14:20:27+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23d2/live/1c2a1450-f7bf-11f1-9602-df1e2a6c7f07.jpg",
       "first_seen_ts": 1797263741.314976,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797264917206659",
+      "title": "Two men guilty of killing teenage girl in row over boy",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmkgd8pn7wq7o",
+      "summary": "Blake Dowling and Archie Rycroft had been on trial at Leeds Crown Court over Chloe's death.",
+      "published": "2026-12-14T16:04:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4371/live/1211ed10-eefc-11f1-a5b4-fff2d6983830.jpg",
+      "first_seen_ts": 1797265532.4416008,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797264917206658",
+      "title": "Homes evacuated after 'historic ordnance' alert",
+      "link": "https://www.bbc.co.uk/news/articles/crgqxdpj3nv1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crgqxdpj3nv1o",
+      "summary": "Police Scotland said officers were called to a property on Westfield Loan, Fofar, at about 13:35.",
+      "published": "2026-12-14T16:02:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f84/live/01afb370-f7d6-11f1-b390-bfacab8ed0b3.jpg",
+      "first_seen_ts": 1797265532.4416008,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797264917206657",
+      "title": "UK must build more data centres to support AI, says ex-PM Blair",
+      "link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo",
+      "summary": "Ex-PM Tony Blair says AI without data centres is like the industrial revolution without coal.",
+      "published": "2026-12-14T15:57:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02f/live/eb3f2570-f704-11f1-8356-f92457f632dc.jpg",
+      "first_seen_ts": 1797265532.4416008,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
