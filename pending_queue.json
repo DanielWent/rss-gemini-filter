@@ -1,45 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c9y7rz2ym7pno#4",
-      "title": "Transport minister defends using Welsh government car 100 times in six months",
-      "link": "https://www.bbc.co.uk/news/articles/c9y7rz2ym7pno?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c9y7rz2ym7pno",
-      "summary": "Plaid Cymru's Mark Hooper previously described private car use as \"a massive problem\".",
-      "published": "2026-12-14T19:04:13+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a314/live/7558ccb0-f7d3-11f1-8195-9b194497d3ab.jpg",
-      "first_seen_ts": 1797276327.3475592,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o#8",
-      "title": "Fury does not need to fight anymore - Warren",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cwr7gdk553g5o",
-      "summary": "Boxing promoter Frank Warren says he does not feel that Tyson Fury needs to fight again - but a rematch with Anthony Joshua could still happen.",
-      "published": "2026-12-14T19:03:29+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8128/live/7dbafe80-f7ee-11f1-955c-975520b26ff2.jpg",
-      "first_seen_ts": 1797276327.3475592,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo#8",
-      "title": "Lack of response to Tarling death unbearable, says father",
-      "link": "https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cycling/articles/cx4gnqygjnleo",
-      "summary": "The father of cyclist Fin Tarling, who died in a collision with a van during a race, says there has been an \"unbearable\" lack of subsequent action from the sport's world governing body.",
-      "published": "2026-12-14T21:12:15+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd85/live/2dff1f70-98d0-11f1-9687-fb984065014d.jpg",
-      "first_seen_ts": 1797283528.1715572,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1797278110068762",
@@ -63,6 +23,32 @@
       "published": "2026-12-14T21:12:15+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd85/live/2dff1f70-98d0-11f1-9687-fb984065014d.jpg",
       "first_seen_ts": 1797285331.287602,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797287109951729",
+      "title": "UK electric vehicle sales target to be cut by government",
+      "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o",
+      "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+      "published": "2026-12-14T22:02:39+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b5c/live/2ebef1e0-18bc-11f1-97ba-493bedc7637b.png",
+      "first_seen_ts": 1797287159.549902,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797287109951728",
+      "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo",
+      "summary": "Arsenal will face competition from Paris St-Germain for RB Leipzig's Antonio Nusa, while Victor Osimhen is keen to join Manchester United.",
+      "published": "2026-12-14T21:06:44+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f60/live/79f8b040-f7f7-11f1-8195-9b194497d3ab.png",
+      "first_seen_ts": 1797287159.549902,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
