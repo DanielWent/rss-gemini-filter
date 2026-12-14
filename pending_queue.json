@@ -27,47 +27,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797273630671814",
-      "title": "Charity renews calls for temporary concussion subs",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo",
-      "summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
-      "published": "2026-12-14T18:33:28+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9f/live/b7a7a120-f7df-11f1-82c2-513f66e982ef.jpg",
-      "first_seen_ts": 1797274530.0315738,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797273630671813",
-      "title": "Lam's personal touch and the draw of Bristol - how Barrett became a Bear",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn90wpl5jv3o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmn90wpl5jv3o",
-      "summary": "Bristol Bears director of rugby Pat Lam explains how they signed All Black great Beauden Barrett and what attracted him to the club.",
-      "published": "2026-12-14T18:30:56+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f89/live/5d1d2650-f7ec-11f1-bed7-af006d689428.jpg",
-      "first_seen_ts": 1797274530.0315738,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797273630671812",
-      "title": "Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'",
-      "link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo",
-      "summary": "Speaking to the gathering of world leaders by video link, Putin also blasts Western sanctions against Russia.",
-      "published": "2026-12-14T18:17:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
-      "first_seen_ts": 1797274530.0315738,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
