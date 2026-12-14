@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo#1",
+      "title": "Temperatures could touch 17C in unseasonably mild spell",
+      "link": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo",
+      "summary": "Temperatures could reach 17C this week with exceptionally mild air from the sub-tropics moving in across the UK, as Simon King explains.",
+      "published": "2026-12-14T01:31:57+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/660f/live/d2dac590-f716-11f1-a901-6b7ba727c513.png",
+      "first_seen_ts": 1797213331.649327,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo#1",
       "title": "What a \u00a3100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
       "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
@@ -37,6 +50,19 @@
       "published": "2026-12-14T00:01:45+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7a6/live/cfb1a900-f30c-11f1-88b9-059a8c8889e3.jpg",
       "first_seen_ts": 1797211527.4101896,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797212719272881",
+      "title": "Temperatures could touch 17C in unseasonably mild spell",
+      "link": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/c95y145ee7lvo",
+      "summary": "Temperatures could reach 17C this week with exceptionally mild air from the sub-tropics moving in across the UK, as Simon King explains.",
+      "published": "2026-12-14T01:31:57+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/660f/live/d2dac590-f716-11f1-a901-6b7ba727c513.png",
+      "first_seen_ts": 1797213331.649327,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
