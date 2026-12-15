@@ -14,6 +14,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo#4",
+      "title": "Water firms to cut bills by \u00a3209m over poor performance, Ofwat says",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo",
+      "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
+      "published": "2026-12-15T13:46:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c97/live/a60e1ee0-f888-11f1-9640-53a78e398cb4.jpg",
+      "first_seen_ts": 1797344732.723625,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c6wy94d84533o#4",
       "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
       "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
@@ -27,11 +40,90 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797343514037202",
+      "title": "Eljamel patient underwent three brain surgeries after terminal cancer misdiagnosis",
+      "link": "https://www.bbc.co.uk/news/articles/cm792p1x25qdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm792p1x25qdo",
+      "summary": "Eljamel performed three craniotomies on Sine Stirling at Ninewells Hospital in Dundee after he diagnosed her with two brain tumours.",
+      "published": "2026-12-15T13:58:34+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7710/live/3ad1fbc0-f878-11f1-8602-43a0ec90194e.jpg",
+      "first_seen_ts": 1797344732.723625,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797343514037200",
+      "title": "Pair jailed for \u00a31.5m drugs supply have sentences cut",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dvz450n7yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw8dvz450n7yo",
+      "summary": "Ben Terry and Mark Davidson had been jailed for nine years and five months each for the crimes.",
+      "published": "2026-12-15T13:51:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/867a/live/246ca830-7baf-11f1-b976-0b9c15b0ccfc.png",
+      "first_seen_ts": 1797344732.723625,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797343514037198",
+      "title": "Water firms to cut bills by \u00a3209m over poor performance, Ofwat says",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo",
+      "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
+      "published": "2026-12-15T13:46:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c97/live/a60e1ee0-f888-11f1-9640-53a78e398cb4.jpg",
+      "first_seen_ts": 1797344732.723625,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
   "glasgow_world": [
+    {
+      "id": "9507809",
+      "title": "My Aesthetic Business marks first anniversary with new launch",
+      "link": "https://www.glasgowworld.com/must-read/my-aesthetic-business-marks-first-anniversary-with-new-launch-9507809",
+      "clean_link": "https://www.glasgowworld.com/must-read/my-aesthetic-business-marks-first-anniversary-with-new-launch-9507809",
+      "summary": "<p>Business and marketing coach Mike Sherwood has announced the launch of Growth Club</p>",
+      "published": "2026-12-15T14:18:56+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/14/13/21597e5c-2485-40a2-a468-f0b887dc42c7.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "first_seen_ts": 1797344732.723625,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9507747",
+      "title": "Nancy Haines celebrates a decade in business and an expansive new chapter in the UK",
+      "link": "https://www.glasgowworld.com/must-read/nancy-haines-celebrates-a-decade-in-business-and-an-expansive-new-chapter-in-the-uk-9507747",
+      "clean_link": "https://www.glasgowworld.com/must-read/nancy-haines-celebrates-a-decade-in-business-and-an-expansive-new-chapter-in-the-uk-9507747",
+      "summary": "<p>London-based self-leadership and identity coach Nancy Haines is preparing to celebrate 10 years in business in 2027 .</p>",
+      "published": "2026-12-15T14:04:59+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/14/41/a860536c-ab68-4579-b950-504d44c492a1.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "first_seen_ts": 1797344732.723625,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9507357",
+      "title": "Oxford is a dream city for book lovers with independent shops and Bodleian Libraries",
+      "link": "https://www.glasgowworld.com/recommended/oxford-bookshop-weekend-randolph-hilton-bodleian-9507357",
+      "clean_link": "https://www.glasgowworld.com/recommended/oxford-bookshop-weekend-randolph-hilton-bodleian-9507357",
+      "summary": "<p>Oxford is a book lover\u2019s paradise with the Bodleian Libraries and great bookshops to explore </p>",
+      "published": "2026-12-15T14:02:25+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/03/16/34/The-Randolph-Hotel-Oxford.jpeg?width=1200&auto=webp&trim=0%2C4%2C7%2C0",
+      "first_seen_ts": 1797344732.723625,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
     {
       "id": "9507049",
       "title": "How you can find snow at Christmas in Glasgow",
