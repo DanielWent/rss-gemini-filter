@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o#8",
+      "title": "Fury-Joshua watched by 21m - fewer than Paul-Joshua fight",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/c5pv9g4k7384o",
+      "summary": "Anthony Joshua's victory against Tyson Fury draws a global audience of nearly 21m and a UK audience of 7.6m, according to Netflix.",
+      "published": "2026-12-15T13:19:41+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c204/live/e09b17d0-f887-11f1-9640-53a78e398cb4.jpg",
+      "first_seen_ts": 1797342936.7519565,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c6wy94d84533o#4",
       "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
       "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
@@ -14,64 +27,11 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797340511845127",
-      "title": "Three people injured after planes clip tails at JFK airport in New York",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o",
-      "summary": "Authorities say three people received minor injuries and that the airport is running as normal.",
-      "published": "2026-12-15T12:51:18+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1239/live/13233070-f888-11f1-9640-53a78e398cb4.jpg",
-      "first_seen_ts": 1797341131.5969052,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797340511845125",
-      "title": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo",
-      "summary": "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.",
-      "published": "2026-12-15T12:08:58+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ce/live/02cdc600-f878-11f1-8602-43a0ec90194e.jpg",
-      "first_seen_ts": 1797341131.5969052,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
   "glasgow_world": [
-    {
-      "id": "9506953",
-      "title": "Scottish Sports Awards: Josh Kerr, Erin Boothman and Dion McLean among 13 winners honoured at Glasgow ceremony",
-      "link": "https://www.glasgowworld.com/sport/scottish-sports-awards-josh-kerr-erin-boothman-dion-mclean-13-winners-honoured-glasgow-ceremony-9506953",
-      "clean_link": "https://www.glasgowworld.com/sport/scottish-sports-awards-josh-kerr-erin-boothman-dion-mclean-13-winners-honoured-glasgow-ceremony-9506953",
-      "summary": "<p>Commonwealth Games champions, rising stars and community heroes were celebrated at SportScotland\u2019s annual awards night </p>",
-      "published": "2026-12-15T11:06:21+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/11/53/Scottish-Sports-Awards-2026-winners-(1).jpeg?width=1200&auto=webp&trim=0%2C233%2C0%2C0",
-      "first_seen_ts": 1797333930.843645,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9507057",
-      "title": "Man, 28, hospitalised and road closed after disturbance in Bishopbriggs",
-      "link": "https://www.glasgowworld.com/news/bishopbriggs-disturbance-police-scotland-9507057",
-      "clean_link": "https://www.glasgowworld.com/news/bishopbriggs-disturbance-police-scotland-9507057",
-      "summary": "<p>A 28-year-old man has been hospitalised following a disturbance in Bishopbriggs</p>",
-      "published": "2026-12-15T11:28:54+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/11/56/Screenshot-2026-12-15-112704.png?width=1200&auto=webp&trim=0%2C53%2C0%2C71",
-      "first_seen_ts": 1797335732.3737524,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
     {
       "id": "9507049",
       "title": "How you can find snow at Christmas in Glasgow",
@@ -81,46 +41,7 @@
       "published": "2026-12-15T11:24:49+00:00",
       "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjg5ODlhMjZiLWRjMWEtNDk5OS1hODQ2LTI2NjY3MjU0ZDI0YjozNTJkYWYwMi03ODUzLTQ5ZTctYTljNi04Y2E4ZmNhOTM0MTc=.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1797335732.3737524,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9507280",
-      "title": "In Pictures: 130 years of Glasgow\u2019s iconic subway in 32 amazing pictures",
-      "link": "https://www.glasgowworld.com/retro/glasgow-subway-130-years-9507280",
-      "clean_link": "https://www.glasgowworld.com/retro/glasgow-subway-130-years-9507280",
-      "summary": "<p>Glasgow\u2019s subway system has celebrated 130 years in operation</p>",
-      "published": "2026-12-15T12:14:25+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2025/01/20/14/24/Screenshot-2025-01-20-142449.jpeg?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1797337530.359144,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9490649",
-      "title": "ETRONIK expandable Ryanair backpack reduced in Amazon deal",
-      "link": "https://www.glasgowworld.com/recommended/etronik-cabin-backpack-ryanair-backpack-40x30x20-cabin-bag-expandable-travel-backpack-underseat-luggage-9490649",
-      "clean_link": "https://www.glasgowworld.com/recommended/etronik-cabin-backpack-ryanair-backpack-40x30x20-cabin-bag-expandable-travel-backpack-underseat-luggage-9490649",
-      "summary": "<p>  Designed around Ryanair's 40 x 30 x 20cm underseat allowance, this ETRONIK backpack expands from 24 to 30 litres when you need extra packing space. One five-star traveller said it fitted neatly beneath the seat on a four-day trip to Spain.  </p>",
-      "published": "2026-12-15T12:37:53+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/11/38/ETRONIK-Travel-Backpack-on-Pink.png?width=1200&auto=webp&trim=0%2C114%2C0%2C147",
-      "first_seen_ts": 1797339328.8774006,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9506607",
-      "title": "Five major Cold War attractions to visit in Berlin for fans of BBC spy drama Honey",
-      "link": "https://www.glasgowworld.com/recommended/five-major-cold-war-attractions-to-visit-in-berlin-for-fans-of-bbc-spy-drama-honey-9506607",
-      "clean_link": "https://www.glasgowworld.com/recommended/five-major-cold-war-attractions-to-visit-in-berlin-for-fans-of-bbc-spy-drama-honey-9506607",
-      "summary": "<p>  From preserved border fortifications to the former East German secret police headquarters, Berlin's Cold War sites tell the story of a divided city  </p>",
-      "published": "2026-12-15T12:28:58+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2022/02/24/13/GettyImages-180952188.jpg?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1797339328.8774006,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     },
@@ -133,7 +54,7 @@
       "published": "2026-12-15T13:10:10+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/10/27/Carrera-black-folding-bike-on-gray.png?width=1200&auto=webp&trim=0%2C144%2C0%2C117",
       "first_seen_ts": 1797341131.5969052,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
