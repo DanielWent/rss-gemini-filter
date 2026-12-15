@@ -1,6 +1,33 @@
 {
   "lenient": [],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797309308878755",
+      "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+      "link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko",
+      "summary": "Tuesday is the final day of talks in Miami before the G20 presidency is handed to the UK for next year's event.",
+      "published": "2026-12-15T04:15:13+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12cc/live/a45be200-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+      "first_seen_ts": 1797310530.6777837,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797309308878749",
+      "title": "US signs trade deals with Vietnam and India at G20",
+      "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o",
+      "summary": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+      "published": "2026-12-15T04:05:57+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
+      "first_seen_ts": 1797310530.6777837,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
