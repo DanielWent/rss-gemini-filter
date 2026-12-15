@@ -46,58 +46,6 @@
   "glasgow_live": [],
   "glasgow_world": [
     {
-      "id": "9507834",
-      "title": "Cycling gifts and gear reviewed: from a Brompton musette & Wahoo radar to Proviz winter kit & Van Rysel helmet",
-      "link": "https://www.glasgowworld.com/recommended/cycling-gift-guide-tested-gear-review-9508007",
-      "clean_link": "https://www.glasgowworld.com/recommended/cycling-gift-guide-tested-gear-review-9508007",
-      "summary": "<p>They say the correct number of bikes to own is one more than you currently have. The same goes for cycling goodies and gadgets.</p>",
-      "published": "2026-12-15T18:40:32+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/14/15/IMG_4382.jpeg?width=1200&auto=webp&trim=94%2C4%2C244%2C0",
-      "first_seen_ts": 1797360927.4401913,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9498900",
-      "title": "Last-minute Christmas gifts to add to your list for when you\u2019ve completely run out of ideas",
-      "link": "https://www.glasgowworld.com/recommended/christmas-gift-ideas-9498900",
-      "clean_link": "https://www.glasgowworld.com/recommended/christmas-gift-ideas-9498900",
-      "summary": "<p>Last-minute Christmas gift ideas for women, men, beauty lovers and foodies</p>",
-      "published": "2026-12-15T19:01:28+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/16/51/Last-minute-Christmas-gifts-to-add-to-your-list-for-when-youve-completely-ran-out-of-ideas.png?width=1200&auto=webp&trim=0%2C8%2C0%2C0",
-      "first_seen_ts": 1797362733.3400674,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "5474102",
-      "title": "Stacey Solomon\u2019s \u2018game changing\u2019 Shark VacMop is on sale on Amazon for lowest price of 2026",
-      "link": "https://www.glasgowworld.com/recommended/stacey-solomon-game-changing-shark-vacmop-on-sale-amazon-lowest-price-2026-9508540",
-      "clean_link": "https://www.glasgowworld.com/recommended/stacey-solomon-game-changing-shark-vacmop-on-sale-amazon-lowest-price-2026-9508540",
-      "summary": "<p>Stacey Solomon has praised this clever Shark cleaning gadget, and now shoppers have another reason to love it as it has dropped to its lowest Amazon price of 2026.  </p>",
-      "published": "2026-12-15T19:30:23+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/01/13/15/47/Stacey-Solomon-mop.jpeg?width=1200&auto=webp&trim=37%2C0%2C106%2C0",
-      "first_seen_ts": 1797364536.357297,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9507109",
-      "title": "A Glasgow gig or event weekend with no dash for the last train",
-      "link": "https://www.glasgowworld.com/recommended/hilton-glasgow-gig-weekend-ovo-hydro-hotel-9507109",
-      "clean_link": "https://www.glasgowworld.com/recommended/hilton-glasgow-gig-weekend-ovo-hydro-hotel-9507109",
-      "summary": "<p>  Build a night in Glasgow around an event at the OVO Hydro with time for a restaurant before the show and a slower morning after</p>",
-      "published": "2026-12-15T19:55:55+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/12/37/Glasgow-Hilton.jpeg?width=1200&auto=webp&trim=0%2C14%2C0%2C0",
-      "first_seen_ts": 1797364808.5117192,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "9508570",
       "title": "EKO Morandi Slim Sensor Bin review: Is this high tech smart bin worth it?",
       "link": "https://www.glasgowworld.com/recommended/eko-morandi-bathroom-sensor-bin-review-9508571",
@@ -106,13 +54,27 @@
       "published": "2026-12-15T19:55:12+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/16/49/Open-lid-EKO-Morandi-sensor-bin.png?width=1200&auto=webp&trim=0%2C232%2C0%2C29",
       "first_seen_ts": 1797364808.5117192,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
   "runabc_scotland": [],
-  "google": [],
+  "google": [
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "clean_link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+      "summary": "A blue background with text reading: \"Gemini Decision 2\"",
+      "published": "2026-12-15T21:00:00+00:00",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlocku.max-600x600.format-webp.webp",
+      "first_seen_ts": 1797371736.0094247,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "google_sports": [],
   "dcrainmaker": [],
   "the5krunner": []
