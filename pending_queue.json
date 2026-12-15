@@ -27,6 +27,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cm792p1x25qdo#4",
+      "title": "Patient had three brain surgeries after terminal cancer misdiagnosis",
+      "link": "https://www.bbc.co.uk/news/articles/cm792p1x25qdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm792p1x25qdo",
+      "summary": "A second consultant later told Sine Stirling she had a benign lump in her head and was not dying.",
+      "published": "2026-12-15T13:58:34+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7710/live/3ad1fbc0-f878-11f1-8602-43a0ec90194e.jpg",
+      "first_seen_ts": 1797346533.5345328,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#8",
+      "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo",
+      "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+      "published": "2026-12-15T14:48:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
+      "first_seen_ts": 1797346533.5345328,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c6wy94d84533o#4",
       "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
       "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
@@ -40,47 +66,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797343514037202",
-      "title": "Eljamel patient underwent three brain surgeries after terminal cancer misdiagnosis",
-      "link": "https://www.bbc.co.uk/news/articles/cm792p1x25qdo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm792p1x25qdo",
-      "summary": "Eljamel performed three craniotomies on Sine Stirling at Ninewells Hospital in Dundee after he diagnosed her with two brain tumours.",
-      "published": "2026-12-15T13:58:34+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7710/live/3ad1fbc0-f878-11f1-8602-43a0ec90194e.jpg",
-      "first_seen_ts": 1797344732.723625,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797343514037200",
-      "title": "Pair jailed for \u00a31.5m drugs supply have sentences cut",
-      "link": "https://www.bbc.co.uk/news/articles/cw8dvz450n7yo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cw8dvz450n7yo",
-      "summary": "Ben Terry and Mark Davidson had been jailed for nine years and five months each for the crimes.",
-      "published": "2026-12-15T13:51:27+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/867a/live/246ca830-7baf-11f1-b976-0b9c15b0ccfc.png",
-      "first_seen_ts": 1797344732.723625,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797343514037198",
-      "title": "Water firms to cut bills by \u00a3209m over poor performance, Ofwat says",
-      "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo",
-      "summary": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-      "published": "2026-12-15T13:46:54+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c97/live/a60e1ee0-f888-11f1-9640-53a78e398cb4.jpg",
-      "first_seen_ts": 1797344732.723625,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -125,28 +111,29 @@
       "from_embedded_feed": false
     },
     {
-      "id": "9507049",
-      "title": "How you can find snow at Christmas in Glasgow",
-      "link": "https://www.glasgowworld.com/news/how-you-can-find-snow-at-christmas-in-glasgow-9507049",
-      "clean_link": "https://www.glasgowworld.com/news/how-you-can-find-snow-at-christmas-in-glasgow-9507049",
-      "summary": "<p>City centre site can guarantee the white stuff</p>",
-      "published": "2026-12-15T11:24:49+00:00",
-      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjg5ODlhMjZiLWRjMWEtNDk5OS1hODQ2LTI2NjY3MjU0ZDI0YjozNTJkYWYwMi03ODUzLTQ5ZTctYTljNi04Y2E4ZmNhOTM0MTc=.jpg?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1797335732.3737524,
-      "stage1_passed": true,
+      "id": "9507945",
+      "title": "Millie Mackintosh teams up with Domino's for Christmas dip selection box",
+      "link": "https://www.glasgowworld.com/read-this/dominos-christmas-dip-selection-box-millie-mackintosh-9507945",
+      "clean_link": "https://www.glasgowworld.com/read-this/dominos-christmas-dip-selection-box-millie-mackintosh-9507945",
+      "summary": "<p>Millie Mackintosh has teamed up with Domino's to launch a Christmas dip selection box, featuring Garlic and Herb, Mexicana Mayo and Katsu Curry dips, as research reveals 45 per cent of people plan to have at least one sauce with their meal this year.</p>",
+      "published": "2026-12-15T14:44:26+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/14/47/Dominos-partners-with-TV-star-Millie-Mackintosh-to-launch-the-limited-edition-CHICK-N-DIPmas-Tin.jpeg?width=1200&auto=webp&trim=0%2C10%2C0%2C0",
+      "first_seen_ts": 1797346533.5345328,
+      "stage1_passed": false,
       "scrape_attempts": 0,
-      "from_embedded_feed": false
+      "from_embedded_feed": false,
+      "embedded_fallback_text": "Millie Mackintosh has teamed up with Domino's to launch a Christmas dip selection box, featuring Garlic and Herb, Mexicana Mayo and Katsu Curry dips, as research reveals 45 per cent of people plan to have at least one sauce with their meal this year."
     },
     {
-      "id": "9506846",
-      "title": "Buying a folding e-bike? Measure the hall before you order",
-      "link": "https://www.glasgowworld.com/recommended/halfords-folding-electric-bike-hallway-carrera-crosscity-9506846",
-      "clean_link": "https://www.glasgowworld.com/recommended/halfords-folding-electric-bike-hallway-carrera-crosscity-9506846",
-      "summary": "<p>A removable battery and a tape measure can make all the difference for riders short on storage.</p>",
-      "published": "2026-12-15T13:10:10+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/10/27/Carrera-black-folding-bike-on-gray.png?width=1200&auto=webp&trim=0%2C144%2C0%2C117",
-      "first_seen_ts": 1797341131.5969052,
-      "stage1_passed": true,
+      "id": "9506907",
+      "title": "The Christmas orders that come in after you\u2019ve packed away the card reader",
+      "link": "https://www.glasgowworld.com/recommended/sumup-payment-links-small-shops-christmas-click-collect-9506907",
+      "clean_link": "https://www.glasgowworld.com/recommended/sumup-payment-links-small-shops-christmas-click-collect-9506907",
+      "summary": "<p>A payment link can help independent shops keep orders straight when customers reserve gifts by phone or message.</p>",
+      "published": "2026-12-15T14:40:15+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/10/20/10/18/imgi_142_Long_banner-Desktop.png?width=1200&auto=webp&trim=0%2C780%2C0%2C780",
+      "first_seen_ts": 1797346533.5345328,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
