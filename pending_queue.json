@@ -105,6 +105,32 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797304806670552",
+      "title": "First major redesign of Euro banknotes revealed",
+      "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o",
+      "summary": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
+      "published": "2026-12-15T02:21:05+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f52/live/5c6293a0-f812-11f1-8073-15395a926516.jpg",
+      "first_seen_ts": 1797305131.7934022,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797304806670551",
+      "title": "Guterres laments deepening conflict and division in farewell to United Nations",
+      "link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo",
+      "summary": "There is still no successor for the Secretary General, who leaves the role at the end of this month.",
+      "published": "2026-12-15T02:18:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6b8/live/be0c6660-f828-11f1-bbd8-0b4d8c18bdd2.jpg",
+      "first_seen_ts": 1797305131.7934022,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
