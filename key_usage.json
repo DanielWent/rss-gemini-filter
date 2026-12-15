@@ -201,6 +201,10 @@
       "gemini-3.8-flash": {
         "daily_requests": 1,
         "exhausted": false
+      },
+      "gemini-4-hydrogen": {
+        "daily_requests": 1,
+        "exhausted": false
       }
     },
     "522d41e96dd4fda8": {
