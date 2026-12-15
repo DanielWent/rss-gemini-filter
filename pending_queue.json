@@ -27,7 +27,47 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797364509761706",
+      "title": "Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive",
+      "link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjkgke6146yyo",
+      "summary": "The museum that houses the Italian Renaissance masterpiece will increase daily admissions while hiking ticket prices.",
+      "published": "2026-12-15T19:32:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bde/live/fe0f1160-f8b7-11f1-906a-7134ca70d12f.jpg",
+      "first_seen_ts": 1797364536.357297,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797363017762458",
+      "title": "Windsor Castle hosts silent disco as King seeks 'hand of friendship' for the lonely",
+      "link": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckregyn8eg7wo",
+      "summary": "King Charles says too many people will feel isolated and lonely at Christmas.",
+      "published": "2026-12-15T19:11:15+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81ca/live/e0bf52c0-f8b5-11f1-906a-7134ca70d12f.jpg",
+      "first_seen_ts": 1797364536.357297,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797363017762457",
+      "title": "Hockey and equestrian miss out on automatic 2032 Olympics spots",
+      "link": "https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/olympics/articles/cqgm30wx9gzno",
+      "summary": "Hockey, golf and all three equestrian events miss out on automatic inclusion for the 2032 Brisbane Olympics.",
+      "published": "2026-12-15T19:11:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d33/live/b5d804a0-f8b8-11f1-906a-7134ca70d12f.jpg",
+      "first_seen_ts": 1797364536.357297,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -54,6 +94,19 @@
       "published": "2026-12-15T19:01:28+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/16/51/Last-minute-Christmas-gifts-to-add-to-your-list-for-when-youve-completely-ran-out-of-ideas.png?width=1200&auto=webp&trim=0%2C8%2C0%2C0",
       "first_seen_ts": 1797362733.3400674,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "5474102",
+      "title": "Stacey Solomon\u2019s \u2018game changing\u2019 Shark VacMop is on sale on Amazon for lowest price of 2026",
+      "link": "https://www.glasgowworld.com/recommended/stacey-solomon-game-changing-shark-vacmop-on-sale-amazon-lowest-price-2026-9508540",
+      "clean_link": "https://www.glasgowworld.com/recommended/stacey-solomon-game-changing-shark-vacmop-on-sale-amazon-lowest-price-2026-9508540",
+      "summary": "<p>Stacey Solomon has praised this clever Shark cleaning gadget, and now shoppers have another reason to love it as it has dropped to its lowest Amazon price of 2026.  </p>",
+      "published": "2026-12-15T19:30:23+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/01/13/15/47/Stacey-Solomon-mop.jpeg?width=1200&auto=webp&trim=37%2C0%2C106%2C0",
+      "first_seen_ts": 1797364536.357297,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
