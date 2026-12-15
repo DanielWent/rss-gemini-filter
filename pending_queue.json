@@ -53,6 +53,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo#1",
+      "title": "Nurses and midwives warned off snooping patient records",
+      "link": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmewve2p7xydo",
+      "summary": "Accessing patient records inappropriately will be a formal breach of ethical code of conduct, warns UK regulator in major update.",
+      "published": "2026-12-15T11:00:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2651/live/ef7a3390-f863-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797333930.843645,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo#4",
+      "title": "US star Dionne Warwick, 86, announces retirement from performing",
+      "link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo",
+      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
+      "published": "2026-12-15T11:08:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86c8/live/53c85a10-f874-11f1-aaf2-df08abe20933.jpg",
+      "first_seen_ts": 1797333930.843645,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o#1",
       "title": "Dangerous AI incident could be weeks aways, warns PM",
       "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
@@ -66,34 +92,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797331610456607",
-      "title": "Man charged with murder over Mile End shooting",
-      "link": "https://www.bbc.co.uk/news/articles/cm62pywek7lzo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm62pywek7lzo",
-      "summary": "Tanhar Ahmed, 23, of Poulett Road, East Ham, is charged with the murder of Shahriyar Rahman, 23.",
-      "published": "2026-12-15T10:17:38+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea89/live/61a3e2d0-f4be-11f1-adce-d13ac0b54061.jpg",
-      "first_seen_ts": 1797332133.438893,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797331610456606",
-      "title": "Pressley resigns as Dundee manager",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no",
-      "summary": "Steven Pressley resigns as Dundee head coach with immediate effect, saying a \"different voice, fresh energy and a new perspective are required\".",
-      "published": "2026-12-15T10:14:09+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9570/live/73f7b5d0-f872-11f1-aaf2-df08abe20933.jpg",
-      "first_seen_ts": 1797332133.438893,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [
     {
       "id": "1797327016583497",
@@ -112,7 +111,21 @@
   ],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9506953",
+      "title": "Scottish Sports Awards: Josh Kerr, Erin Boothman and Dion McLean among 13 winners honoured at Glasgow ceremony",
+      "link": "https://www.glasgowworld.com/sport/scottish-sports-awards-josh-kerr-erin-boothman-dion-mclean-13-winners-honoured-glasgow-ceremony-9506953",
+      "clean_link": "https://www.glasgowworld.com/sport/scottish-sports-awards-josh-kerr-erin-boothman-dion-mclean-13-winners-honoured-glasgow-ceremony-9506953",
+      "summary": "<p>Commonwealth Games champions, rising stars and community heroes were celebrated at SportScotland\u2019s annual awards night </p>",
+      "published": "2026-12-15T11:06:21+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/11/53/Scottish-Sports-Awards-2026-winners-(1).jpeg?width=1200&auto=webp&trim=0%2C233%2C0%2C0",
+      "first_seen_ts": 1797333930.843645,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
