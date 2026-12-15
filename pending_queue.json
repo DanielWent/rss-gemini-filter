@@ -1,6 +1,32 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cm0rkl178540o#1",
+      "title": "Grooming gang victim 'prosecuted rather than protected', inquiry hears",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rkl178540o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm0rkl178540o",
+      "summary": "A grooming gang victim says she was \"raped more times than she can count\"",
+      "published": "2026-12-15T17:24:07+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f9a/live/2ff23460-0ccc-11f1-b5e2-dd58fc65f0f6.jpg",
+      "first_seen_ts": 1797357326.6309843,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo#8",
+      "title": "Root 'grateful' for grandfather's influence",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo",
+      "summary": "England captain Joe Root says he is \u201cincredibly grateful\u201d for the influence his grandfather Don had on his career, following his death earlier this week.",
+      "published": "2026-12-15T17:43:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5cd/live/298627f0-f8ab-11f1-94a5-a7bbb50a8a75.jpg",
+      "first_seen_ts": 1797357326.6309843,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go#4",
       "title": "Europe votes to develop independent astronaut programme",
       "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
