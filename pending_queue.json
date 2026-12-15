@@ -53,6 +53,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo#4",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
+      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "published": "2026-12-15T14:46:47+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797348334.0810363,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c6wy94d84533o#4",
       "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
       "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
@@ -66,7 +79,60 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797348018108816",
+      "title": "Glasgow park clean-up under way after international cycling event",
+      "link": "https://www.bbc.co.uk/news/articles/cwe85lmv3jm5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwe85lmv3jm5o",
+      "summary": "Muddy tyre tracks were left behind following the Glasgow round of the UCI Cyclo-cross World Cup on Sunday.",
+      "published": "2026-12-15T15:03:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57c/live/4bc3da00-f898-11f1-bf9a-b5a2f62eb40e.png",
+      "first_seen_ts": 1797348334.0810363,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797348018108815",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo",
+      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "published": "2026-12-15T14:46:47+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797348334.0810363,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797348018108814",
+      "title": "Katie Price's mother dies after terminal lung disease",
+      "link": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c8vg2xdxgvdvo",
+      "summary": "Amy Price dies after suffering with terminal lung disease.",
+      "published": "2026-12-15T14:43:57+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f91/live/18e84b30-f88d-11f1-8c6e-a14b8e065084.jpg",
+      "first_seen_ts": 1797348334.0810363,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797348018108813",
+      "title": "'He'd do a stellar job' - Glasgow coach backs Smith for Scotland role",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5wy4r09z238o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5wy4r09z238o",
+      "summary": "Franco Smith would do \"a stellar job\" if he was Gregor Townsend's successor as Scotland coach, says Glasgow assistant Nigel Carolan.",
+      "published": "2026-12-15T14:30:58+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b48/live/9da92e20-f892-11f1-8c6e-a14b8e065084.jpg",
+      "first_seen_ts": 1797348334.0810363,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -133,6 +199,19 @@
       "published": "2026-12-15T14:40:15+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/10/20/10/18/imgi_142_Long_banner-Desktop.png?width=1200&auto=webp&trim=0%2C780%2C0%2C780",
       "first_seen_ts": 1797346533.5345328,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9497749",
+      "title": "The beauty and wellness trends that took Britain by storm in 2026 \u2013 how many did you try?",
+      "link": "https://www.glasgowworld.com/recommended/beauty-wellness-trends-2026-boots-bestselling-beauty-products-korean-skincare-led-face-masks-fragrance-layering-review-9508126",
+      "clean_link": "https://www.glasgowworld.com/recommended/beauty-wellness-trends-2026-boots-bestselling-beauty-products-korean-skincare-led-face-masks-fragrance-layering-review-9508126",
+      "summary": "<p>From searches for Shark LED face masks soaring by 893% to body mist sales increasing by 181%, new data from Boots reveals the trends that fuelled our beauty and wellness obsessions in 2026.</p>",
+      "published": "2026-12-15T15:18:35+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/11/34/K-Beauty-Retail-Display-at-Boots.png?width=1200&auto=webp&trim=0%2C56%2C0%2C205",
+      "first_seen_ts": 1797348334.0810363,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
