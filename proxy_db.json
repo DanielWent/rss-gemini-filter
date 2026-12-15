@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1797354012590027",
+        "title": "Europe votes to develop independent astronaut programme",
+        "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go",
+        "description": "European ministers have voted to develop plans for a regional space programme without the help of Nasa and SpaceX.",
+        "dedup_excerpt": "- Published European ministers have voted to move forward with developing an independent space programme capable of sending astronauts into space. Authorisation was given to develop a concrete plan that could eventually enable the European Space Agency (ESA) to send its own astronauts to the lunar surface in its own rockets. On Tuesday, ministers said the aim is to give ESA \"autonomy\" - Europe cur",
+        "published": "2026-12-15T16:49:01+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9e/live/413b45f0-f8a2-11f1-bf9a-b5a2f62eb40e.jpg",
+        "substance_score": 8,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1797211213215150",
         "title": "What a \u00a3100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
         "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo",
@@ -905,15 +917,6 @@
         "description": "Researchers have detected signals from the smallest distances ever probed.",
         "published": "Tue, 03 Nov 2026 06:01:23 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eca0/live/1ab4cfb0-d2ef-11f1-b441-2b33b063138f.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "1793557536694344",
-        "title": "Almgren wins in New York on marathon debut",
-        "link": "https://www.bbc.co.uk/sport/athletics/articles/c6ly0871547eo?at_medium=RSS&at_campaign=rss",
-        "description": "Andreas Almgren continues his remarkable year by winning the New York Marathon on his debut over 26.2 miles.",
-        "published": "Sun, 01 Nov 2026 19:10:11 +0100",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f32/live/542da830-d61d-11f1-905f-4bb31135b4e2.jpg",
         "published_to_rss": true
       }
     ],
