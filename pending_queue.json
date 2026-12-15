@@ -38,9 +38,62 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo#1",
+      "title": "West Ham co-owner David Sullivan faces new sexual misconduct claims from 12 women",
+      "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo",
+      "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+      "published": "2026-12-15T22:00:03+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
+      "first_seen_ts": 1797373531.8592272,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o#4",
+      "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
+      "link": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o",
+      "summary": "The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.",
+      "published": "2026-12-15T22:01:19+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd6a/live/53e235c0-f897-11f1-bf9a-b5a2f62eb40e.jpg",
+      "first_seen_ts": 1797373531.8592272,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797372029813895",
+      "title": "Swansea City stronger after Matos departure - Gorringe",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o",
+      "summary": "Swansea City stronger after Matos departure says Gorringe",
+      "published": "2026-12-15T21:57:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3224/live/9db2b750-f8cf-11f1-9c22-6372077a69e0.jpg",
+      "first_seen_ts": 1797373531.8592272,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797372029813894",
+      "title": "Linfield and Reds reach BetMcLean Cup semi-finals",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwkgmjd37nmxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cwkgmjd37nmxo",
+      "summary": "Holders Linfield beat Ballymena United 1-0 to book their spot in the BetMcLean Cup semi-finals.",
+      "published": "2026-12-15T21:49:45+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9730/live/da24eb00-f8ce-11f1-9c22-6372077a69e0.jpg",
+      "first_seen_ts": 1797373531.8592272,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
