@@ -66,7 +66,34 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797293114603628",
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cr8682j969d2o",
+      "summary": "With Nvidia's CEO caught in a scandal, can rival chip makers take a bite from its market share?",
+      "published": "2026-12-15T00:03:13+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50c6/live/98019350-f4a4-11f1-9cf6-916ee17e48f6.jpg",
+      "first_seen_ts": 1797294326.4926088,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797293114603627",
+      "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o",
+      "summary": "Tottenham have been linked with signing a striker and calls from fans to bolster the forward line are increasing.",
+      "published": "2026-12-14T23:43:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6575/live/21831210-f80c-11f1-9dcf-49b55003954b.jpg",
+      "first_seen_ts": 1797294326.4926088,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
