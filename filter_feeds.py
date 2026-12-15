@@ -163,9 +163,14 @@ SPONSORED_PATTERN = re.compile(
 # =========================================================================
 READER_COMPLEXITY_PROFILE = """READER KNOWLEDGE, TOPIC SCOPE & COMPLEXITY CALIBRATION:
 Evaluate whether the article's subject matter and depth match this reader:
-- Astrophysics, space/plasma physics, core physics, undergraduate mathematics: Strong conceptual and quantitative fluency. Substantive conceptual/quantitative coverage is welcome, but REJECT narrow specialist research papers, niche sub-field formalisms (e.g. specialist condensed-matter/particle theory or lab instrumentation), or articles requiring active domain research background to follow.
-- Chemistry & physical/Earth/natural sciences: A-Level / technically literate depth. Welcome concrete astronomy, physics, Earth/climate science, geology, palaeontology, evolutionary/ecological natural history, and substantive chemistry. REJECT pop-science trivia and human-interest fluff disguised as science—including pop-psychology/neuroscience of everyday habits (e.g. "what happens in your brain when you budget"), interactive brain-anatomy promos, household hygiene/germ-spread trivia (e.g. bathroom viruses), quirky lifestyle/insect/diet studies (e.g. beer/bed attracting mosquitoes), and pop-linguistics or digital-etiquette essays (e.g. emoticons/emojis).
-- History, archaeology, philosophy of science: Educated layperson depth. Rigorous, concrete narrative and conceptual explanation are welcome; REJECT dense academic historiography or specialist technical reports.
+- Astrophysics, space/plasma physics, core physics, undergraduate mathematics: Strong conceptual and quantitative fluency. Substantive conceptual/quantitative coverage (e.g. solar wind, cosmology, exoplanets, major physics reviews) is welcome, but REJECT narrow specialist research papers, niche sub-field formalisms (e.g. specialist condensed-matter/particle theory or lab instrumentation), or articles requiring active domain research background to follow.
+- Physical & Earth sciences (A-Level / technically literate depth): Welcome planetary-scale geology, tectonics, major Earth/climate systems (e.g. El Niño, global temperature records, ice sheets), and physical/materials chemistry.
+- STRICT SCIENCE EXCLUSIONS (REJECT ALL OF THESE):
+  1. Biomedical, human biology, physiological, nutritional, weight-loss/dieting (e.g. yo-yo dieting, GLP-1s, metabolism), neuroscience/brain-mapping, virology, or cellular/molecular biology studies—even when framed "at the molecular level".
+  2. Narrow single-study ecology, wildlife behaviour, or insect/marine-food-web curiosities (e.g. offshore wind turbine hum affecting plankton, mosquitoes attracted to beer/beds, household germ spread).
+  3. Routine taxonomic or fossil announcements naming newly discovered extinct species (e.g. "two new species of crocodilians/dinosaurs discovered in [location]").
+  4. Pop-psychology, self-help habits (e.g. brain and budgeting), and pop-linguistics/digital-etiquette essays (e.g. emoticons/emojis).
+- History, archaeology, philosophy of science: Educated layperson depth. Rigorous, concrete narrative and conceptual explanation of human history, major archaeological discoveries, and philosophy of science are welcome; REJECT dense academic historiography or specialist technical reports.
 - AI, Home Assistant, smart home, wearables, EVs: Practical capability, user-facing features, real-world integration workflows, and clear conceptual explanations are welcome; REJECT low-level programming syntax tutorials, ML architecture mathematics, or developer-only API/SDK internals.
 - Education, schools & sponsored content: The reader has NO personal interest in education (strictly their day job) and NEVER wants sponsored/advertorial posts or lifestyle/shopping/market guides. REJECT general education/schools/exams articles and any sponsored, promotional, or lifestyle roundup content.
 """
@@ -177,7 +182,7 @@ USER'S BROAD INTERESTS:
 
 INSTRUCTIONS FOR STAGE 1 TITLE + URL TRIAGE:
 1. You only see the Source, Title, and URL Path. Do NOT guess missing details.
-2. REJECT (`matches_broad_interest: false`) ONLY if the title and URL path are unmistakably outside scope (e.g. competitive team sports/football, celebrity gossip, TV/entertainment, shopping/market guides, sponsored/advertorial posts, routine party politics, education/schools/exams, generic diet/lifestyle/hygiene advice, pop-psychology/self-help, or wildlife nuisance stories).
+2. REJECT (`matches_broad_interest: false`) ONLY if the title and URL path are unmistakably outside scope (e.g. competitive team sports/football, celebrity gossip, TV/entertainment, shopping/market guides, sponsored/advertorial posts, routine party politics, education/schools/exams, dieting/nutrition/biomedical/brain/hygiene studies, routine new-fossil-species announcements, pop-psychology/self-help, or wildlife/insect curiosities).
 3. PASS (`matches_broad_interest: true`) if the title/URL matches a broad interest, bridges multiple interests (e.g. AI + wearables/Strava/Garmin, AI + smart home/Home Assistant/Google Home), OR is genuinely ambiguous/vaguely worded so full text should be inspected in Stage 2.
 4. Set `article_index` to the exact integer from `--- Article N ---`, write your brief justification FIRST in `reason`, then set `matches_broad_interest`.
 
@@ -197,23 +202,23 @@ Evaluate each article independently by completing the fields in this exact order
    Exact integer matching `--- Article N ---`.
 
 2. exclusion_reason & triggers_exclusion:
-   Be strictly objective. Check whether the article triggers ANY "REJECT" rule (within a specific category OR within MACRO-EXCLUSIONS), or falls into any excluded category above (sponsored/advertorial/lifestyle guides, education/schools/exams, or pop-science/everyday-habit/psychology/hygiene/linguistics trivia). Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
+   Be strictly objective. Check whether the article triggers ANY "REJECT" rule (within a specific category OR within MACRO-EXCLUSIONS), or falls into any excluded category above (sponsored/advertorial/lifestyle guides, education/schools/exams, biomedical/dieting/neuroscience/molecular-biology studies, narrow single-study ecology/wildlife curiosities, routine new-fossil-species announcements, or pop-psychology/linguistics trivia). Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
 
 3. match_reason & primary_subject_match:
    Check whether the CORE SUBJECT of the article satisfies at least ONE explicit "INCLUDE" rule.
    - CROSS-INTEREST OVERLAPS: Explicitly value articles bridging multiple user interests—such as AI tools connecting LLMs to Strava, Garmin, or biometric data, smart home AI integrations (Home Assistant, Google Home, Matter), or substantive functional updates in those ecosystems.
-   - FEATURES & EXPLAINERS: Well-researched feature articles and accessible scientific/historical explainers within an included domain qualify even without a breaking news peg, provided the underlying subject is genuinely within the reader's core domains (NOT pop-psychology, personal habits, hygiene trivia, or quirky lifestyle studies).
+   - FEATURES & EXPLAINERS: Well-researched feature articles and accessible scientific/historical explainers within an included domain qualify even without a breaking news peg, provided the underlying subject is genuinely within the reader's core domains (physics, astronomy/space, planetary-scale Earth/climate/geology, human history/archaeology, philosophy of science, AI/smart-home/wearables/EVs).
    Write your reasoning FIRST in `match_reason` (quoting the exact INCLUDE category and rule matched, or "None"), then set `primary_subject_match` (true/false).
 
 4. complexity_reason & appropriate_complexity:
    Check the article against READER KNOWLEDGE, TOPIC SCOPE & COMPLEXITY CALIBRATION above. Reject articles that are either too specialist/academic/developer-heavy for the reader's stated level in that topic, or trivial pop-sci/lifestyle fluff. Write your reasoning FIRST in `complexity_reason`, then set `appropriate_complexity` (true/false).
 
 5. substance_reason & substance_score (1 to 10):
-   Write your reasoning FIRST in `substance_reason`, then assign `substance_score` (integer 1 to 10) based on editorial rigour, concrete real-world impact, or clear conceptual synthesis at the appropriate complexity level. Do NOT award 6+ merely because an article is a longform magazine essay or cites a scientific study; if the topic is everyday-habit neuroscience, quirky lifestyle/health findings, household trivia, or a local lifestyle guide, score it 2-4:
-   - 1-3: Clickbait, sponsored/advertorial content, lifestyle/market guides, trivial novelty/gamified apps, affiliate deals, quizzes, listicles, routine local crime/roadworks, or pop-sci/everyday-habit trivia lacking significant scientific, policy, or practical weight.
-   - 4-5: Brief news blurb, minor routine update, surface-level summary, or well-written magazine essay on a minor/quirky curiosity.
-   - 6-7: Solid, well-reported article with concrete facts, practical user value, clear conceptual explanation in a core domain, or a direct disruption/amenity in the user's immediate home neighbourhood.
-   - 8-10: High-impact real-world development, major user-facing product/model milestone, official legislative/regulatory action, major city/council policy & infrastructure shift, or an exceptional accessible feature/explainer in a core interest area.
+   Write your reasoning FIRST in `substance_reason`, then assign `substance_score` (integer 1 to 10) based on the SIGNIFICANCE and real-world or intellectual weight of the underlying subject—NOT how well-written, detailed, or long a magazine essay is. A well-written essay explaining a minor niche study (such as dieting biology, turbine hum on plankton, or a new fossil crocodile species) must score 3-5, NEVER 6+:
+   - 1-3: Clickbait, sponsored/advertorial content, lifestyle/market guides, trivial novelty/gamified apps, affiliate deals, quizzes, listicles, routine local crime/roadworks, or pop-sci/everyday-habit trivia.
+   - 4-5: Brief news blurb, minor routine update, surface-level summary, or well-written magazine essay on a narrow/minor biological, ecological, or taxonomic study.
+   - 6-7: Solid, significant report with concrete facts, practical user value, major conceptual insight in a core domain, or a direct disruption/amenity in the user's immediate home neighbourhood.
+   - 8-10: High-impact real-world development, major user-facing product/model milestone, official legislative/regulatory action, major city/council policy & infrastructure shift, or an exceptional big-picture feature/discovery in a core interest area.
 
 Return exactly {batch_len} evaluations, one for every article_index from 1 to {batch_len}.
 """
@@ -233,7 +238,7 @@ Complete the fields for each article in this exact order:
    Exact integer matching `--- Article N ---`.
 
 2. exclusion_reason & triggers_exclusion:
-   Be strictly objective. Check whether the article triggers ANY "REJECT" rule (within a specific category OR within MACRO-EXCLUSIONS), or falls into any excluded category above (sponsored/advertorial/lifestyle guides, education/schools/exams, or pop-science/everyday-habit/psychology/hygiene/linguistics trivia). Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
+   Be strictly objective. Check whether the article triggers ANY "REJECT" rule (within a specific category OR within MACRO-EXCLUSIONS), or falls into any excluded category above (sponsored/advertorial/lifestyle guides, education/schools/exams, biomedical/dieting/neuroscience/molecular-biology studies, narrow single-study ecology/wildlife curiosities, routine new-fossil-species announcements, or pop-psychology/linguistics trivia). Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
 
 3. match_reason & primary_subject_match:
    Check whether the underlying event or core subject satisfies at least ONE explicit "INCLUDE" rule, including cross-interest overlaps (e.g. AI integrations for smart home automation or fitness/wearable apps) and substantive accessible features in included topics. Write your reasoning FIRST in `match_reason` (quoting the exact INCLUDE category and rule matched, or "None"), then set `primary_subject_match` (true/false).
@@ -242,9 +247,9 @@ Complete the fields for each article in this exact order:
    Check the article against READER KNOWLEDGE, TOPIC SCOPE & COMPLEXITY CALIBRATION above. Reject pieces that are impenetrable specialist/developer jargon, trivial pop-sci/lifestyle fluff, or shallow summaries without real explanation. Write your reasoning FIRST in `complexity_reason`, then set `appropriate_complexity` (true/false).
 
 5. substance_reason & substance_score (1 to 10):
-   Write your reasoning FIRST in `substance_reason`, then assign `substance_score` (integer 1 to 10) based on editorial rigour, confirmed real-world impact, or clear conceptual synthesis (NOT raw technical density or essay word count):
+   Write your reasoning FIRST in `substance_reason`, then assign `substance_score` (integer 1 to 10) based on the SIGNIFICANCE and real-world or intellectual weight of the underlying subject (NOT raw technical density or essay word count):
    - 1-3: Anecdotal fearmongering, individual warnings/opinions without official action, clickbait, sponsored content, listicles, or trivial consumer/lifestyle fluff.
-   - 4-5: Thin news summary, routine coverage, or minor quirky study with minimal concrete impact.
+   - 4-5: Thin news summary, routine coverage, or narrow/minor biological, ecological, or taxonomic study with minimal broad impact.
    - 6-7: Substantive report on a confirmed event, major scientific finding in a core domain, official warning, or strong accessible feature.
    - 8-10: Major official policy/legislative decision, significant user-facing technological breakthrough, major scientific/archaeological discovery, or high-impact regional event.
 
