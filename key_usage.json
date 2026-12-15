@@ -13,6 +13,10 @@
       "gemini-3.8-flash": {
         "daily_requests": 2,
         "exhausted": false
+      },
+      "gemini-3.7-flash": {
+        "daily_requests": 1,
+        "exhausted": false
       }
     },
     "7c9375937803a7a0": {
