@@ -27,6 +27,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no#8",
+      "title": "Pressley resigns as Dundee boss",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/ckp80gqn592no",
+      "summary": "Steven Pressley has resigned as Dundee head coach with immediate effect, saying a \"different voice, fresh energy and a new perspective are required\".",
+      "published": "2026-12-15T10:14:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb7a/live/5c0f70d0-6139-11ee-ac8c-9d18dbc280ea.png",
+      "first_seen_ts": 1797330329.5269089,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o#1",
       "title": "Dangerous AI incident could be weeks aways, warns PM",
       "link": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
@@ -40,60 +53,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797324011292148",
-      "title": "Car finance compensation scheme abandoned after watchdog errors",
-      "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo",
-      "summary": "Drivers will now have to go to individual lenders to get compensation instead of a central scheme.",
-      "published": "2026-12-15T08:29:32+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b070/live/56dc8470-f85f-11f1-9530-a1ac7bb3bb16.jpg",
-      "first_seen_ts": 1797324931.212257,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797324011292147",
-      "title": "Ex-England batter Trott appointed Bangladesh coach",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o",
-      "summary": "Bangladesh name former England batter Jonathan Trott, who left his role with England Lions after three months, as their head coach.",
-      "published": "2026-12-15T08:15:45+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9490/live/868a3440-f85c-11f1-8532-635291c868b6.jpg",
-      "first_seen_ts": 1797324931.212257,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797324011292145",
-      "title": "Hope and anguish as Indian miners remain trapped since Sunday",
-      "link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o",
-      "summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday.",
-      "published": "2026-12-15T07:53:41+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aae0/live/4a1478c0-f84a-11f1-bc22-8190f261aead.jpg",
-      "first_seen_ts": 1797324931.212257,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797328510859130",
-      "title": "Players claim \u00a3182m in lost earnings from LIV Golf",
-      "link": "https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/golf/articles/ckvg26d6eplgo",
-      "summary": "A host of golfers, including Bryson DeChambeau and Dustin Johnson, as well as a number of companies, are claiming lost earnings of about $345m (\u00a3269m) as part of LIV Golf's bankruptcy proceedings.",
-      "published": "2026-12-15T09:35:31+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f84a/live/cb973f50-f85d-11f1-8532-635291c868b6.jpg",
-      "first_seen_ts": 1797328527.0934365,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [
     {
       "id": "1797327016583497",
