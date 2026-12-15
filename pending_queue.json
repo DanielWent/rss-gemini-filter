@@ -12,6 +12,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cje396zeqydeo#2",
+      "title": "Beijing to Balmoral: Is Britain entering a new era with China?",
+      "link": "https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cje396zeqydeo",
+      "summary": "Burnham's first meeting with Xi seemed to signal that Britain is ready for a more predictable relationship with Beijing, writes the BBC's Laura Bicker.",
+      "published": "2026-12-15T06:10:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f480/live/84dd0c60-f84f-11f1-ae46-4134ff9a5fd1.jpg",
+      "first_seen_ts": 1797315933.2429125,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -37,6 +50,19 @@
       "published": "2026-12-15T04:05:57+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/917f/live/339ca9a0-f83b-11f1-aa6e-fb4b04ba0b85.jpg",
       "first_seen_ts": 1797310530.6777837,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797315022864763",
+      "title": "Burnham and Johnson in row over UK's position on Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cky86z8jyp3zo",
+      "summary": "A two-word phrase is at the heart of the back and forth between the UK's current and former prime minister, writes BBC political editor Chris Mason.",
+      "published": "2026-12-15T05:50:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c69/live/c2cbc660-f82c-11f1-bbd8-0b4d8c18bdd2.jpg",
+      "first_seen_ts": 1797315933.2429125,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
