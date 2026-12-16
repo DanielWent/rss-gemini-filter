@@ -14,7 +14,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797390009470182",
+      "title": "Trump closes G20 summit by defending relationship with Putin",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po",
+      "summary": "The two-day summit exposed differences between the US and its allies over a host of issues. The G20 will now head to the UK to host next year's gathering.",
+      "published": "2026-12-16T02:34:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
+      "first_seen_ts": 1797391538.2972167,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
