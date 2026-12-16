@@ -64,6 +64,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqvg200n0877o#5",
+      "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqvg200n0877o",
+      "summary": "Only a handful are reported by opposition media to have so far been released, including some political prisoners.",
+      "published": "2026-12-16T17:45:34+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc7a/live/1b9e84f0-f966-11f1-aa4a-73337801dd7a.jpg",
+      "first_seen_ts": 1797447336.4413002,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo#9",
+      "title": "Welsh teams 'not a serious option' to join Prem",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo",
+      "summary": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+      "published": "2026-12-16T18:28:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f1d/live/795e8210-f976-11f1-be5f-ddde268a644a.jpg",
+      "first_seen_ts": 1797447336.4413002,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -76,6 +102,32 @@
       "published": "2026-12-16T17:06:55+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3d2/live/893980a0-f96b-11f1-bfa6-13e94cc62d08.jpg",
       "first_seen_ts": 1797445556.5368776,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797447013952441",
+      "title": "Welsh teams 'not a serious option' to join Prem",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo",
+      "summary": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
+      "published": "2026-12-16T18:28:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f1d/live/795e8210-f976-11f1-be5f-ddde268a644a.jpg",
+      "first_seen_ts": 1797447336.4413002,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797447013952437",
+      "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko",
+      "summary": "Former Senegal boss Pape Thiaw says a sense of \"injustice\" and safety concerns for his players were the reasons he called his side off the pitch in the Afcon 2025 final.",
+      "published": "2026-12-16T17:57:44+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f94/live/e10b63c0-f961-11f1-9ec6-e95abe20823b.jpg",
+      "first_seen_ts": 1797447336.4413002,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
@@ -107,6 +159,19 @@
       "published": "2026-12-16T17:35:18+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/22/cs-98f07dc7-de97-4fc2-a3d3-fd60879ed458.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1797445556.5368776,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9509716",
+      "title": "Halfords cuts \u00a342 off Carrera children\u2019s bike in Christmas sale (aff)",
+      "link": "https://www.glasgowworld.com/recommended/halfords-christmas-bike-sale-carrera-cosmos-apollo-9509741",
+      "clean_link": "https://www.glasgowworld.com/recommended/halfords-christmas-bike-sale-carrera-cosmos-apollo-9509741",
+      "summary": "<p>A purple Carrera Cosmos is down to \u00a3168 and a junior Apollo hybrid costs \u00a3139 in the retailer's festive sale.</p>",
+      "published": "2026-12-16T18:44:46+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/04/5/43/halfords-family-cycling-park-red-jacket-1920x1080.jpeg?width=1200&auto=webp&trim=0%2C219%2C0%2C81",
+      "first_seen_ts": 1797447336.4413002,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
