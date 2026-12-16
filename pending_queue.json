@@ -38,6 +38,58 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm62pyx06pg1o#5",
+      "title": "'Tragic' deaths took place at NHS Grampian despite warnings, MSPs told",
+      "link": "https://www.bbc.co.uk/news/articles/cm62pyx06pg1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm62pyx06pg1o",
+      "summary": "A senior surgeon says it was common knowledge that a unit at the Aberdeen Royal Infirmary was dysfunctional.",
+      "published": "2026-12-16T13:11:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a350/live/8b7f3770-f956-11f1-b36e-f5b06db2f034.png",
+      "first_seen_ts": 1797429329.461295,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o#5",
+      "title": "Meta launches changes for teens in US following $18bn settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o",
+      "summary": "Teens will be told to take screen breaks and parents will be able to partly control their feeds.",
+      "published": "2026-12-16T13:31:55+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7163/live/d0531dd0-f91a-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797429329.461295,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo#9",
+      "title": "Man City will still qualify for Europe if they win EFL Cup",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6lyw05nr03eo",
+      "summary": "Manchester City will qualify for Europe if they win the EFL Cup - even though they have been found guilty of breaching financial rules.",
+      "published": "2026-12-16T13:25:47+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc19/live/c8b98c30-f94c-11f1-91f0-89536d3253f4.jpg",
+      "first_seen_ts": 1797429329.461295,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/darts/articles/ckgdp8722pjo#9",
+      "title": "Cult hero Munyua aiming high on Ally Pally return",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/ckgdp8722pjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/ckgdp8722pjo",
+      "summary": "Kenyan vet David Munyua returns to the PDC World Championship on Wednesday after earning cult status on his debut 12 months ago.",
+      "published": "2026-12-16T13:40:12+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ffd/live/bc01d610-dd04-11f0-a22a-056be4e9e2e8.jpg",
+      "first_seen_ts": 1797429329.461295,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [],
@@ -80,6 +132,19 @@
       "published": "2026-12-16T13:07:55+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/16/12/20/PinPep_CeXRetroGames_JH_037.jpg?width=1200&auto=webp&trim=33%2C0%2C322%2C541",
       "first_seen_ts": 1797427534.740654,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9510453",
+      "title": "Two further men found guilty of Scottish Cup disorder in Glasgow",
+      "link": "https://www.glasgowworld.com/news/two-further-men-found-guilty-of-scottish-cup-disorder-in-glasgow-9510453",
+      "clean_link": "https://www.glasgowworld.com/news/two-further-men-found-guilty-of-scottish-cup-disorder-in-glasgow-9510453",
+      "summary": "<p>Two men have been found guilty of disorder in the aftermath of the Scottish Cup Quarter Final between Rangers and Celtic at Ibrox in March</p>",
+      "published": "2026-12-16T13:47:44+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/08/21/8/28/PA-83784053.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
+      "first_seen_ts": 1797429329.461295,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
