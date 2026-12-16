@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1797456030559717",
+        "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+        "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
+        "description": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+        "dedup_excerpt": "- Published Google will pay a record $1bn (\u00a3784m) to the US Federal Trade Commission (FTC) to settle a case alleging it forced children to use its artificial intelligence tools without parental consent. The penalty is the largest ever imposed by the FTC under the Children's Online Privacy Protection Act (COPPA), enacted in 1998. The previous record settlement came last summer against TikTok. Googl",
+        "published": "2026-12-16T21:15:58+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
+        "substance_score": 8,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1797433542113699",
         "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
         "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o",
@@ -911,15 +923,6 @@
         "description": "The former European champion and two-time Olympic runner had been diagnosed with stage four bowel cancer.",
         "published": "Tue, 03 Nov 2026 18:07:28 +0100",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0120/live/ab031c10-d796-11f1-801d-cf196dc7232c.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "1793688617504104",
-        "title": "AI data centres could undermine UK's emissions goals",
-        "link": "https://www.bbc.co.uk/news/articles/cqvgrvx6ekl2o?at_medium=RSS&at_campaign=rss",
-        "description": "Four planned \"hyperscale\" data centres consider using gas-fired power for their electricity needs.",
-        "published": "Tue, 03 Nov 2026 07:27:17 +0100",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d46/live/2f770bd0-d6bd-11f1-aacc-5b5f23abff4b.jpg",
         "published_to_rss": true
       }
     ],
