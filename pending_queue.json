@@ -1,10 +1,64 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6j9mkke711no#1",
+      "title": "Two UN peacekeepers killed by Israeli artillery fire in southern Syria, Guterres says",
+      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire \u201cinadvertently\u201d hit a UN facility.",
+      "published": "2026-12-16T16:46:13+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17a6/live/ed326f20-f963-11f1-86f1-6bc2a33d8627.jpg",
+      "first_seen_ts": 1797441931.0728939,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o#5",
+      "title": "Former MP guilty of sexually assaulting staff member",
+      "link": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw4gn1nlz717o",
+      "summary": "Conor McGinn, 42, kissed and groped the woman at the Arts Theatre Club in Soho, London in 2022.",
+      "published": "2026-12-16T17:16:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f64/live/1dca0f20-f974-11f1-be5f-ddde268a644a.jpg",
+      "first_seen_ts": 1797441931.0728939,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo#9",
+      "title": "Shock exit for Rock but Doets survives double trouble",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/cw23jdx5r7npo",
+      "summary": "Josh Rock suffers shock exit in the first round of the World Darts Championship as Kevin Doets survives some big trouble on his doubles to go through.",
+      "published": "2026-12-16T17:06:55+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b3d2/live/893980a0-f96b-11f1-bfa6-13e94cc62d08.jpg",
+      "first_seen_ts": 1797441931.0728939,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9511309",
+      "title": "Police Scotland release images of man, 40, after OVO Hydro boxing event incident",
+      "link": "https://www.glasgowworld.com/news/police-scotland-release-images-man-40-help-ovo-hydro-boxing-event-incident-9511309",
+      "clean_link": "https://www.glasgowworld.com/news/police-scotland-release-images-man-40-help-ovo-hydro-boxing-event-incident-9511309",
+      "summary": "<p>Police Scotland are urging the man in the images to come forward</p>",
+      "published": "2026-12-16T17:17:53+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/16/17/15/Untitled-design-2026-12-16T171640-364.png?width=1200&auto=webp&trim=0%2C61%2C0%2C19",
+      "first_seen_ts": 1797441931.0728939,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [
     {
