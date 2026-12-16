@@ -12,36 +12,22 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1797376507811735",
-      "title": "Hydro power plan at former coal mine seeks three-year extension",
-      "link": "https://www.bbc.co.uk/news/articles/c91436j8jj4zo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c91436j8jj4zo",
-      "summary": "The plans at Glenmuckloch were first approved 10 years ago - but work has yet to start on site.",
-      "published": "2026-12-15T22:52:32+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecb2/live/5ff7d8d0-f895-11f1-bf9a-b5a2f62eb40e.jpg",
-      "first_seen_ts": 1797377127.1795578,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
     },
     {
-      "id": "1797378014401698",
-      "title": "Cherki's perfect response serves as reminder of magical talent",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo",
-      "summary": "Rayan Cherki has warmed the bench instead of gracing the pitch recently, but the mercurial Frenchman showcased his talent as holders Manchester City swept Bradford City aside to reach the Carabao Cup semi-finals.",
-      "published": "2026-12-15T23:20:06+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3add/live/243f5cc0-f8d9-11f1-8709-8773894d26e4.jpg",
-      "first_seen_ts": 1797378927.2645571,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo#1",
+      "title": "US immigration agent charged with murder over Alex Pretti shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo",
+      "summary": "Border Patrol agent Jesus Ochoa faces two counts of murder over the killing of  Pretti, a US citizen, whose death sparked nationwide protests.",
+      "published": "2026-12-16T00:07:01+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
+      "first_seen_ts": 1797380735.5987577,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
