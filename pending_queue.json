@@ -1,5 +1,19 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo#5",
+      "title": "Landlords who fail to fix properties face fast-track seizure",
+      "link": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo",
+      "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
+      "published": "2026-12-16T11:53:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd00/live/32b9c500-f93e-11f1-a1cb-233952900ca7.jpg",
+      "first_seen_ts": 1797425742.2097394,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1797423032955797",
@@ -13,12 +27,51 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797424509798425",
+      "title": "'Tragic' deaths took place at NHS Grampian despite warnings, MSPs told",
+      "link": "https://www.bbc.co.uk/news/articles/cm62pyx06pg1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm62pyx06pg1o",
+      "summary": "A senior surgeon says it was common knowledge that a unit at the Aberdeen Royal Infirmary was dysfunctional.",
+      "published": "2026-12-16T12:28:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b82/live/32622060-f944-11f1-91f0-89536d3253f4.png",
+      "first_seen_ts": 1797425742.2097394,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797424509798422",
+      "title": "Landlords who fail to fix properties face fast-track seizure",
+      "link": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6m2ldj30rmwo",
+      "summary": "Fast-track compulsory purchase orders will form part of Andy Burnham's 10-year plan, due to be published on Thursday.",
+      "published": "2026-12-16T11:53:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd00/live/32b9c500-f93e-11f1-a1cb-233952900ca7.jpg",
+      "first_seen_ts": 1797425742.2097394,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
   "glasgow_world": [
+    {
+      "id": "9510197",
+      "title": "URBAN REVIVO unveils 2027 Chinese New Year collection",
+      "link": "https://www.glasgowworld.com/must-read/urban-revivo-unveils-2027-chinese-new-year-collection-9510197",
+      "clean_link": "https://www.glasgowworld.com/must-read/urban-revivo-unveils-2027-chinese-new-year-collection-9510197",
+      "summary": "<p>The new collection draws on New Chinese Style and offers a fresh interpretation of Chinese fashion for a global audience.  </p>",
+      "published": "2026-12-16T12:47:45+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/16/12/58/The-collection-features-frog-closures-geometric-patterns-and-intricate-layered-embroidery.png?width=1200&auto=webp&trim=0%2C41%2C0%2C20",
+      "first_seen_ts": 1797425742.2097394,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
     {
       "id": "9509574",
       "title": "HKSTP and HKTDC to lead a record 66 local tech companies to CES 2027",
