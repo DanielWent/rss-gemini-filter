@@ -933,6 +933,18 @@
     "description": "AI Filtered Google Blog Updates.",
     "articles": [
       {
+        "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+        "description": "a text card reading \"Gemini Live 1 & Gemini Live Duplex 1\"",
+        "dedup_excerpt": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1 Today, we\u2019re introducing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation. Both models share an upgraded foundation from our Gemini 4 Live model \u2014 with warmer, more natural, expressive voices and real-time video and screen understanding. They also",
+        "published": "2026-12-16T20:00:00+00:00",
+        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp",
+        "substance_score": 9,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
         "title": "Meet the new Gemini agent, built to stay steps ahead",
         "link": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent",

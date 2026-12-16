@@ -27,6 +27,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797451514806518",
+      "title": "Vrancken demands 'top level' as Hearts enter defining four days",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cq772p22dlkgo",
+      "summary": "Wouter Vrancken is calling on his in-form Hearts team to deliver their best performance of the season in their must-win Conference League decider against Pafos as they enter a potentially season-defining four-day spell.",
+      "published": "2026-12-16T19:54:15+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5448/live/036cbe10-f989-11f1-8ec8-a5714a53bc30.jpg",
+      "first_seen_ts": 1797452730.941829,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
@@ -87,21 +100,7 @@
     }
   ],
   "runabc_scotland": [],
-  "google": [
-    {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "clean_link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "summary": "Gemini Titanium logo on a metallic blue background",
-      "published": "2026-12-16T16:00:00+00:00",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp",
-      "first_seen_ts": 1797440132.506905,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "google": [],
   "google_sports": [],
   "dcrainmaker": [],
   "the5krunner": []
