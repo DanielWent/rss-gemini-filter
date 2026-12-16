@@ -12,9 +12,62 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo#1",
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing",
+      "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo",
+      "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+      "published": "2026-12-16T22:33:13+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+      "first_seen_ts": 1797465334.248721,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6n833l3735go#3",
+      "title": "'Two-tier BBC tax' and 'Burnham's Big Call'",
+      "link": "https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6n833l3735go",
+      "summary": "Details of the BBC's funding plans fill the front pages of Thursday's papers.",
+      "published": "2026-12-16T23:23:52+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6717/live/a21bce00-f9a4-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1797465334.248721,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797465011291027",
+      "title": "'Two-tier BBC tax' and 'Burnham's Big Call'",
+      "link": "https://www.bbc.co.uk/news/articles/c6n833l3735go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6n833l3735go",
+      "summary": "Details of the BBC's funding plans fill the front pages of Thursday's papers.",
+      "published": "2026-12-16T23:23:52+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6717/live/a21bce00-f9a4-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1797465334.248721,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797463517260845",
+      "title": "'Am I going to die?' boy, 9, asks mum after leukaemia diagnosis",
+      "link": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c69w9zgpkq18o",
+      "summary": "Ifan Williams came home from school with bruises before his leukaemia diagnosis.",
+      "published": "2026-12-16T23:02:07+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fd6/live/68bcaff0-f8a3-11f1-bf9a-b5a2f62eb40e.jpg",
+      "first_seen_ts": 1797465334.248721,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
