@@ -1,5 +1,19 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo#4",
+      "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+      "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo",
+      "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+      "published": "2026-12-16T10:05:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c3c/live/eae80360-f936-11f1-a6e4-e9bb739c70df.jpg",
+      "first_seen_ts": 1797416731.919244,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
@@ -14,6 +28,19 @@
       "published": "2026-12-16T09:37:11+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/16/9/37/The-average-person-spending-73-extra-on-last-minute-presents.jpeg?width=1200&auto=webp&trim=0%2C6%2C6%2C0",
       "first_seen_ts": 1797414933.407507,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9509389",
+      "title": "One in four who pour spirits by eye admit serving more than intended",
+      "link": "https://www.glasgowworld.com/read-this/one-in-four-who-pour-spirits-by-eye-admit-serving-more-than-intended-9509389",
+      "clean_link": "https://www.glasgowworld.com/read-this/one-in-four-who-pour-spirits-by-eye-admit-serving-more-than-intended-9509389",
+      "summary": "<p>New research reveals 27% of Christmas hosts who serve spirits are more likely to pour larger measures during the festive season.  </p>",
+      "published": "2026-12-16T10:12:47+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/16/10/23/Stock-Spirits-Group-launches-Know-Your-Measure.jpeg?width=1200&auto=webp&trim=0%2C13%2C9%2C0",
+      "first_seen_ts": 1797416731.919244,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
