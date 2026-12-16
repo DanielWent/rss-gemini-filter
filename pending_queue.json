@@ -1,6 +1,58 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cm3wg289d97yo#2",
+      "title": "Should women have their own court?",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg289d97yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm3wg289d97yo",
+      "summary": "Every Thursday afternoon in Bristol a court sits with a female judge, a female defendant and female counsel.",
+      "published": "2026-12-16T06:24:35+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41e3/live/e65307e0-f315-11f1-88b9-059a8c8889e3.jpg",
+      "first_seen_ts": 1797407728.294317,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/weather/articles/cm5y1nxvxdzno#4",
+      "title": "Single-digit temperatures to return as wind and rain sweep across UK",
+      "link": "https://www.bbc.co.uk/weather/articles/cm5y1nxvxdzno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/cm5y1nxvxdzno",
+      "summary": "Warm air has lifted temperatures to 15C in parts of the UK but slightly chillier conditions are on the way, along with spells of wind and rain.",
+      "published": "2026-12-16T07:18:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea3a/live/82954a00-f875-11f1-8602-43a0ec90194e.jpg",
+      "first_seen_ts": 1797407728.294317,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo#8",
+      "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo",
+      "summary": "Almost a year after being sacked by Manchester United, BBC Sport looks at the challenge Ruben Amorim faces reviving the fortunes of AC Milan.",
+      "published": "2026-12-16T07:28:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4cba/live/3c0303c0-f79e-11f1-b770-bfef53247cca.png",
+      "first_seen_ts": 1797407728.294317,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro#8",
+      "title": "'I suffered a lot' - Khelif wins on boxing return",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro",
+      "summary": "Imane Khelif says she is \"only looking at the positive\" after winning her first professional bout since claiming Olympic gold in 2024.",
+      "published": "2026-12-16T07:29:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bea7/live/bb10b1b0-f91c-11f1-82c0-4df17a7fd7e0.jpg",
+      "first_seen_ts": 1797407728.294317,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo#2",
       "title": "'Deepfake' among 100 new AI terms developed for BSL users",
       "link": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
