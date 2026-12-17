@@ -40,12 +40,65 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797487629177848",
+      "title": "Evans named BBC Wales Sports Personality of the Year 2026",
+      "link": "https://www.bbc.co.uk/sport/motorsport/articles/c6rmg0mx341po?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/motorsport/articles/c6rmg0mx341po",
+      "summary": "World rally champion Elfyn Evans is the BBC Cymru Wales Sports Personality of the Year for 2026 after a stellar year of competition.",
+      "published": "2026-12-17T06:00:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d291/live/66970610-f87d-11f1-a177-cdd300155b36.jpg",
+      "first_seen_ts": 1797488731.2317655,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797487629177847",
+      "title": "Friends win Christmas card competition with design inspired by their heart conditions",
+      "link": "https://www.bbc.co.uk/news/articles/cm3rg55ge7jpo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm3rg55ge7jpo",
+      "summary": "Jack Sneddon, 10, and Charlie O'Brien, nine, were both born with hypoplastic left heart syndrome, a rare congenital condition which means the left side of the heart does not develop properly.",
+      "published": "2026-12-17T05:58:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a0/live/3d67f9f0-f96a-11f1-8195-9b194497d3ab.jpg",
+      "first_seen_ts": 1797488731.2317655,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797487629177845",
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "published": "2026-12-17T05:13:55+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c49e/live/a763a5d0-f9d2-11f1-9d1c-a3ef2f23e00d.jpg",
+      "first_seen_ts": 1797488731.2317655,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9510484",
+      "title": "Giffgaff has an iPhone 15 for \u00a3339 this Christmas and parents could save \u00a360 on one decision  (aff)",
+      "link": "https://www.glasgowworld.com/recommended/giffgaff-iphone-15-refurbished-339-christmas-deal-9511211",
+      "clean_link": "https://www.glasgowworld.com/recommended/giffgaff-iphone-15-refurbished-339-christmas-deal-9511211",
+      "summary": "<p>Parents buying a teenager an iPhone 15 this Christmas could save \u00a360 by choosing Giffgaff\u2019s \u00a3339 refurbished model. But there\u2019s one important check to make before wrapping it up.</p>",
+      "published": "2026-12-17T06:01:17+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/04/24/02/iconic-upload-pa-2023_09_12-1694552108207_0.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1797488731.2317655,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
