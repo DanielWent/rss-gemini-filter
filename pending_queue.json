@@ -40,6 +40,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo#5",
+      "title": "Pilots were warned of bad weather before fatal Florida jet crash",
+      "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo",
+      "summary": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
+      "published": "2026-12-17T13:52:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92d8/live/95e82af0-fa0f-11f1-9bd3-41cc38a77406.jpg",
+      "first_seen_ts": 1797517529.6693344,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o#5",
+      "title": "Live Aid promoter Harvey Goldsmith dies aged 80",
+      "link": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o",
+      "summary": "One of the UK's leading gig promoters, he also worked with the Rolling Stones and Led Zeppelin.",
+      "published": "2026-12-17T13:59:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b19/live/ec658650-fa20-11f1-a380-ff5aea4ad335.jpg",
+      "first_seen_ts": 1797517529.6693344,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo#2",
       "title": "Why it matters that 2026 will become UK's warmest year on record",
       "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
@@ -53,60 +79,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797514511191395",
-      "title": "Jail and health board fined \u00a3460,000 over Covid death prisoner",
-      "link": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo",
-      "summary": "The case of Calum Inglis, who died with Covid in an Edinburgh jail, is believed to be the first successful prosecution of its kind in the UK.",
-      "published": "2026-12-17T13:23:20+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f2c/live/60f697b0-1203-11ef-82e8-cd354766a224.png",
-      "first_seen_ts": 1797515726.1631951,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797514511191393",
-      "title": "Talksport apologises for Nicholas' suicide remark",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o",
-      "summary": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
-      "published": "2026-12-17T13:17:53+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7313/live/943147a0-fa19-11f1-a380-ff5aea4ad335.jpg",
-      "first_seen_ts": 1797515726.1631951,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797514511191391",
-      "title": "Smith poised to join Hearn's expanding rugby stable",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo",
-      "summary": "England fly-half Fin Smith is set to join Eddie Hearn's growing rugby roster",
-      "published": "2026-12-17T13:17:33+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a52d/live/ca00cda0-fa1a-11f1-a380-ff5aea4ad335.jpg",
-      "first_seen_ts": 1797515726.1631951,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797514511191386",
-      "title": "Wilderness Festival axed for 2027 but vows to return",
-      "link": "https://www.bbc.co.uk/news/articles/cw62py16dd4do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cw62py16dd4do",
-      "summary": "In a post on social media, Wilderness Festival organisers say the annual event will return in 2028.",
-      "published": "2026-12-17T11:34:43+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/483b/live/f1f81b00-fa07-11f1-9bd3-41cc38a77406.jpg",
-      "first_seen_ts": 1797515726.1631951,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -138,15 +111,15 @@
       "from_embedded_feed": false
     },
     {
-      "id": "9512308",
-      "title": "British firm trains giant AI model on off-peak GPU capacity",
-      "link": "https://www.glasgowworld.com/must-read/british-firm-trains-giant-ai-model-on-off-peak-gpu-capacity-9512308",
-      "clean_link": "https://www.glasgowworld.com/must-read/british-firm-trains-giant-ai-model-on-off-peak-gpu-capacity-9512308",
-      "summary": "<p>Macrocosmos has trained a 30-billion-parameter AI model entirely using off-peak computing capacity from European AI cloud provider Verda. </p>",
-      "published": "2026-12-17T10:57:17+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/17/10/10/macrocosmos.jpg?width=1200&auto=webp&trim=0%2C138%2C0%2C112",
-      "first_seen_ts": 1797506728.0814438,
-      "stage1_passed": true,
+      "id": "9506000",
+      "title": "The claims to check before spending on a vagus nerve wearable (aff)",
+      "link": "https://www.glasgowworld.com/recommended/vagus-nerve-wearable-claims-and-evidence-9506000",
+      "clean_link": "https://www.glasgowworld.com/recommended/vagus-nerve-wearable-claims-and-evidence-9506000",
+      "summary": "<p>  A study headline can leave out which device was tested and how the trial was run.  </p>",
+      "published": "2026-12-17T14:11:55+00:00",
+      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjVmNjhmOGQ0LTlmNjItNDZiNC1hNzJiLTAzZDYxMzQ3MWZhZTpiMmRlZTljMi03OGQyLTQwMGItODNiNi1mMGRiMjFmYjNiMDI=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1797517529.6693344,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
