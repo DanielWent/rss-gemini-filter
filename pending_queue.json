@@ -14,60 +14,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797492011289977",
-      "title": "Tax rules for holiday homes in Wales to be relaxed",
-      "link": "https://www.bbc.co.uk/news/articles/c5pv9ge3lkm8o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c5pv9ge3lkm8o",
-      "summary": "Threshold for self-catering properties to pay for business rates, rather than council tax, is cut.",
-      "published": "2026-12-17T06:12:29+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee01/live/a99b1eb0-f963-11f1-86f1-6bc2a33d8627.jpg",
-      "first_seen_ts": 1797492330.8203616,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797490518645360",
-      "title": "Scotland's papers: Grampian patient deaths and BBC fee backlash",
-      "link": "https://www.bbc.co.uk/news/articles/cr8944lw4z75o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cr8944lw4z75o",
-      "summary": "A review of the front page stories from the daily newspapers in Scotland.",
-      "published": "2026-12-17T06:36:39+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2285/live/5adb2600-f9e3-11f1-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1797492330.8203616,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797490518645356",
-      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-      "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do",
-      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-      "published": "2026-12-17T06:22:05+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1dd/live/5387bf90-f9dd-11f1-84f5-b94b3c47d8c3.jpg",
-      "first_seen_ts": 1797492330.8203616,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797490518645355",
-      "title": "I've always been called slow & now I know why - Joyce",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno",
-      "summary": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
-      "published": "2026-12-17T06:20:18+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7953/live/c38b72a0-f889-11f1-9640-53a78e398cb4.jpg",
-      "first_seen_ts": 1797492330.8203616,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
