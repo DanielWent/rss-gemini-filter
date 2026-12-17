@@ -1,6 +1,45 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/ck86824g8351o#3",
+      "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck86824g8351o",
+      "summary": "Around 60 Ukrainian soldiers have fallen victim to the tactic, police say, and a number of the suspects were children.",
+      "published": "2026-12-17T00:30:57+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a28/live/8fe2fc80-f581-11f1-9aeb-93c1e64a38f2.jpg",
+      "first_seen_ts": 1797470740.3084743,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo#3",
+      "title": "My \u00a383 a year pension forecast was a shock - it's never too late to start saving",
+      "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo",
+      "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+      "published": "2026-12-17T00:10:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46c2/live/4bdd8840-f3d1-11f1-b3ea-7d6e4c523b25.jpg",
+      "first_seen_ts": 1797470740.3084743,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6d71p8139wwo#3",
+      "title": "'I panic at parties': How to cope with social anxiety at Christmas",
+      "link": "https://www.bbc.co.uk/news/articles/c6d71p8139wwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6d71p8139wwo",
+      "summary": "While Christmas is often an exciting time, for those with social anxiety it can be stressful to navigate.",
+      "published": "2026-12-17T01:20:21+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0d9/live/94dbcb20-f358-11f1-87c6-37b8b8efec97.jpg",
+      "first_seen_ts": 1797470740.3084743,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo#1",
       "title": "2026 will be warmest year ever for UK, Met Office says",
       "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
