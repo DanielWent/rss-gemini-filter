@@ -64,32 +64,6 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo#1",
-      "title": "2026 will be warmest year ever for UK, Met Office says",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo",
-      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
-      "published": "2026-12-17T00:51:09+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddd2/live/bed283f0-f985-11f1-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1797468929.2872524,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cr782p8756ggo#1",
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
-      "summary": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-      "published": "2026-12-16T21:15:58+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8cef/live/ab2c5b50-f98a-11f1-9e3c-2364f11da34b.jpg",
-      "first_seen_ts": 1797470238.8692489,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -128,6 +102,19 @@
       "published": "2026-12-17T02:58:08+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a4c/live/64381f40-f9c1-11f1-94be-a1221f30b990.jpg",
       "first_seen_ts": 1797477927.9119341,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797478509986764",
+      "title": "Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample",
+      "link": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmn0d60g97pwo",
+      "summary": "Doechii and her record label blame Capitol Records for not paying Gotye for the use of his song in her viral hit Anxiety.",
+      "published": "2026-12-17T02:36:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3544/live/adf83ed0-f985-11f1-8ec8-a5714a53bc30.jpg",
+      "first_seen_ts": 1797479730.4289522,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
