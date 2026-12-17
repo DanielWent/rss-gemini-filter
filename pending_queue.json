@@ -12,6 +12,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckj0552m0816o#1",
+      "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
+      "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "published": "2026-12-17T05:13:55+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c49e/live/a763a5d0-f9d2-11f1-9d1c-a3ef2f23e00d.jpg",
+      "first_seen_ts": 1797486932.1572876,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
