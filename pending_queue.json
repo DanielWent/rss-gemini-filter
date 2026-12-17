@@ -1,6 +1,71 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o#1",
+      "title": "Does Andy Burnham's 10-year plan add up?",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o",
+      "summary": "BBC Verify shows the government has laid out how will pay for parts of the plan - but major gaps remain.",
+      "published": "2026-12-17T16:11:21+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/15ce/live/e8e64570-fa32-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797524729.7335155,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo#2",
+      "title": "Medical experts submit new report to challenge Letby appeal evidence",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo",
+      "summary": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
+      "published": "2026-12-17T15:52:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deba/live/55d32ad0-fa0c-11f1-9bd3-41cc38a77406.jpg",
+      "first_seen_ts": 1797524729.7335155,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o#5",
+      "title": "Sicily to offer \u20ac500 a month to stop young people leaving",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
+      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "published": "2026-12-17T15:54:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
+      "first_seen_ts": 1797524729.7335155,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o#9",
+      "title": "Nortje derails England's solid start to Fleming era",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o",
+      "summary": "England\u2019s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa\u2019s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+      "published": "2026-12-17T15:43:03+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36c2/live/4969ffd0-fa2a-11f1-89f2-4ff09550d950.jpg",
+      "first_seen_ts": 1797524729.7335155,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo#9",
+      "title": "Smith poised to join Hearn's expanding rugby stable",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo",
+      "summary": "England fly-half Fin Smith is set to join Eddie Hearn's growing rugby roster",
+      "published": "2026-12-17T13:17:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a52d/live/ca00cda0-fa1a-11f1-a380-ff5aea4ad335.jpg",
+      "first_seen_ts": 1797524729.7335155,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo#2",
       "title": "Why it matters that 2026 will become UK's warmest year on record",
       "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
@@ -27,11 +92,90 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797523511695222",
+      "title": "Sicily to offer \u20ac500 a month to stop young people leaving",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o",
+      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "published": "2026-12-17T15:54:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/224b/live/890139e0-fa2c-11f1-89f2-4ff09550d950.jpg",
+      "first_seen_ts": 1797524729.7335155,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797523511695221",
+      "title": "Medical experts submit new report to challenge Letby appeal evidence",
+      "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo",
+      "summary": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
+      "published": "2026-12-17T15:52:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deba/live/55d32ad0-fa0c-11f1-9bd3-41cc38a77406.jpg",
+      "first_seen_ts": 1797524729.7335155,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797523511695220",
+      "title": "Nortje derails England's solid start to Fleming era",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o",
+      "summary": "England\u2019s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa\u2019s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+      "published": "2026-12-17T15:43:03+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36c2/live/4969ffd0-fa2a-11f1-89f2-4ff09550d950.jpg",
+      "first_seen_ts": 1797524729.7335155,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797523511695217",
+      "title": "Former Bake Off contestant accused of having indecent child images",
+      "link": "https://www.bbc.co.uk/news/articles/c61wrr8z77reo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c61wrr8z77reo",
+      "summary": "John Mincher, 39, appears in court charged with making indecent images of a child.",
+      "published": "2026-12-17T14:44:58+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412e/live/a407d100-fa1c-11f1-a380-ff5aea4ad335.jpg",
+      "first_seen_ts": 1797524729.7335155,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
   "glasgow_world": [
+    {
+      "id": "9506009",
+      "title": "The broadband renewal email that\u2019s worth reading with a calculator (aff)",
+      "link": "https://www.glasgowworld.com/recommended/what-to-check-in-a-broadband-renewal-email-9506009",
+      "clean_link": "https://www.glasgowworld.com/recommended/what-to-check-in-a-broadband-renewal-email-9506009",
+      "summary": "<p>  Add up every month of an offer before signing for a new minimum term.  </p>",
+      "published": "2026-12-17T16:01:11+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/10/28/11/cs-b8c579fd-ce93-4053-9739-e025710e5fa7.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1797524729.7335155,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9513588",
+      "title": "Younger Brits leading the way in investing their money",
+      "link": "https://www.glasgowworld.com/read-this/younger-brits-leading-the-way-when-it-comes-to-investing-their-money-9513588",
+      "clean_link": "https://www.glasgowworld.com/read-this/younger-brits-leading-the-way-when-it-comes-to-investing-their-money-9513588",
+      "summary": "<p>New research has found younger generations are far more likely than older people to hold investments outside their pensions.  </p>",
+      "published": "2026-12-17T15:59:57+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/17/15/02/SWNS_MONEY_STOCK_27_0018022.jpg?width=1200&auto=webp&trim=0%2C9%2C7%2C0",
+      "first_seen_ts": 1797524729.7335155,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
     {
       "id": "9506000",
       "title": "The claims to check before spending on a vagus nerve wearable (aff)",
