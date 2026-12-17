@@ -27,6 +27,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797549019385849",
+      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po",
+      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
+      "published": "2026-12-17T22:52:38+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28c5/live/09e54b10-fa22-11f1-91c1-c7d81c9d339a.jpg",
+      "first_seen_ts": 1797549938.9442694,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
