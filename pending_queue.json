@@ -64,6 +64,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo#1",
+      "title": "2026 will be warmest year ever for UK, Met Office says",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo",
+      "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
+      "published": "2026-12-17T00:51:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddd2/live/bed283f0-f985-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797468929.2872524,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -102,6 +115,19 @@
       "published": "2026-12-16T23:56:54+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c045/live/78ac0f40-f9a8-11f1-ab69-eba21f5145db.jpg",
       "first_seen_ts": 1797467127.8490481,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797468023637004",
+      "title": "Why Arsenal & Man City enter play-offs without fear",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo",
+      "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+      "published": "2026-12-17T00:20:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png",
+      "first_seen_ts": 1797468929.2872524,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
