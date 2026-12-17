@@ -79,60 +79,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797538541808357",
-      "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
-      "link": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo",
-      "summary": "The government is aiming to remove foreign national offenders who cannot be deported to their country of origin.",
-      "published": "2026-12-17T18:43:37+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870d/live/4302f430-fa2f-11f1-89f2-4ff09550d950.png",
-      "first_seen_ts": 1797539152.74652,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797540011147850",
-      "title": "Medics viewed tiger attack victim's body without permission, inquest told",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo",
-      "summary": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.",
-      "published": "2026-12-17T20:27:27+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64bb/live/ba74d110-fa33-11f1-9ac5-d55a3ed42023.jpg",
-      "first_seen_ts": 1797540930.2336347,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797540011147846",
-      "title": "ECB announces new framework to protect county game",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o",
-      "summary": "The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
-      "published": "2026-12-17T18:56:35+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aff5/live/af49a020-fa58-11f1-8842-a7f17367fb32.jpg",
-      "first_seen_ts": 1797540930.2336347,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797540011147844",
-      "title": "Burnham promises to scrap Lords in policy-packed 10-year plan",
-      "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o",
-      "summary": "The PM says he is confident he can address concerns raised by the Palace about plans to replace the Lords with an elected senate.",
-      "published": "2026-12-17T18:41:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc2/live/d69890a0-fa26-11f1-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1797540930.2336347,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
