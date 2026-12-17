@@ -66,6 +66,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c5gm3327y983o#2",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements\u201d.",
+      "published": "2026-12-17T13:27:38+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dee/live/77209530-fa14-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797519160.3637924,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c5zjrr4rdm4ro#5",
+      "title": "Fly-tippers dump 400 tonnes of waste in woodland",
+      "link": "https://www.bbc.co.uk/news/articles/c5zjrr4rdm4ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5zjrr4rdm4ro",
+      "summary": "Seventy-five fridges and 45 mattresses were found among the junk left on private land in Redbridge.",
+      "published": "2026-12-17T13:11:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b65/live/0d5c3540-fa15-11f1-837e-c9a263082d10.png",
+      "first_seen_ts": 1797519160.3637924,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo#2",
       "title": "Why it matters that 2026 will become UK's warmest year on record",
       "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
@@ -125,7 +151,21 @@
     }
   ],
   "runabc_scotland": [],
-  "google": [],
+  "google": [
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "title": "What artists taught us about creative tools in 2026",
+      "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "clean_link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "summary": "Scrolling collage of various artistic works",
+      "published": "2026-12-17T14:00:00+00:00",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp",
+      "first_seen_ts": 1797519160.3637924,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "google_sports": [],
   "dcrainmaker": [],
   "the5krunner": []
