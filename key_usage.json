@@ -66,6 +66,12 @@
         "daily_requests": 1,
         "exhausted": false
       }
+    },
+    "8d8e6e0c4fccc2bf": {
+      "gemini-3.8-flash": {
+        "daily_requests": 1,
+        "exhausted": false
+      }
     }
   }
 }
