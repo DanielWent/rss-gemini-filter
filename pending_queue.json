@@ -1,6 +1,34 @@
 {
-  "lenient": [],
-  "strict": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o#1",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "published": "2026-12-17T05:07:15+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/056a/live/0519ce00-f9da-11f1-830b-53a5094f355f.jpg",
+      "first_seen_ts": 1797485133.1079674,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
+  "strict": [
+    {
+      "id": "1797484508449329",
+      "title": "Trump vetoes Epstein files bill minutes before deadline",
+      "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o",
+      "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
+      "published": "2026-12-17T05:07:15+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06bc/live/710b5550-f964-11f1-86f1-6bc2a33d8627.jpg",
+      "first_seen_ts": 1797485133.1079674,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
