@@ -1,6 +1,45 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o#2",
+      "title": "Flu warning ahead of Christmas parties",
+      "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o",
+      "summary": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
+      "published": "2026-12-17T13:38:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97e5/live/99a79860-fa19-11f1-a380-ff5aea4ad335.jpg",
+      "first_seen_ts": 1797515726.1631951,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo#5",
+      "title": "Jail and health board fined \u00a3460,000 over prisoner Covid death",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo",
+      "summary": "The case of Calum Inglis, who died with Covid in an Edinburgh jail, is believed to be the first successful prosecution of its kind in the UK.",
+      "published": "2026-12-17T13:23:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d645/live/92a2c890-d9d1-11f1-a701-fddedf244c16.png",
+      "first_seen_ts": 1797515726.1631951,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo#5",
+      "title": "England's esports team crowned champions of Europe",
+      "link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo",
+      "summary": "It is the first individual title in six years for Donovan \"Tekkz\" Hunt, one of the biggest names in gaming.",
+      "published": "2026-12-17T13:05:17+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a51/live/d5570660-fa1a-11f1-a380-ff5aea4ad335.jpg",
+      "first_seen_ts": 1797515726.1631951,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo#2",
       "title": "Why it matters that 2026 will become UK's warmest year on record",
       "link": "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
@@ -14,7 +53,60 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797514511191395",
+      "title": "Jail and health board fined \u00a3460,000 over Covid death prisoner",
+      "link": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo",
+      "summary": "The case of Calum Inglis, who died with Covid in an Edinburgh jail, is believed to be the first successful prosecution of its kind in the UK.",
+      "published": "2026-12-17T13:23:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f2c/live/60f697b0-1203-11ef-82e8-cd354766a224.png",
+      "first_seen_ts": 1797515726.1631951,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797514511191393",
+      "title": "Talksport apologises for Nicholas' suicide remark",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o",
+      "summary": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+      "published": "2026-12-17T13:17:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7313/live/943147a0-fa19-11f1-a380-ff5aea4ad335.jpg",
+      "first_seen_ts": 1797515726.1631951,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797514511191391",
+      "title": "Smith poised to join Hearn's expanding rugby stable",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo",
+      "summary": "England fly-half Fin Smith is set to join Eddie Hearn's growing rugby roster",
+      "published": "2026-12-17T13:17:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a52d/live/ca00cda0-fa1a-11f1-a380-ff5aea4ad335.jpg",
+      "first_seen_ts": 1797515726.1631951,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797514511191386",
+      "title": "Wilderness Festival axed for 2027 but vows to return",
+      "link": "https://www.bbc.co.uk/news/articles/cw62py16dd4do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw62py16dd4do",
+      "summary": "In a post on social media, Wilderness Festival organisers say the annual event will return in 2028.",
+      "published": "2026-12-17T11:34:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/483b/live/f1f81b00-fa07-11f1-9bd3-41cc38a77406.jpg",
+      "first_seen_ts": 1797515726.1631951,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
