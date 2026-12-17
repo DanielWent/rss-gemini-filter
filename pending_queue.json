@@ -79,7 +79,47 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797531010849440",
+      "title": "Argyll and Bute confirms plans to introduce visitor levy from 2028",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyjjg3w4nxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqlyjjg3w4nxo",
+      "summary": "The council said the levy will not apply all year round, with a levy-free period from 5 January until the end of March.",
+      "published": "2026-12-17T17:59:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e0d/live/e34ab210-fa35-11f1-9ac5-d55a3ed42023.jpg",
+      "first_seen_ts": 1797531930.6794362,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797531010849439",
+      "title": "Homes evacuated over hardware store structural safety concerns",
+      "link": "https://www.bbc.co.uk/news/articles/ckwy99wjyj0go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckwy99wjyj0go",
+      "summary": "Castle Street in Stranraer is shut completely after \"significant cracking\" is found in the building.",
+      "published": "2026-12-17T17:56:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0c2c/live/e8574380-fa40-11f1-9e1b-4d8e13ed65dd.png",
+      "first_seen_ts": 1797531930.6794362,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797531010849437",
+      "title": "'It's not what Banksy would want' - Shop owner 'not trying to make fast buck' from artwork",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg22nj7dd0o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqvg22nj7dd0o",
+      "summary": "Masood Shafi's Power Up shop has had people visiting from all over to see Banksy's latest artwork.",
+      "published": "2026-12-17T17:45:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e84/live/b46f0900-fa1c-11f1-a380-ff5aea4ad335.jpg",
+      "first_seen_ts": 1797531930.6794362,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
