@@ -40,6 +40,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o#5",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "published": "2026-12-17T02:00:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd8/live/f978a480-c2ad-11f1-bb9a-fd58761e0615.jpg",
+      "first_seen_ts": 1797476135.3714695,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo#1",
       "title": "2026 will be warmest year ever for UK, Met Office says",
       "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
@@ -66,7 +79,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797475507801861",
+      "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+      "link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o",
+      "summary": "Sam Wood, who rose to fame in 2015 on the reality TV show, was charged in October with two domestic violence offences.",
+      "published": "2026-12-17T02:00:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bfd8/live/f978a480-c2ad-11f1-bb9a-fd58761e0615.jpg",
+      "first_seen_ts": 1797476135.3714695,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
