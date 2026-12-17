@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1797469516184509",
+        "title": "2026 will be warmest year ever for UK, Met Office says",
+        "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo",
+        "description": "This year is expected to beat the record average annual temperature for the second year in a row.",
+        "dedup_excerpt": "- Published The Met Office has said 2026 will be the warmest year on record for the UK. Based on provisional figures, external, this year will beat the record set in 2025, making it the second year in a row that it has been broken. England, in particular, has seen significantly higher temperatures than average - Met Office scientists have said its previous record would be \"smashed\". The National F",
+        "published": "2026-12-17T00:51:09+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddd2/live/bed283f0-f985-11f1-b462-6bbda1ac84cb.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1797456030559717",
         "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
         "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo",
@@ -914,15 +926,6 @@
         "description": "Josh Kerr's mile world record and Sabastian Sawe breaking the two-hour barrier at the London Marathon are nominated for the moment of the year at the World Athletics Awards.",
         "published": "Tue, 03 Nov 2026 18:17:21 +0100",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/704b/live/8d32d640-d7a9-11f1-a701-fddedf244c16.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "1793723117331345",
-        "title": "Funeral takes place of 'talented and inspirational' Mageean",
-        "link": "https://www.bbc.co.uk/news/articles/cw62ye1030njo?at_medium=RSS&at_campaign=rss",
-        "description": "The former European champion and two-time Olympic runner had been diagnosed with stage four bowel cancer.",
-        "published": "Tue, 03 Nov 2026 18:07:28 +0100",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0120/live/ab031c10-d796-11f1-801d-cf196dc7232c.jpg",
         "published_to_rss": true
       }
     ],
