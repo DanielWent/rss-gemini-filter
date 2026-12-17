@@ -27,77 +27,11 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797520515857899",
-      "title": "Man jailed for 2002 murder of Darren Birt in Glasgow",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgdd2wnpx2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmkgdd2wnpx2o",
-      "summary": "Alan Colvan, 43, is told he will serve at least 18 years before being eligible for parole.",
-      "published": "2026-12-17T15:12:44+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/abf9/live/3e46baf0-f7da-11f1-a177-cdd300155b36.jpg",
-      "first_seen_ts": 1797521130.3591313,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797520515857898",
-      "title": "Edwards in Norwich frame as Canaries assess options",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo",
-      "summary": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
-      "published": "2026-12-17T14:54:53+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4db/live/a12ead70-fa29-11f1-89f2-4ff09550d950.jpg",
-      "first_seen_ts": 1797521130.3591313,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797520515857896",
-      "title": "Police treat death of man in Coatbridge as suspicious as two arrested",
-      "link": "https://www.bbc.co.uk/news/articles/c31744n8779eo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c31744n8779eo",
-      "summary": "A 26-year-old was taken to hospital after the incident in the early hours but later died.",
-      "published": "2026-12-17T14:08:26+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/592f/live/fe99ab90-fa1f-11f1-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1797521130.3591313,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
   "glasgow_world": [
-    {
-      "id": "9512797",
-      "title": "The HKTDC brings the world\u2019s largest one-stop jewellery marketplace in March 2027",
-      "link": "https://www.glasgowworld.com/must-read/the-hktdc-brings-the-worlds-largest-one-stop-jewellery-marketplace-in-march-2027-9512797",
-      "clean_link": "https://www.glasgowworld.com/must-read/the-hktdc-brings-the-worlds-largest-one-stop-jewellery-marketplace-in-march-2027-9512797",
-      "summary": "<p>Around 4,000 exhibitors will gather in Hong Kong this March for two major jewellery shows showcasing gems, finished pieces and emerging design talent.  </p>",
-      "published": "2026-12-17T12:33:00+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/17/12/03/HK-International-Diamond-Gem-Pearl-Show-2026_1.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
-      "first_seen_ts": 1797512128.8600543,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9513001",
-      "title": "Two arrested over death of 26-year-old man in Coatbridge",
-      "link": "https://www.glasgowworld.com/news/coatbridge-death-two-men-arrested-9513001",
-      "clean_link": "https://www.glasgowworld.com/news/coatbridge-death-two-men-arrested-9513001",
-      "summary": "<p>Two men have been arrested after a man died in Coatbridge</p>",
-      "published": "2026-12-17T13:29:47+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/16/2026_12_15_16_31_00_610_15-12-2026-police%2520stock-sco-025.JPG?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1797513929.7685044,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
     {
       "id": "9506000",
       "title": "The claims to check before spending on a vagus nerve wearable (aff)",
@@ -107,33 +41,7 @@
       "published": "2026-12-17T14:11:55+00:00",
       "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjVmNjhmOGQ0LTlmNjItNDZiNC1hNzJiLTAzZDYxMzQ3MWZhZTpiMmRlZTljMi03OGQyLTQwMGItODNiNi1mMGRiMjFmYjNiMDI=.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1797517529.6693344,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9513311",
-      "title": "Killer thug sentenced to life in jail for historic Glasgow murder",
-      "link": "https://www.glasgowworld.com/news/killer-thug-sentenced-to-life-in-jail-for-historic-glasgow-murder-9513311",
-      "clean_link": "https://www.glasgowworld.com/news/killer-thug-sentenced-to-life-in-jail-for-historic-glasgow-murder-9513311",
-      "summary": "<p>Killer Alan Colvan will serve at least 18 years for 2002 murder of Darren Birt</p>",
-      "published": "2026-12-17T14:57:55+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/17/14/57/Alan-Colvan.jpeg?width=1200&auto=webp&trim=59%2C1%2C47%2C0",
-      "first_seen_ts": 1797521130.3591313,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9510905",
-      "title": "Emma Original Lite review: Testing Emma\u2019s cheapest mattress with the fussiest sleeper",
-      "link": "https://www.glasgowworld.com/recommended/emma-mattress-hybrid-firmness-springs-review-9513314",
-      "clean_link": "https://www.glasgowworld.com/recommended/emma-mattress-hybrid-firmness-springs-review-9513314",
-      "summary": "<p> My wife and I spent several weeks on Emma\u2019s cheapest mattress to see what \u00a3219 buys. The Original Lite kept us from disturbing each other when we moved, though side sleepers who like a softer bed may want more cushioning  </p>",
-      "published": "2026-12-17T14:56:10+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/16/15/06/Emma-mattress-cutaway-in-4K.png?width=1200&auto=webp&trim=0%2C144%2C0%2C117",
-      "first_seen_ts": 1797521130.3591313,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
