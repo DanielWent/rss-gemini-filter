@@ -939,6 +939,18 @@
     "description": "AI Filtered Google Blog Updates.",
     "articles": [
       {
+        "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "title": "Introducing Gemini Helium",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+        "description": "a hero image that reads Gemini Helium",
+        "dedup_excerpt": "Introducing Gemini Helium Today, we\u2019re introducing Gemini Helium \u2014 bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks. Compared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost. At its default thinking setting, it matches Hydrogen\u2019s top intelligence score while using over 40% fe",
+        "published": "2026-12-18T16:00:00+00:00",
+        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp",
+        "substance_score": 8,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
         "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
         "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
