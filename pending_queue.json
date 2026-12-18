@@ -12,31 +12,31 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o#9",
+      "title": "Vrancken's Hearts keep believing to secure landmark win",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o",
+      "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+      "published": "2026-12-17T23:14:55+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
+      "first_seen_ts": 1797553530.1113338,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
     {
-      "id": "1797547513125850",
-      "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o",
-      "summary": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
-      "published": "2026-12-17T22:30:26+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72ad/live/7f70b710-fa5a-11f1-8842-a7f17367fb32.jpg",
-      "first_seen_ts": 1797548136.2864451,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797549019385849",
-      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po",
-      "summary": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
-      "published": "2026-12-17T22:52:38+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28c5/live/09e54b10-fa22-11f1-91c1-c7d81c9d339a.jpg",
-      "first_seen_ts": 1797549938.9442694,
+      "id": "1797550513540322",
+      "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo",
+      "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+      "published": "2026-12-17T23:09:32+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6985/live/ca0f5de0-fa6d-11f1-b251-97881f74b4c7.jpg",
+      "first_seen_ts": 1797553530.1113338,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
@@ -45,21 +45,7 @@
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9509832",
-      "title": "TCL\u2019s 55-inch television can turn into framed artwork between films (aff)",
-      "link": "https://www.glasgowworld.com/recommended/tcl-a400-television-framed-art-55-inch-richer-sounds-christmas-9511243",
-      "clean_link": "https://www.glasgowworld.com/recommended/tcl-a400-television-framed-art-55-inch-richer-sounds-christmas-9511243",
-      "summary": "<p>The A400M and A400U models combine a 55-inch 4K screen with art display modes, offering a different look for the living room.</p>",
-      "published": "2026-12-17T20:00:45+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/11/27/15/18/17_a400-pro_lifestyle-2.jpeg?width=1200&auto=webp&trim=250%2C7%2C288%2C0",
-      "first_seen_ts": 1797539152.74652,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
