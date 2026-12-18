@@ -1,5 +1,32 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo#4",
+      "title": "US politicians pressure PM on details of a potential united Ireland vote",
+      "link": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqm2554vnlgzo",
+      "summary": "Congress members say the question of a border poll is \"here to stay\" - but the UK rejects the calls.",
+      "published": "2026-12-18T09:00:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34af/live/be7576b0-fac0-11f1-ae35-e9a3296410f4.jpg",
+      "first_seen_ts": 1797585931.862593,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmwy001w1v41o#4",
+      "title": "British groom killed during wedding celebrations in Pakistan",
+      "link": "https://www.bbc.co.uk/news/articles/cmwy001w1v41o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmwy001w1v41o",
+      "summary": "Police said the 24-year-old was trying to resolve a dispute between relatives when he was killed.",
+      "published": "2026-12-18T06:19:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e77c/live/38d01580-fa1e-11f1-a380-ff5aea4ad335.jpg",
+      "first_seen_ts": 1797585931.862593,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1797579908789833",
