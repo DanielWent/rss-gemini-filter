@@ -51,6 +51,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo#8",
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
+      "summary": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+      "published": "2026-12-18T10:23:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
+      "first_seen_ts": 1797591336.9500108,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -76,6 +89,32 @@
       "published": "2026-12-18T10:04:51+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png",
       "first_seen_ts": 1797589535.4025013,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797590416540867",
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
+      "summary": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+      "published": "2026-12-18T10:23:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg",
+      "first_seen_ts": 1797591336.9500108,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797590416540865",
+      "title": "'We wanted to win for Demi' \u2013 Tenerife dedicate win to De Miguel",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm4gnn1g0vz8o",
+      "summary": "Tenerife honoured late team-mate Jesus de Miguel with a penalty shootout victory over Andorra,",
+      "published": "2026-12-18T10:22:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d1/live/0ac589f0-fac7-11f1-ae35-e9a3296410f4.jpg",
+      "first_seen_ts": 1797591336.9500108,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
@@ -120,6 +159,19 @@
       "published": "2026-12-18T09:54:34+00:00",
       "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjZkYjkzMjU2LWYwMmYtNGEyNC1iNmYxLTA2YzEyOWNlZTM1MDplZTNlNDcwNy1mYWQ3LTRiN2MtYTVkZi1kMDBkY2FjYjJlMjc=.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1797589535.4025013,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9514719",
+      "title": "HK inno.N and Menarini sign \u20ac530m licensing deal for acid reflux treatment",
+      "link": "https://www.glasgowworld.com/must-read/hk-innon-and-menarini-sign-eur530m-licensing-deal-for-acid-reflux-treatment-9514719",
+      "clean_link": "https://www.glasgowworld.com/must-read/hk-innon-and-menarini-sign-eur530m-licensing-deal-for-acid-reflux-treatment-9514719",
+      "summary": "<p>The agreement covers 47 countries across Europe, Turkey and selected CIS markets, expanding the global reach of tegoprazan to 107 countries.  </p>",
+      "published": "2026-12-18T10:38:46+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/18/10/30/shutterstock_2855761513.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "first_seen_ts": 1797591336.9500108,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
