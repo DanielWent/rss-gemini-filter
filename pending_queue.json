@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/c9n70004py6ko#4",
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko",
+      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "published": "2026-12-18T12:20:42+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0363/live/6943c6a0-fada-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "first_seen_ts": 1797602134.3870792,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo#1",
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
       "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
@@ -14,11 +27,52 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797600910874193",
+      "title": "Arsenal to face PSG in Champions League play-off",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/ck1wrrvxx89eo",
+      "summary": "Arsenal will face Paris St-Germain in the knockout stage play-offs of the Women's Champions League.",
+      "published": "2026-12-18T12:57:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/618a/live/4913c740-fadf-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "first_seen_ts": 1797602134.3870792,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797600910874190",
+      "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
+      "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo",
+      "summary": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
+      "published": "2026-12-18T12:28:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b93b/live/1ddea2e0-fac4-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797602134.3870792,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9515436",
+      "title": "Police name 26-year-old man who died in Coatbridge as two charged and investigation continues",
+      "link": "https://www.glasgowworld.com/news/police-name-26-year-old-man-coatbridge-two-charged-9515436",
+      "clean_link": "https://www.glasgowworld.com/news/police-name-26-year-old-man-coatbridge-two-charged-9515436",
+      "summary": "<p>Police have named a 26-year-old man who died in Coatbridge as Mason Young</p>",
+      "published": "2026-12-18T13:27:03+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/18/13/19/f40d97bb-6db3-4cea-b457-f82176bed63f.jpeg?width=1200&auto=webp&trim=16%2C1%2C213%2C0",
+      "first_seen_ts": 1797602134.3870792,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
