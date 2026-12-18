@@ -25,23 +25,22 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    }
-  ],
-  "strict": [
+    },
     {
-      "id": "1797579908789833",
-      "title": "Vignal eyes Dundee head coach job - gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6wy448mk79wo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6wy448mk79wo",
-      "summary": "Gregory Vignal wants to be Dundee head coach, while Neil Lennon would never rule out another Celtic return as Aalborg are linked with St Mirren's Eseosa Sule.",
-      "published": "2026-12-18T07:28:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb85/live/386d9900-fab4-11f1-857b-116d6e26972c.png",
-      "first_seen_ts": 1797584152.6859035,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko#8",
+      "title": "Araujo opens up on Barca struggles, sleeping tablets and Reds move",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmewvvdgnk5ko",
+      "summary": "Ronald Araujo's parents would wrap cloth bandages around his ankles to stop him being kicked, now he's becoming a favourite at Liverpool.",
+      "published": "2026-12-18T09:15:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg",
+      "first_seen_ts": 1797587728.5513468,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
