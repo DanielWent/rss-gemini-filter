@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo#2",
+      "title": "The Papers: 'End of the peer show' and 'The King Lords it over PM'",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo",
+      "summary": "Most of Friday's papers focus on the King's response to the government's proposal to replace the House of Lords.",
+      "published": "2026-12-18T00:59:19+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1317/live/ba735660-fa73-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1797557133.8614647,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cm879zv1v791o#1",
       "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
       "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
@@ -37,6 +50,19 @@
       "published": "2026-12-17T18:27:05+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6e8/live/0c7b41c0-fa2e-11f1-b462-6bbda1ac84cb.jpg",
       "first_seen_ts": 1797555333.9817863,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797556509208449",
+      "title": "The Papers: 'End of the peer show' and 'The King Lords it over PM'",
+      "link": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo",
+      "summary": "Most of Friday's papers focus on the King's response to the government's proposal to replace the House of Lords.",
+      "published": "2026-12-18T00:59:19+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1317/live/ba735660-fa73-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1797557133.8614647,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
