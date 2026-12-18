@@ -1,84 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#8",
-      "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o",
-      "summary": "Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
-      "published": "2026-12-18T17:41:19+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c08/live/cad4a640-fb08-11f1-a65e-c357c97eeb8b.jpg",
-      "first_seen_ts": 1797618332.2802188,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko#8",
-      "title": "The future is now? Breaking down Netflix's \u00a33.1bn World Cup swoop",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko",
-      "summary": "BBC Sport looks at Netflix's \u00a33.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-      "published": "2026-12-18T18:24:59+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
-      "first_seen_ts": 1797620135.0747845,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o#1",
-      "title": "Government publishes data on foreign national convictions after legal challenge",
-      "link": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o",
-      "summary": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
-      "published": "2026-12-18T19:55:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b5f/live/dcae8210-fafd-11f1-ab45-c5c33df3b5a5.jpg",
-      "first_seen_ts": 1797625535.5613573,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo#1",
-      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-      "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo",
-      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-      "published": "2026-12-18T19:55:02+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81f2/live/8d272180-fb0b-11f1-a65e-c357c97eeb8b.jpg",
-      "first_seen_ts": 1797625535.5613573,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo#4",
-      "title": "Fresh talks on future of Chagos Islands set for new year",
-      "link": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo",
-      "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
-      "published": "2026-12-18T19:50:41+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63ef/live/533a9e50-0c7a-11f1-bbff-03527479c958.jpg",
-      "first_seen_ts": 1797625535.5613573,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo#8",
-      "title": "A day later, England show glimpses of new era",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo",
-      "summary": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
-      "published": "2026-12-18T19:41:25+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55b/live/7e04e110-fb15-11f1-ba4c-1bc97b323afe.jpg",
-      "first_seen_ts": 1797625535.5613573,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1797623412257645",
@@ -105,12 +26,39 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797627910665625",
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo",
+      "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+      "published": "2026-12-18T20:53:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a956/live/3b9f8320-fb24-11f1-b476-73bd23d0bc34.png",
+      "first_seen_ts": 1797629147.6373591,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9515892",
+      "title": "Nebula X1S review: The remarkable portable 4K projector that actually works in daylight",
+      "link": "https://www.glasgowworld.com/recommended/nebula-projector-x1s-4k-google-tv-review-9515953",
+      "clean_link": "https://www.glasgowworld.com/recommended/nebula-projector-x1s-4k-google-tv-review-9515953",
+      "summary": "<p>With 6,000 ANSI lumens, liquid cooling and built-in Google TV, Anker\u2019s \u00a32,999 Nebula X1S delivers daylight-friendly 4K cinema\u2014and you can even carry it into the garden.  </p>",
+      "published": "2026-12-18T21:00:43+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/18/15/28/Gemini_Generated_Image_793a0740c5bd7d7a.jpeg?width=1200&auto=webp&trim=0%2C387%2C6%2C47",
+      "first_seen_ts": 1797629147.6373591,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
