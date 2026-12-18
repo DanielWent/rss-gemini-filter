@@ -1,97 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cx053352qemdo#4",
-      "title": "Roger becomes first chimp to get pacemaker, sanctuary says",
-      "link": "https://www.bbc.co.uk/news/articles/cx053352qemdo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cx053352qemdo",
-      "summary": "The 35-year-old was diagnosed with a complete heart block and was at very high risk of sudden death, the Save the Chimps charity said.",
-      "published": "2026-12-18T15:46:31+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9ea/live/63c4cce0-fae6-11f1-a992-c729a2a68608.jpg",
-      "first_seen_ts": 1797611133.293001,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#8",
-      "title": "Superb England take charge of first Test in SA",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o",
-      "summary": "England\u2019s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-      "published": "2026-12-18T15:48:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d93/live/063ae2d0-faf5-11f1-80c4-a99833a66197.jpg",
-      "first_seen_ts": 1797611133.293001,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo#8",
-      "title": "Football regulator opens investigation into Hull City",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo",
-      "summary": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
-      "published": "2026-12-18T16:13:06+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f1b/live/e6f797f0-fafa-11f1-80c4-a99833a66197.jpg",
-      "first_seen_ts": 1797611133.293001,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro#1",
-      "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
-      "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro",
-      "summary": "Andy Burnham faces a huge challenge to get his Lords plan through - a row with the Palace is just the start of it.",
-      "published": "2026-12-18T16:36:56+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/193b/live/f03c9200-fafc-11f1-ab45-c5c33df3b5a5.jpg",
-      "first_seen_ts": 1797612935.472483,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo#8",
-      "title": "Debutant Coates, 20, beats two-time winner Wright",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo",
-      "summary": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
-      "published": "2026-12-18T16:31:59+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b23/live/5f1b38a0-faff-11f1-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1797612935.472483,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo#1",
-      "title": "Glasgow Carnival evacuated after people injured on ride",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo",
-      "summary": "Police said people had been asked to leave the Scottish Event Campus to allow emergency services access.",
-      "published": "2026-12-18T17:20:24+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8d3/live/edca1c50-fb05-11f1-a65e-c357c97eeb8b.jpg",
-      "first_seen_ts": 1797614749.6182787,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo#1",
-      "title": "Afghan men jailed for train sex attack on girl, 14",
-      "link": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo",
-      "summary": "Two Afghan men who sexually attacked on a girl on a train have been jailed and face being deported.",
-      "published": "2026-12-18T17:19:15+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60ff/live/c367f940-e44a-11f1-9192-3924a59e54c7.png",
-      "first_seen_ts": 1797614749.6182787,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1797614415568661",
@@ -128,6 +36,19 @@
       "published": "2026-12-18T17:03:17+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec19/live/b6d9ddb0-fafc-11f1-857b-116d6e26972c.jpg",
       "first_seen_ts": 1797614749.6182787,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797615912908946",
+      "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo",
+      "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
+      "published": "2026-12-18T17:19:03+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg",
+      "first_seen_ts": 1797616534.8178072,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
