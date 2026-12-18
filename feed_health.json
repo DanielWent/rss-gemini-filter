@@ -4,29 +4,29 @@
     "last_modified": null,
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:55:34.300250+00:00",
+    "last_ok_utc": "2026-12-18T22:25:35.065237+00:00",
     "last_error": null
   },
   "https://lincoln149.alwaysdata.net/freshrss/api/query.php?user=lincoln149&t=3yPwwxjIWkQrUzb9j75NA3&f=rss": {
-    "etag": "\"07af4e576e7757c2c6c50cf8a6bb9686\"",
-    "last_modified": "Fri, 18 Dec 2026 21:55:28 GMT",
+    "etag": "\"5feaff3462718f2ddb878f930a2fa4e2\"",
+    "last_modified": "Fri, 18 Dec 2026 22:25:03 GMT",
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:55:34.676431+00:00",
+    "last_ok_utc": "2026-12-18T22:25:35.326822+00:00",
     "last_error": null
   },
   "https://lincoln149.alwaysdata.net/freshrss/api/query.php?user=lincoln149&t=6TrLU045QITQgoovjyIbJW&f=rss": {
-    "etag": "\"4e5db542a9310794fcbbe38ef8b5d193\"",
-    "last_modified": "Fri, 18 Dec 2026 21:55:28 GMT",
+    "etag": "\"51a3836d90b7380068d53e663401aa26\"",
+    "last_modified": "Fri, 18 Dec 2026 22:25:03 GMT",
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:59:52.563506+00:00",
+    "last_ok_utc": "2026-12-18T22:25:36.877356+00:00",
     "last_error": null
   },
   "https://www.glasgowtimes.co.uk/news/rss/": {
     "etag": null,
     "last_modified": null,
-    "consecutive_failures": 427,
+    "consecutive_failures": 428,
     "last_status": 403,
     "last_ok_utc": null,
     "last_error": "HTTP 403: Forbidden"
@@ -34,7 +34,7 @@
   "https://www.glasgowtimes.co.uk/news/council/rss/": {
     "etag": null,
     "last_modified": null,
-    "consecutive_failures": 427,
+    "consecutive_failures": 428,
     "last_status": 403,
     "last_ok_utc": null,
     "last_error": "HTTP 403: Forbidden"
@@ -42,7 +42,7 @@
   "https://www.glasgowtimes.co.uk/news/planning-development/rss/": {
     "etag": null,
     "last_modified": null,
-    "consecutive_failures": 427,
+    "consecutive_failures": 428,
     "last_status": 403,
     "last_ok_utc": null,
     "last_error": "HTTP 403: Forbidden"
@@ -50,7 +50,7 @@
   "https://www.glasgowtimes.co.uk/news/councils-politics/rss/": {
     "etag": null,
     "last_modified": null,
-    "consecutive_failures": 427,
+    "consecutive_failures": 428,
     "last_status": 403,
     "last_ok_utc": null,
     "last_error": "HTTP 403: Forbidden"
@@ -58,7 +58,7 @@
   "https://www.glasgowtimes.co.uk/news/traffic-and-travel/rss/": {
     "etag": null,
     "last_modified": null,
-    "consecutive_failures": 427,
+    "consecutive_failures": 428,
     "last_status": 403,
     "last_ok_utc": null,
     "last_error": "HTTP 403: Forbidden"
@@ -66,7 +66,7 @@
   "https://www.glasgowtimes.co.uk/news/glasgow-crime/rss/": {
     "etag": null,
     "last_modified": null,
-    "consecutive_failures": 427,
+    "consecutive_failures": 428,
     "last_status": 403,
     "last_ok_utc": null,
     "last_error": "HTTP 403: Forbidden"
@@ -74,7 +74,7 @@
   "https://www.glasgowtimes.co.uk/your-area/rss/": {
     "etag": null,
     "last_modified": null,
-    "consecutive_failures": 427,
+    "consecutive_failures": 428,
     "last_status": 403,
     "last_ok_utc": null,
     "last_error": "HTTP 403: Forbidden"
@@ -84,15 +84,15 @@
     "last_modified": null,
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:59:54.070489+00:00",
+    "last_ok_utc": "2026-12-18T22:25:38.693160+00:00",
     "last_error": null
   },
   "https://www.glasgowworld.com/rss": {
-    "etag": "W/\"75f5-uF8Rj/r4BsE25Ib4aem4i/3LKmk-gzip\"",
+    "etag": "W/\"75f5-D36MIRrqksw2Mf1pYdOMvXszlUg-gzip\"",
     "last_modified": null,
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:59:54.301113+00:00",
+    "last_ok_utc": "2026-12-18T22:25:38.918553+00:00",
     "last_error": null
   },
   "https://runabc.co.uk/feeds/scotland-news": {
@@ -100,7 +100,7 @@
     "last_modified": null,
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:59:54.627564+00:00",
+    "last_ok_utc": "2026-12-18T22:25:39.234194+00:00",
     "last_error": null
   },
   "https://blog.google/products-and-platforms/products/google-health/rss/": {
@@ -108,7 +108,7 @@
     "last_modified": null,
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:59:55.693194+00:00",
+    "last_ok_utc": "2026-12-18T22:25:40.068121+00:00",
     "last_error": null
   },
   "https://blog.google/innovation-and-ai/models-and-research/gemini-models/rss/": {
@@ -116,7 +116,7 @@
     "last_modified": null,
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:59:55.863042+00:00",
+    "last_ok_utc": "2026-12-18T22:25:40.222091+00:00",
     "last_error": null
   },
   "https://blog.google/innovation-and-ai/products/gemini-app/rss/": {
@@ -124,7 +124,7 @@
     "last_modified": null,
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:59:55.953374+00:00",
+    "last_ok_utc": "2026-12-18T22:25:40.338757+00:00",
     "last_error": null
   },
   "https://blog.google/products-and-platforms/platforms/android/rss/": {
@@ -132,7 +132,7 @@
     "last_modified": null,
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:59:56.041908+00:00",
+    "last_ok_utc": "2026-12-18T22:25:40.463658+00:00",
     "last_error": null
   },
   "https://blog.google/products-and-platforms/devices/pixel/rss/": {
@@ -140,7 +140,7 @@
     "last_modified": null,
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:59:56.147859+00:00",
+    "last_ok_utc": "2026-12-18T22:25:40.568135+00:00",
     "last_error": null
   },
   "https://blog.google/products-and-platforms/devices/google-nest/rss/": {
@@ -148,7 +148,7 @@
     "last_modified": null,
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:59:56.231690+00:00",
+    "last_ok_utc": "2026-12-18T22:25:40.698168+00:00",
     "last_error": null
   },
   "https://www.dcrainmaker.com/feed": {
@@ -156,7 +156,7 @@
     "last_modified": "Thu, 10 Dec 2026 15:57:37 GMT",
     "consecutive_failures": 0,
     "last_status": 304,
-    "last_ok_utc": "2026-12-18T21:59:56.673563+00:00",
+    "last_ok_utc": "2026-12-18T22:25:40.943121+00:00",
     "last_error": null
   },
   "https://the5krunner.com/feed/": {
@@ -164,7 +164,7 @@
     "last_modified": "Fri, 18 Dec 2026 21:45:09 GMT",
     "consecutive_failures": 0,
     "last_status": 200,
-    "last_ok_utc": "2026-12-18T21:59:57.032494+00:00",
+    "last_ok_utc": "2026-12-18T22:25:41.360090+00:00",
     "last_error": null
   }
 }
