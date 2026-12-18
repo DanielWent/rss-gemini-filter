@@ -40,6 +40,45 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797621912176969",
+      "title": "Welsh gender service review finds 10 out of 57 patients unsuitable for surgery",
+      "link": "https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqlyjyrx9pk4o",
+      "summary": "Surgeries with the Welsh Gender Service were cancelled in August when NHS officials paused referrals.",
+      "published": "2026-12-18T19:02:05+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84ff/live/21449610-b76c-11f1-a430-4d16ee157c41.jpg",
+      "first_seen_ts": 1797621995.3617077,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797620423324912",
+      "title": "Dujardin secures double triumph in London",
+      "link": "https://www.bbc.co.uk/sport/equestrian/articles/cr78289l533go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/equestrian/articles/cr78289l533go",
+      "summary": "Three-time Olympic champion Charlotte Dujardin makes it two wins in two days as she rides Brave Heart to victory in the dressage World Cup freestyle event at the London International Horse Show.",
+      "published": "2026-12-18T18:45:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/098f/live/455ab610-fb0f-11f1-a65e-c357c97eeb8b.jpg",
+      "first_seen_ts": 1797621995.3617077,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797620423324910",
+      "title": "The future is now? Breaking down Netflix's \u00a33.1bn World Cup swoop",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko",
+      "summary": "BBC Sport looks at Netflix's \u00a33.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "published": "2026-12-18T18:24:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+      "first_seen_ts": 1797621995.3617077,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
@@ -81,6 +120,19 @@
       "published": "2026-12-18T18:41:38+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/05/08/10/17/tcl6kmain.png?width=1200&auto=webp&trim=0%2C127%2C0%2C127",
       "first_seen_ts": 1797620135.0747845,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9510136",
+      "title": "The London sightseeing bus aimed at children that takes just 45 minutes (aff)",
+      "link": "https://www.glasgowworld.com/recommended/the-original-tour-london-kids-bus-christmas-holidays-family-children-9510136",
+      "clean_link": "https://www.glasgowworld.com/recommended/the-original-tour-london-kids-bus-christmas-holidays-family-children-9510136",
+      "summary": "<p>The live-guided tour departs from the West End and is designed around young passengers rather than an all-day sightseeing itinerary.</p>",
+      "published": "2026-12-18T19:15:15+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/16/12/00/The-Original-Tour.jpeg?width=1200&auto=webp&trim=0%2C7%2C0%2C0",
+      "first_seen_ts": 1797621995.3617077,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
