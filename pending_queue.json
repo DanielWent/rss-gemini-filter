@@ -53,6 +53,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo#4",
+      "title": "Boy detained for 15 years for school murder attempt",
+      "link": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo",
+      "summary": "The boy, who is 16, had a hatred of women and was obsessed with killers, his trial heard.",
+      "published": "2026-12-18T15:20:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f508/live/319e6af0-1d79-11f1-a77a-39b849d4606b.jpg",
+      "first_seen_ts": 1797607533.651941,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo#1",
       "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
       "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
@@ -92,6 +105,32 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797606922448250",
+      "title": "Boy detained for 15 years for school murder attempt",
+      "link": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo",
+      "summary": "The boy, who is 16, had a hatred of women and was obsessed with killers, his trial heard.",
+      "published": "2026-12-18T15:07:02+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f508/live/319e6af0-1d79-11f1-a77a-39b849d4606b.jpg",
+      "first_seen_ts": 1797607533.651941,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797606922448249",
+      "title": "Rays of hope and happy Wanderers - what to look out for in the EFL",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6z0kkke9e0xo",
+      "summary": "Here are five things to look out for across the EFL, including Norwich's show of support for Philippe Clement.",
+      "published": "2026-12-18T14:51:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd93/live/ad61cae0-fae8-11f1-b462-6bbda1ac84cb.png",
+      "first_seen_ts": 1797607533.651941,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
@@ -120,6 +159,19 @@
       "published": "2026-12-18T13:55:04+00:00",
       "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjI4ZmQ0NzUyLTUwMDctNDBjNC1iMjE3LTQ5YWIwN2ZjZTNkMjowNWVkNjU3My01YTBkLTQzMTItOThhNS1lMWI2YzEyMDljNDM=.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1797603939.503243,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9506023",
+      "title": "The card reader question to ask when two people run a stall (aff)",
+      "link": "https://www.glasgowworld.com/recommended/card-reader-or-phone-for-a-twoperson-market-stall-9506023",
+      "clean_link": "https://www.glasgowworld.com/recommended/card-reader-or-phone-for-a-twoperson-market-stall-9506023",
+      "summary": "<p>  Work out who handles payments, orders and messages before the Christmas market opens.  </p>",
+      "published": "2026-12-18T15:04:00+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/11/12/09/cs-ed19ab37-5b23-412b-aa91-c9bc54ce8518.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1797607533.651941,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
