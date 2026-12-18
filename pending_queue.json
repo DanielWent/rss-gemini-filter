@@ -38,13 +38,93 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo#1",
+      "title": "Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo",
+      "summary": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
+      "published": "2026-12-18T10:22:03+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbd9/live/535a2530-fab4-11f1-911a-e113cdce18ed.jpg",
+      "first_seen_ts": 1797589535.4025013,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797588911038723",
+      "title": "Every day getting better, says blind BBC journalist after eyes surgically removed",
+      "link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo",
+      "summary": "Sean Dilley underwent a rare bilateral evisceration surgery earlier this month due to extreme pain.",
+      "published": "2026-12-18T10:05:05+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbd9/live/535a2530-fab4-11f1-911a-e113cdce18ed.jpg",
+      "first_seen_ts": 1797589535.4025013,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797588911038722",
+      "title": "Why this is shaping up to be Premiership season like no other",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o",
+      "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+      "published": "2026-12-18T10:04:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png",
+      "first_seen_ts": 1797589535.4025013,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9514654",
+      "title": "Moth launches quantum-powered Go game using IBM and Quantinuum computers",
+      "link": "https://www.glasgowworld.com/must-read/moth-launches-quantum-powered-go-game-using-ibm-and-quantinuum-computers-9514654",
+      "clean_link": "https://www.glasgowworld.com/must-read/moth-launches-quantum-powered-go-game-using-ibm-and-quantinuum-computers-9514654",
+      "summary": "<p>The new AI-powered game allows the public to experience quantum computing, ten years after AlphaGo's landmark victory.  </p>",
+      "published": "2026-12-18T10:17:34+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/18/10/36/MothGo-uses-quantum-computing-and-AI-to-play-the-board-game-Go.jpeg?width=1200&auto=webp&trim=0%2C9%2C2%2C73",
+      "first_seen_ts": 1797589535.4025013,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9514614",
+      "title": "Gen Zs ditch traditional festive foods for non-traditional treats",
+      "link": "https://www.glasgowworld.com/read-this/festive-foods-are-falling-by-the-wayside-as-gen-zs-prefer-non-traditional-treats-9514614",
+      "clean_link": "https://www.glasgowworld.com/read-this/festive-foods-are-falling-by-the-wayside-as-gen-zs-prefer-non-traditional-treats-9514614",
+      "summary": "<p>Festive foods are falling by the wayside - as 47 per cent of Gen Zs would prefer more non-traditional treats in December.  </p>",
+      "published": "2026-12-18T10:05:35+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/18/9/06/PinPep_LottolandElGordo_WI_064.JPG?width=1200&auto=webp&trim=0%2C4%2C0%2C0",
+      "first_seen_ts": 1797589535.4025013,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9514569",
+      "title": "Police Scotland investigates email threats to Glasgow mosques",
+      "link": "https://www.glasgowworld.com/news/police-scotland-mosque-email-threats-9514569",
+      "clean_link": "https://www.glasgowworld.com/news/police-scotland-mosque-email-threats-9514569",
+      "summary": "<p>Police are probing a threat to mosques in Glasgow</p>",
+      "published": "2026-12-18T09:54:34+00:00",
+      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjZkYjkzMjU2LWYwMmYtNGEyNC1iNmYxLTA2YzEyOWNlZTM1MDplZTNlNDcwNy1mYWQ3LTRiN2MtYTVkZi1kMDBkY2FjYjJlMjc=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1797589535.4025013,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
