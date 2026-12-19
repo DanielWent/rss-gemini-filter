@@ -40,6 +40,32 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797692418919531",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
+      "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "published": "2026-12-19T14:58:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/619d/live/345317c0-fbb1-11f1-9e45-9b61e08bd868.jpg",
+      "first_seen_ts": 1797693945.3745317,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797692418919529",
+      "title": "Letter bomb seized in NI was intended for police station",
+      "link": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo",
+      "summary": "Police believe the device was intended to be delivered to the police station in Strabane and is \"highly likely to be linked\" to a series of previous recent incidents.",
+      "published": "2026-12-19T14:57:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f59/live/0bc37ae0-fb28-11f1-b476-73bd23d0bc34.jpg",
+      "first_seen_ts": 1797693945.3745317,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
