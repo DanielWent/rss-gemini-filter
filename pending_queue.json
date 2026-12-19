@@ -1,6 +1,45 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo#1",
+      "title": "Three dead in house fire in Londonderry",
+      "link": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo",
+      "summary": "Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.",
+      "published": "2026-12-19T11:35:15+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f745/live/c6d81da0-fb9f-11f1-884f-fddda5f6509e.jpg",
+      "first_seen_ts": 1797681347.7242672,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck9872g0z686o#3",
+      "title": "Nandy's business class flights to World Cup cost \u00a325,000, BBC learns",
+      "link": "https://www.bbc.co.uk/news/articles/ck9872g0z686o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck9872g0z686o",
+      "summary": "The Freedom of Information disclosure follows a row over similar flights by Scottish First Minister John Swinney.",
+      "published": "2026-12-19T11:30:36+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1ea/live/238be9c0-f7b1-11f1-8af3-d54e01305421.jpg",
+      "first_seen_ts": 1797681347.7242672,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no#9",
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no",
+      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+      "published": "2026-12-19T11:42:40+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg",
+      "first_seen_ts": 1797681347.7242672,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo#3",
       "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
       "link": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss",
@@ -14,60 +53,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797677412599878",
-      "title": "Pedestrian killed in hit-and-run on Glasgow road",
-      "link": "https://www.bbc.co.uk/news/articles/cwj3k3z2r7zvo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cwj3k3z2r7zvo",
-      "summary": "The 47-year-old was struck by a car in the Priesthill area of the city at about 19:00 on Friday.",
-      "published": "2026-12-19T10:37:34+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7bd/live/bdbab780-fb97-11f1-a247-4b922bf3ae56.png",
-      "first_seen_ts": 1797677730.8511052,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797677412599877",
-      "title": "World title storm brewing between Cacace and Ball",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o",
-      "summary": "WBA super-featherweight champion Anthony Cacace and Nick Ball ready to produce a pre-Christmas cracker in Belfast on Saturday.",
-      "published": "2026-12-19T10:29:38+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb28/live/1f53ebe0-fb13-11f1-a65e-c357c97eeb8b.jpg",
-      "first_seen_ts": 1797677730.8511052,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797677412599876",
-      "title": "Rangers 'deeply concerned' over Rommens penalty denial",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo",
-      "summary": "Rangers say they are \"deeply concerned\" with the process that led to no penalty being awarded for a challenge on Tuur Rommens in Sunday's Premier Sports Cup final victory over Hibernian.",
-      "published": "2026-12-19T10:29:06+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfdd/live/c1589430-fb96-11f1-836f-cf986ff6076d.jpg",
-      "first_seen_ts": 1797677730.8511052,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797678910584783",
-      "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
-      "link": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo",
-      "summary": "It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.",
-      "published": "2026-12-19T09:38:37+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7445/live/b15c5340-faf7-11f1-80c4-a99833a66197.jpg",
-      "first_seen_ts": 1797679538.9233258,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
