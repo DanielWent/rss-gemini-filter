@@ -90,19 +90,6 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo#3",
-      "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
-      "link": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo",
-      "summary": "It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.",
-      "published": "2026-12-19T09:38:37+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7445/live/b15c5340-faf7-11f1-80c4-a99833a66197.jpg",
-      "first_seen_ts": 1797677730.8511052,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -115,6 +102,19 @@
       "published": "2026-12-19T13:30:33+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a19/live/4a57c9d0-fbac-11f1-9e45-9b61e08bd868.jpg",
       "first_seen_ts": 1797688529.310468,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797689418688583",
+      "title": "Performer 'unnerved' after hotel staff entered room",
+      "link": "https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmd616794yp6o",
+      "summary": "Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.",
+      "published": "2026-12-19T13:45:40+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c510/live/21affdb0-fbaa-11f1-9e45-9b61e08bd868.jpg",
+      "first_seen_ts": 1797690333.5970373,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
