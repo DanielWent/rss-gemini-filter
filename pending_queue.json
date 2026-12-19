@@ -1,6 +1,32 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no#1",
+      "title": "Chinese premiere of Dune: Part Three cancelled",
+      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "published": "2026-12-19T08:04:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+      "first_seen_ts": 1797668736.3733785,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmx277dj3nd0o#4",
+      "title": "The 116-year-old Christmas tree that is still used every year",
+      "link": "https://www.bbc.co.uk/news/articles/cmx277dj3nd0o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmx277dj3nd0o",
+      "summary": "The Titanic was still being built when the tree was bought in 1910, and is still in the same family.",
+      "published": "2026-12-18T12:55:39+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0f6/live/ca42d610-fad2-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797668736.3733785,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo#2",
       "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
       "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
@@ -14,7 +40,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797668410749646",
+      "title": "'Rangers' Danilo faces doubt over Botafogo future' - gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmd717epjp9go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmd717epjp9go",
+      "summary": "Rangers striker Danilo's Botafogo loan future is in doubt after relegation, Haissem Hassan is told what he must do to become a Celtic regular, while Dundee United hand a trial to left-back Matias Rale.",
+      "published": "2026-12-19T08:12:45+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f9b/live/cd5c93c0-fb83-11f1-b462-6bbda1ac84cb.png",
+      "first_seen_ts": 1797668736.3733785,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
