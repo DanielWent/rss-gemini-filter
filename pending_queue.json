@@ -1,59 +1,6 @@
 {
   "lenient": [],
-  "strict": [
-    {
-      "id": "1797704411576495",
-      "title": "Man, 78, arrested after woman killed in hit-and-run",
-      "link": "https://www.bbc.co.uk/news/articles/c98r7r4r33eyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c98r7r4r33eyo",
-      "summary": "Police say the man was arrested in connection with a road traffic offence after the 75-year-old pedestrian was knocked down and killed on the A92 in Montrose.",
-      "published": "2026-12-19T17:55:38+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de49/live/972bdfc0-fb26-11f1-b476-73bd23d0bc34.jpg",
-      "first_seen_ts": 1797704733.1377106,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797704411576493",
-      "title": "Jaissle's improving Newcastle are Premier League's best away team",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo",
-      "summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
-      "published": "2026-12-19T17:35:14+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
-      "first_seen_ts": 1797704733.1377106,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797705914304285",
-      "title": "Wales flanker Botham faces Six Nations fitness race",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o",
-      "summary": "Wales and Cardiff flanker James Botham faces a race to be for the start of next year's Six Nations.",
-      "published": "2026-12-19T18:30:46+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ab9/live/848b25b0-fbda-11f1-b5f9-8b264c658e18.jpg",
-      "first_seen_ts": 1797706534.308358,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797705914304283",
-      "title": "Brook defended after ugly dismissal in first Test",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro",
-      "summary": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
-      "published": "2026-12-19T18:09:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/50218ec0-fbcd-11f1-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1797706534.308358,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
