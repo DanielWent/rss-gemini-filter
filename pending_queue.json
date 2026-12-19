@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o#9",
+      "title": "Emotional Root leads England before Ackerman ton",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o",
+      "summary": "Joe Root\u2019s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+      "published": "2026-12-19T15:53:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a60f/live/dabcb860-fba6-11f1-9e45-9b61e08bd868.jpg",
+      "first_seen_ts": 1797695731.2526124,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#1",
       "title": "Sydney to host William's environmental Earthshot Prize in 2027",
       "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
@@ -14,60 +27,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797687915617697",
-      "title": "Funeral home worker Sevada aiming to shock Littler",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo",
-      "summary": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
-      "published": "2026-12-19T13:30:33+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a19/live/4a57c9d0-fbac-11f1-9e45-9b61e08bd868.jpg",
-      "first_seen_ts": 1797688529.310468,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797689418688583",
-      "title": "Performer 'unnerved' after hotel staff entered room",
-      "link": "https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmd616794yp6o",
-      "summary": "Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.",
-      "published": "2026-12-19T13:45:40+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c510/live/21affdb0-fbaa-11f1-9e45-9b61e08bd868.jpg",
-      "first_seen_ts": 1797690333.5970373,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797692418919531",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo",
-      "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
-      "published": "2026-12-19T14:58:49+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/619d/live/345317c0-fbb1-11f1-9e45-9b61e08bd868.jpg",
-      "first_seen_ts": 1797693945.3745317,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797692418919529",
-      "title": "Letter bomb seized in NI was intended for police station",
-      "link": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqm2l2xm3zdxo",
-      "summary": "Police believe the device was intended to be delivered to the police station in Strabane and is \"highly likely to be linked\" to a series of previous recent incidents.",
-      "published": "2026-12-19T14:57:30+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f59/live/0bc37ae0-fb28-11f1-b476-73bd23d0bc34.jpg",
-      "first_seen_ts": 1797693945.3745317,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
