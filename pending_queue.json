@@ -77,9 +77,75 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo#9",
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo",
+      "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "published": "2026-12-19T22:30:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg",
+      "first_seen_ts": 1797720928.2326193,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797720913764530",
+      "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o",
+      "summary": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
+      "published": "2026-12-19T22:44:58+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8c/live/58424ef0-fbe1-11f1-8a11-ef5424b11305.jpg",
+      "first_seen_ts": 1797720928.2326193,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797720913764528",
+      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o",
+      "summary": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+      "published": "2026-12-19T22:40:02+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ee7/live/2ab143f0-fbec-11f1-8dc0-6d86132c68dd.jpg",
+      "first_seen_ts": 1797720928.2326193,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797720913764527",
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo",
+      "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+      "published": "2026-12-19T22:30:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg",
+      "first_seen_ts": 1797720928.2326193,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797719411554638",
+      "title": "Edwards submits Bouafia and calls out Van Steenis",
+      "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6y4j49mwzdeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6y4j49mwzdeo",
+      "summary": "Britain's Fabian Edwards sets his sights on PFL middleweight champion Costello van Steenis after a first-round submission win over Ilian Bouafia in Lyon.",
+      "published": "2026-12-19T22:10:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1904/live/eb62ce80-fbf0-11f1-867a-df84f06698d8.jpg",
+      "first_seen_ts": 1797720928.2326193,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
