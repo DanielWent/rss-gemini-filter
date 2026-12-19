@@ -38,6 +38,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo#8",
+      "title": "The people in football with a mission to save lives",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo",
+      "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+      "published": "2026-12-19T06:18:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png",
+      "first_seen_ts": 1797663333.4594069,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -50,6 +63,45 @@
       "published": "2026-12-19T05:57:02+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8894/live/51f31ec0-fa3e-11f1-857b-116d6e26972c.png",
       "first_seen_ts": 1797661529.9022176,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797662411862349",
+      "title": "Pupils in NI use AI for work much less than global average, study finds",
+      "link": "https://www.bbc.co.uk/news/articles/cq36g612n7d6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq36g612n7d6o",
+      "summary": "But some teachers and experts have told BBC News NI that there is a need for an AI literacy strategy for schools in Northern Ireland.",
+      "published": "2026-12-19T06:37:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcba/live/9050eb30-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+      "first_seen_ts": 1797663333.4594069,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797662411862347",
+      "title": "How swimming is trying to catch the eye beyond the Olympics",
+      "link": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo",
+      "summary": "BBC Sport looks at the two competitions trying to help swimming outside of its Olympic \"mountain\".",
+      "published": "2026-12-19T06:26:40+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3033/live/f1b2ce50-f93b-11f1-a6e4-e9bb739c70df.jpg",
+      "first_seen_ts": 1797663333.4594069,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797662411862344",
+      "title": "The people in football with a mission to save lives",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo",
+      "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+      "published": "2026-12-19T06:18:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png",
+      "first_seen_ts": 1797663333.4594069,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
