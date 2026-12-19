@@ -123,6 +123,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "9506016",
+      "title": "How to plan a London bus day with children around New Year (aff)",
+      "link": "https://www.glasgowworld.com/recommended/a-new-year-london-bus-outing-for-families-9506016",
+      "clean_link": "https://www.glasgowworld.com/recommended/a-new-year-london-bus-outing-for-families-9506016",
+      "summary": "<p>  Check the Kids\u2019 Tour departure dates, festive code and family ticket total before booking.  </p>",
+      "published": "2026-12-19T12:46:23+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/04/12/26/original-tour-family-open-top-bus-ed36fe79.jpeg?width=1200&auto=webp&trim=0%2C3%2C0%2C3",
+      "first_seen_ts": 1797684934.1634881,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "runabc_scotland": [],
