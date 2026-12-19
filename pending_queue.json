@@ -1,58 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6y80857zv9no#1",
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "published": "2026-12-19T08:04:25+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-      "first_seen_ts": 1797668736.3733785,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmx277dj3nd0o#4",
-      "title": "The 116-year-old Christmas tree that is still used every year",
-      "link": "https://www.bbc.co.uk/news/articles/cmx277dj3nd0o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmx277dj3nd0o",
-      "summary": "The Titanic was still being built when the tree was bought in 1910, and is still in the same family.",
-      "published": "2026-12-18T12:55:39+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0f6/live/ca42d610-fad2-11f1-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1797668736.3733785,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o#3",
-      "title": "Church gave 'cult' priest licence to abuse, says victim",
-      "link": "https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckr5gg0g2zj1o",
-      "summary": "Women who were part of the Nine O'Clock Service \"cult\" say Chris Brain could have been stopped sooner.",
-      "published": "2026-12-19T08:24:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/931a/live/071a2870-fab7-11f1-911a-e113cdce18ed.jpg",
-      "first_seen_ts": 1797675934.0730457,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko#9",
-      "title": "New Zealand lead despite another Head century",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko",
-      "summary": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
-      "published": "2026-12-19T10:21:17+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb41/live/2b6125e0-fb92-11f1-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1797675934.0730457,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo#3",
       "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
       "link": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss",
@@ -61,7 +9,7 @@
       "published": "2026-12-19T09:38:37+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7445/live/b15c5340-faf7-11f1-80c4-a99833a66197.jpg",
       "first_seen_ts": 1797677730.8511052,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
@@ -105,6 +53,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797678910584783",
+      "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
+      "link": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo",
+      "summary": "It will be a weekend of sunshine and showers for most of us as the UK avoids the worst impacts of Storm Diane. Tomasz Schafernaker has the details.",
+      "published": "2026-12-19T09:38:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7445/live/b15c5340-faf7-11f1-80c4-a99833a66197.jpg",
+      "first_seen_ts": 1797679538.9233258,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
@@ -120,6 +81,19 @@
       "published": "2026-12-19T09:58:32+00:00",
       "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjEyODRjODA5LTA5NTEtNDliYy04YWYwLTRlNDJkNWJhMDIxNTphODcxZDNjOS02MGNjLTQyNjMtYjZmNS04MmVlY2RhNmY3YmE=.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1797675934.0730457,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9513546",
+      "title": "Bayeux Tapestry exhibition proves what you learnt in school is wrong (aff)",
+      "link": "https://www.glasgowworld.com/recommended/bayeux-tapestry-battle-of-hastings-1066-how-king-harold-really-died-9514800",
+      "clean_link": "https://www.glasgowworld.com/recommended/bayeux-tapestry-battle-of-hastings-1066-how-king-harold-really-died-9514800",
+      "summary": "<p>The Bayeux Tapestry is on display in London until July and discounted hotel stays are available for those going to see the essential bit of English history</p>",
+      "published": "2026-12-19T10:57:54+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/10/28/11/v2-image-production-9ae5a5be84c28b41b66d8ce73026af5eY29udGVudHNlYXJjaGFwaSwxNzkyODU2NzE2-2.85772667.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1797679538.9233258,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
