@@ -1,84 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o#9",
-      "title": "Emotional Root leads England before Ackerman ton",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o",
-      "summary": "Joe Root\u2019s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
-      "published": "2026-12-19T15:53:14+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a60f/live/dabcb860-fba6-11f1-9e45-9b61e08bd868.jpg",
-      "first_seen_ts": 1797695731.2526124,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo#3",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
-      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "published": "2026-12-19T15:59:59+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-      "first_seen_ts": 1797697538.56027,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmd616794yp6o#3",
-      "title": "West End star 'unnerved' after hotel staff entered room",
-      "link": "https://www.bbc.co.uk/news/articles/cmd616794yp6o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmd616794yp6o",
-      "summary": "Kerry Ellis says attempts were made to gain entry to her room while she was sleeping.",
-      "published": "2026-12-19T13:45:40+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c510/live/21affdb0-fbaa-11f1-9e45-9b61e08bd868.jpg",
-      "first_seen_ts": 1797697538.56027,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o#9",
-      "title": "Greaves last woman standing as Chisnall beats Ashton",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o",
-      "summary": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
-      "published": "2026-12-19T16:55:25+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a88/live/cbcf0560-fbc4-11f1-9370-d5018922a27d.jpg",
-      "first_seen_ts": 1797702417.4050205,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro#9",
-      "title": "Brook defended after ugly dismissal in first Test",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro",
-      "summary": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
-      "published": "2026-12-19T18:09:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/50218ec0-fbcd-11f1-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1797704733.1377106,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo#9",
-      "title": "Jaissle's improving Newcastle are Premier League's best away team",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo",
-      "summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
-      "published": "2026-12-19T17:35:14+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
-      "first_seen_ts": 1797704733.1377106,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1797704411576495",
@@ -102,6 +23,32 @@
       "published": "2026-12-19T17:35:14+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
       "first_seen_ts": 1797704733.1377106,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797705914304285",
+      "title": "Wales flanker Botham faces Six Nations fitness race",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o",
+      "summary": "Wales and Cardiff flanker James Botham faces a race to be for the start of next year's Six Nations.",
+      "published": "2026-12-19T18:30:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ab9/live/848b25b0-fbda-11f1-b5f9-8b264c658e18.jpg",
+      "first_seen_ts": 1797706534.308358,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797705914304283",
+      "title": "Brook defended after ugly dismissal in first Test",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro",
+      "summary": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
+      "published": "2026-12-19T18:09:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0782/live/50218ec0-fbcd-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797706534.308358,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
