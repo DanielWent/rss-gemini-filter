@@ -40,6 +40,45 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po#1",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "published": "2026-12-19T13:01:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1797686730.153991,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq98x89164weo#3",
+      "title": "Glasgow carnival ride horror 'was like a car crash'",
+      "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq98x89164weo",
+      "summary": "A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.",
+      "published": "2026-12-19T12:59:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10ac/live/1c965770-fba0-11f1-884f-fddda5f6509e.jpg",
+      "first_seen_ts": 1797686730.153991,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno#9",
+      "title": "Beauden who? Russell shows off Prem star quality",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno",
+      "summary": "Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a \"world class\" performance.",
+      "published": "2026-12-19T10:54:13+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc92/live/26feab90-fb91-11f1-a1d8-b3d45388d01f.jpg",
+      "first_seen_ts": 1797686730.153991,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo#3",
       "title": "Sunshine and rain for UK this weekend as Storm Diane batters western Europe",
       "link": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo?at_medium=RSS&at_campaign=rss",
@@ -53,34 +92,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797681916170333",
-      "title": "Door 'even more closed' on Endrick exit - Mourinho",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no",
-      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-      "published": "2026-12-19T11:42:40+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg",
-      "first_seen_ts": 1797683132.6400394,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797681916170331",
-      "title": "Three dead in house fire in Londonderry",
-      "link": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqly4y6nd0rzo",
-      "summary": "Police said three adults died at the scene, with two more taken to hospital for treatment for the effects of smoke inhalation.",
-      "published": "2026-12-19T11:35:15+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f745/live/c6d81da0-fb9f-11f1-884f-fddda5f6509e.jpg",
-      "first_seen_ts": 1797683132.6400394,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
