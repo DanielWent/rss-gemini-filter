@@ -53,12 +53,52 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797698409243815",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "published": "2026-12-19T15:59:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
+      "first_seen_ts": 1797699336.44502,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9516923",
+      "title": "Irn Bru Carnival will be closed \u201cfor the rest of festive season\u201d after three injured in ride incident",
+      "link": "https://www.glasgowworld.com/news/scottish-news/irn-bru-carnival-will-be-closed-for-the-rest-of-festive-season-after-three-injured-in-ride-incident-9517164",
+      "clean_link": "https://www.glasgowworld.com/news/scottish-news/irn-bru-carnival-will-be-closed-for-the-rest-of-festive-season-after-three-injured-in-ride-incident-9517164",
+      "summary": "<p>SEC Glasgow said they had decided to close down the 2026 Irn Bru Carnival \u201cgiven the severity of the incident\u201d.</p>",
+      "published": "2026-12-19T16:43:42+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/18/17/cs-50558080-8df6-4833-a1df-7ee936cb13ef.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1797699336.44502,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9509771",
+      "title": "Halfords cuts \u00a3100 off Boardman bike in time for January (aff)",
+      "link": "https://www.glasgowworld.com/recommended/halfords-boardman-urb-86-hybrid-bike-cycling-christmas-sale-9509771",
+      "clean_link": "https://www.glasgowworld.com/recommended/halfords-boardman-urb-86-hybrid-bike-cycling-christmas-sale-9509771",
+      "summary": "<p>The urban hybrid has been reduced from \u00a3600 to \u00a3500, with other adult bikes also included in the sale.</p>",
+      "published": "2026-12-19T16:30:47+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/04/5/12/halfords-mountain-biking-two-riders-1200x628.jpeg?width=1200&auto=webp&trim=0%2C208%2C0%2C50",
+      "first_seen_ts": 1797699336.44502,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
