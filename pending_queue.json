@@ -38,36 +38,22 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1797696920039990",
-      "title": "Sir Alex-owned 25-1 shot Wade Out wins Ascot's Long Walk",
-      "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o",
-      "summary": "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
-      "published": "2026-12-19T15:53:28+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/710b/live/e1be6fd0-fbc1-11f1-9370-d5018922a27d.jpg",
-      "first_seen_ts": 1797697538.56027,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
     },
     {
-      "id": "1797698409243815",
-      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-      "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo",
-      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-      "published": "2026-12-19T15:59:59+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-      "first_seen_ts": 1797699336.44502,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o#9",
+      "title": "Greaves last woman standing as Chisnall beats Ashton",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o",
+      "summary": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
+      "published": "2026-12-19T16:55:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a88/live/cbcf0560-fbc4-11f1-9370-d5018922a27d.jpg",
+      "first_seen_ts": 1797702417.4050205,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
