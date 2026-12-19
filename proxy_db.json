@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1797660911157976",
+        "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+        "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo",
+        "description": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
+        "dedup_excerpt": "- Published On a summer night in 1944, in Nazi-occupied Italy, a young woman is trying to fend off the drunken advances of an SS officer. She has flagged a lift in a German army staff car, after telling soldiers she is trying to reach her gravely ill mother in nearby Florence. But this is a lie, and the woman has more than one reason to keep the SS officer at bay \u2013 she is a spy for the British, an",
+        "published": "2026-12-19T05:57:02+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8894/live/51f31ec0-fa3e-11f1-857b-116d6e26972c.png",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1797469516184509",
         "title": "2026 will be warmest year ever for UK, Met Office says",
         "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo",
@@ -917,15 +929,6 @@
         "description": "The city medical examiner's office said it is still investigating Rachel Apa's cause of death.",
         "published": "Tue, 03 Nov 2026 21:17:36 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db5/live/2033de90-d7c7-11f1-a719-bf3dc3a3d5b5.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "1793727616411170",
-        "title": "Kerr's mile record up for World Athletics award",
-        "link": "https://www.bbc.co.uk/sport/athletics/articles/cmy0rjzlkdreo?at_medium=RSS&at_campaign=rss",
-        "description": "Josh Kerr's mile world record and Sabastian Sawe breaking the two-hour barrier at the London Marathon are nominated for the moment of the year at the World Athletics Awards.",
-        "published": "Tue, 03 Nov 2026 18:17:21 +0100",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/704b/live/8d32d640-d7a9-11f1-a701-fddedf244c16.jpg",
         "published_to_rss": true
       }
     ],
