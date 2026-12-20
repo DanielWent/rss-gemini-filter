@@ -12,6 +12,45 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo#1",
+      "title": "Seven arrested after teenager injured in suspected shooting",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo",
+      "summary": "Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.",
+      "published": "2026-12-20T12:31:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5a3/live/6652ea90-b294-11f1-9b18-ad61bef6e34f.jpg",
+      "first_seen_ts": 1797773139.3543413,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo#1",
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
+      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
+      "published": "2026-12-20T13:11:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797773139.3543413,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo#3",
+      "title": "Two men held after British man's death in Pakistan",
+      "link": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo",
+      "summary": "Police say any formal charges against the two men will depend on the outcome of their investigation.",
+      "published": "2026-12-20T12:48:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/785e/live/1606ef20-fc5c-11f1-9f6d-4559d999607c.jpg",
+      "first_seen_ts": 1797773139.3543413,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -24,6 +63,19 @@
       "published": "2026-12-20T12:29:35+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/752f/live/1f051700-fc70-11f1-857b-116d6e26972c.jpg",
       "first_seen_ts": 1797771332.659115,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797771914098957",
+      "title": "Seven arrested after teenager injured in suspected shooting",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo",
+      "summary": "Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.",
+      "published": "2026-12-20T12:31:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5a3/live/6652ea90-b294-11f1-9b18-ad61bef6e34f.jpg",
+      "first_seen_ts": 1797773139.3543413,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
