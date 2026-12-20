@@ -39,6 +39,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797750906834910",
+      "title": "Ancient woodland purchase expands nature reserve",
+      "link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o",
+      "summary": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+      "published": "2026-12-20T07:05:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ccb8/live/a9e5f310-fbc3-11f1-9370-d5018922a27d.jpg",
+      "first_seen_ts": 1797751552.4906187,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
