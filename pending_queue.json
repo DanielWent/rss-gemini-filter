@@ -1,97 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o#3",
-      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-      "link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o",
-      "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-      "published": "2026-12-20T05:26:43+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
-      "first_seen_ts": 1797755133.9995015,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo#9",
-      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo",
-      "summary": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
-      "published": "2026-12-20T07:45:20+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg",
-      "first_seen_ts": 1797755133.9995015,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo#3",
-      "title": "Doctors could have saved my husband's life - but they let him die",
-      "link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo",
-      "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
-      "published": "2026-12-20T07:27:37+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa1e/live/1b6d5ba0-f98e-11f1-9271-195d8410df2e.jpg",
-      "first_seen_ts": 1797758738.3445213,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o#9",
-      "title": "New Zealand declare to set up thrilling finish v Australia",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o",
-      "summary": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-      "published": "2026-12-20T09:05:24+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
-      "first_seen_ts": 1797758738.3445213,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o#9",
-      "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
-      "link": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o",
-      "summary": "After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.",
-      "published": "2026-12-20T09:03:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73f1/live/52d2f930-fac7-11f1-ae35-e9a3296410f4.jpg",
-      "first_seen_ts": 1797758738.3445213,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckddd77d0769o#3",
-      "title": "Iran bans sale of GTA 6 over violence and nudity",
-      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
-      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
-      "published": "2026-12-20T09:37:08+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1797760518.3015347,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cw144zz42exeo#3",
-      "title": "Jordan executes three men over deadly church shooting",
-      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
-      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-      "published": "2026-12-20T10:57:22+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1797765929.6571932,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1797761412958819",
@@ -149,34 +57,7 @@
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9517540",
-      "title": "BYD Dolphin G DM-i review: The small plug-in hybrid hatchback that thinks it\u2019s a much bigger car",
-      "link": "https://www.glasgowworld.com/lifestyle/cars/byd-dolphin-dm-i-hybrid-hatchback-9517540",
-      "clean_link": "https://www.glasgowworld.com/lifestyle/cars/byd-dolphin-dm-i-hybrid-hatchback-9517540",
-      "summary": "<p>With up to 65 miles of official electric range, a 425-litre boot bigger than a VW Golf\u2019s and prices from \u00a323,990, BYD\u2019s Dolphin G DM-i fills a rare gap in the British small-car market.  </p>",
-      "published": "2026-12-20T08:43:10+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/20/8/07/BYD_Dolphin_Orange__066.jpeg?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
-      "first_seen_ts": 1797756939.1050498,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9517625",
-      "title": "Arrest made after fatal hit-and-run near Silverburn shopping centre",
-      "link": "https://www.glasgowworld.com/news/arrest-made-after-fatal-hit-and-run-near-glasgows-silverburn-shopping-centre-9517625",
-      "clean_link": "https://www.glasgowworld.com/news/arrest-made-after-fatal-hit-and-run-near-glasgows-silverburn-shopping-centre-9517625",
-      "summary": "<p>A 33 year-old man arrested and vehicle traced</p>",
-      "published": "2026-12-20T10:22:12+00:00",
-      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjE0Y2U3MmZkLWUwNjEtNDEzOS1iYjM1LTNiYmU1ZWMwZWI3Zjo4OGVmOTllMy00MmY0LTRiYzMtOTYyNC1jNzc2NjA0MDU4MmM=.jpg?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1797764134.6651597,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
