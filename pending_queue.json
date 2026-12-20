@@ -27,15 +27,15 @@
       "from_embedded_feed": false
     },
     {
-      "id": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno#3",
-      "title": "UK weather: Snow on the way but will it last until Christmas?",
-      "link": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno",
-      "summary": "Wintry conditions to start the new week in the festive run-up  but milder air is on its way for Christmas itself",
-      "published": "2026-12-20T13:34:53+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da13/live/bab6b680-fc6c-11f1-833b-81c7d06cc3f7.jpg",
-      "first_seen_ts": 1797774945.8543952,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo#8",
+      "title": "Scratch golfer Drayton reaches third round on debut",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo",
+      "summary": "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.",
+      "published": "2026-12-20T17:16:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12ef/live/c56ebb00-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+      "first_seen_ts": 1797787532.7983325,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
