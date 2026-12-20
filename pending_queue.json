@@ -1,46 +1,20 @@
 {
-  "lenient": [
+  "lenient": [],
+  "strict": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko#2",
-      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-      "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko",
-      "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-      "published": "2026-12-19T23:05:29+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5530/live/e48956f0-fa11-11f1-9bd3-41cc38a77406.jpg",
-      "first_seen_ts": 1797723954.3779218,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro#2",
-      "title": "I asked an AI bot to make my phone calls. Here's what happened",
-      "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
-      "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-      "published": "2026-12-20T00:40:33+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg",
-      "first_seen_ts": 1797728135.1336942,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o#3",
-      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o",
-      "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
-      "published": "2026-12-20T01:15:27+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ad/live/fe104e00-f492-11f1-95e4-7551c3b45a6e.jpg",
-      "first_seen_ts": 1797731735.7332659,
+      "id": "1797734408343073",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "published": "2026-12-20T02:00:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797735332.208374,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
