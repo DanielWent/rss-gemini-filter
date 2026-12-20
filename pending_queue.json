@@ -64,6 +64,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckddd77d0769o#3",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o",
+      "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "published": "2026-12-20T09:37:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1797760518.3015347,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [],
