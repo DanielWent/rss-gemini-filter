@@ -40,60 +40,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797734408343073",
-      "title": "Serbia seeks international help to investigate factory explosion",
-      "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo",
-      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
-      "published": "2026-12-20T02:00:53+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1797735332.208374,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797737409694911",
-      "title": "When is the 2026 winter solstice, and what does it mean?",
-      "link": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/weather/articles/cqx2xegw9n0no",
-      "summary": "This year the winter solstice occurs on 21 December - but what does it mean?",
-      "published": "2026-12-20T03:20:28+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27e4/live/096cb580-ee36-11f1-9d3a-1beaa81e5006.jpg",
-      "first_seen_ts": 1797738117.404066,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797737409694910",
-      "title": "The Papers: 'Labour's civil war over King' and 'The greatest gift of all'",
-      "link": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cvlyjyl5k2d3o",
-      "summary": "Several newspaper front pages cover Andy Burnham condemning attacks on the King from inside his government.",
-      "published": "2026-12-20T03:11:07+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/504b/live/6dea1980-fc14-11f1-b5bf-2ffb2826065f.jpg",
-      "first_seen_ts": 1797738117.404066,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797743408444064",
-      "title": "Vance calls out hecklers as he's booed at conservative conference",
-      "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o",
-      "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
-      "published": "2026-12-20T04:15:07+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7a9/live/c1b48f10-fc13-11f1-b5bf-2ffb2826065f.jpg",
-      "first_seen_ts": 1797744352.7692308,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
