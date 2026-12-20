@@ -40,6 +40,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797807914543185",
+      "title": "Hundreds of Santas on beach for annual charity run",
+      "link": "https://www.bbc.co.uk/news/articles/cm8xxl8rvv82o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm8xxl8rvv82o",
+      "summary": "The annual Chase the Pudding in Weymouth race raises money for the Will Mackaness Trust.",
+      "published": "2026-12-20T22:07:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e2eb/live/3bb420a0-fca5-11f1-8d40-f9bf5ac55804.jpg",
+      "first_seen_ts": 1797809133.3703463,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
