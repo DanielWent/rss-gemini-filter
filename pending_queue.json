@@ -53,12 +53,52 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797756911037586",
+      "title": "Wu ends Higgins' home title hopes in last-frame thriller",
+      "link": "https://www.bbc.co.uk/sport/snooker/articles/cqn88lygmlneo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/snooker/articles/cqn88lygmlneo",
+      "summary": "John Higgins is unable to prevent an all-China final after being beaten 6-5 in a semi-final thriller by world champion Wu Yize at the Scottish Open.",
+      "published": "2026-12-20T08:30:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe98/live/f7a7bd50-fc4e-11f1-a6aa-3337ec24d3a5.jpg",
+      "first_seen_ts": 1797756939.1050498,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797756911037584",
+      "title": "Reynolds chat inspires Kabore's first Wrexham goal",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c8p3v3p5ln52o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c8p3v3p5ln52o",
+      "summary": "Former Manchester City wing-back Issa Kabore reveals he spoke with co-owner Ryan Reynolds before and after Wrexham's 2-1 win over QPR.",
+      "published": "2026-12-20T04:40:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5397/live/3b6aad40-fc31-11f1-9af4-f919084a1bc2.jpg",
+      "first_seen_ts": 1797756939.1050498,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9517540",
+      "title": "BYD Dolphin G DM-i review: The small plug-in hybrid hatchback that thinks it\u2019s a much bigger car",
+      "link": "https://www.glasgowworld.com/lifestyle/cars/byd-dolphin-dm-i-hybrid-hatchback-9517540",
+      "clean_link": "https://www.glasgowworld.com/lifestyle/cars/byd-dolphin-dm-i-hybrid-hatchback-9517540",
+      "summary": "<p>With up to 65 miles of official electric range, a 425-litre boot bigger than a VW Golf\u2019s and prices from \u00a323,990, BYD\u2019s Dolphin G DM-i fills a rare gap in the British small-car market.  </p>",
+      "published": "2026-12-20T08:43:10+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/20/8/07/BYD_Dolphin_Orange__066.jpeg?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
+      "first_seen_ts": 1797756939.1050498,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
