@@ -14,7 +14,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797770410862323",
+      "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o",
+      "summary": "Presenter Gabby Logan recalls the immense pride her late father, football legend Terry Yorath, had for Wales.",
+      "published": "2026-12-20T12:29:35+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/752f/live/1f051700-fc70-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797771332.659115,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
