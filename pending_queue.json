@@ -38,6 +38,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o#8",
+      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o",
+      "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+      "published": "2026-12-20T18:53:52+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e9f/live/bc6d3b20-fca3-11f1-b58d-1b7a227a3a13.jpg",
+      "first_seen_ts": 1797794731.510312,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo#8",
+      "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo",
+      "summary": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
+      "published": "2026-12-20T19:13:16+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aae/live/3cccf690-fc98-11f1-8610-e764a7a3660d.jpg",
+      "first_seen_ts": 1797794731.510312,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -63,6 +89,32 @@
       "published": "2026-12-20T18:02:31+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a34/live/6dc6aa30-fc9c-11f1-8610-e764a7a3660d.jpg",
       "first_seen_ts": 1797792938.3089051,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797794413282687",
+      "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo",
+      "summary": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury.",
+      "published": "2026-12-20T19:13:16+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aae/live/3cccf690-fc98-11f1-8610-e764a7a3660d.jpg",
+      "first_seen_ts": 1797794731.510312,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797794413282684",
+      "title": "Man Utd bottom of the table at Christmas - what does history tell us?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6jrrd7gr1d2o",
+      "summary": "Manchester United are bottom of the Premier League at Christmas - but what does history tell us about the significance of the festive table?",
+      "published": "2026-12-20T18:53:52+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e9f/live/bc6d3b20-fca3-11f1-b58d-1b7a227a3a13.jpg",
+      "first_seen_ts": 1797794731.510312,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
