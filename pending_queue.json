@@ -40,11 +40,39 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797785411552337",
+      "title": "Scratch golfer Drayton reaches third round on debut",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo",
+      "summary": "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.",
+      "published": "2026-12-20T16:17:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12ef/live/c56ebb00-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+      "first_seen_ts": 1797785736.9365127,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9509762",
+      "title": "The \u00a310 Boots fragrance with a distinctly spicy twist for Christmas (aff)",
+      "link": "https://www.glasgowworld.com/recommended/boots-jawhara-oud-velvet-perfume-ps10-christmas-gift-saffron-9509762",
+      "clean_link": "https://www.glasgowworld.com/recommended/boots-jawhara-oud-velvet-perfume-ps10-christmas-gift-saffron-9509762",
+      "summary": "<p>Oud Velvet mixes coriander, saffron and woody fragrance notes and costs \u00a310 online in a selected Boots offer.</p>",
+      "published": "2026-12-20T16:30:53+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/04/13/33/jawhara-oud-velvet-notes-1a020377.jpeg?width=1200&auto=webp&trim=0%2C33%2C0%2C80",
+      "first_seen_ts": 1797785736.9365127,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
