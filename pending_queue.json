@@ -38,6 +38,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo#8",
+      "title": "England still 'miles off' despite SA win - Root",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo",
+      "summary": "England captain Joe Root says his team are still \u201cmiles off\u201d, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+      "published": "2026-12-20T17:47:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21fb/live/e2c1bfe0-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+      "first_seen_ts": 1797789337.4257998,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o#8",
+      "title": "Moyes questions desire as Everton's season continues to drift",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o",
+      "summary": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+      "published": "2026-12-20T17:50:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00b1/live/920a2510-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+      "first_seen_ts": 1797789337.4257998,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
