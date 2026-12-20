@@ -1,71 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o#1",
-      "title": "Root leads England to statement win in South Africa",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o",
-      "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
-      "published": "2026-12-20T14:42:37+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3b/live/142cade0-fc7d-11f1-a601-dfcf3c550564.jpg",
-      "first_seen_ts": 1797780331.6271513,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo#9",
-      "title": "Has Tribe created selection decision? SA-England player ratings",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo",
-      "summary": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
-      "published": "2026-12-20T15:04:09+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/184a/live/53653d40-fc6b-11f1-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1797780331.6271513,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo#8",
-      "title": "Scratch golfer Drayton reaches third round on debut",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo",
-      "summary": "Jack Drayton's decision to pursue a career in darts over golf continues to be vindicated with a stunning win over Jeffrey de Graaf to reach the third round of the PDC World Championship.",
-      "published": "2026-12-20T17:16:08+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12ef/live/c56ebb00-fc8e-11f1-9ed3-398e6ca8259e.jpg",
-      "first_seen_ts": 1797787532.7983325,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo#8",
-      "title": "England still 'miles off' despite SA win - Root",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo",
-      "summary": "England captain Joe Root says his team are still \u201cmiles off\u201d, despite an impressive victory over South Africa in the first Test in Johannesburg.",
-      "published": "2026-12-20T17:47:56+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21fb/live/e2c1bfe0-fc8e-11f1-9ed3-398e6ca8259e.jpg",
-      "first_seen_ts": 1797789337.4257998,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o#8",
-      "title": "Moyes questions desire as Everton's season continues to drift",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o",
-      "summary": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
-      "published": "2026-12-20T17:50:14+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00b1/live/920a2510-fc8e-11f1-9ed3-398e6ca8259e.jpg",
-      "first_seen_ts": 1797789337.4257998,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1797785411552337",
@@ -76,6 +10,45 @@
       "published": "2026-12-20T16:17:31+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12ef/live/c56ebb00-fc8e-11f1-9ed3-398e6ca8259e.jpg",
       "first_seen_ts": 1797785736.9365127,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797789911595236",
+      "title": "Moyes questions desire as Everton's season continues to drift",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6399kvl4re1o",
+      "summary": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
+      "published": "2026-12-20T17:50:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00b1/live/920a2510-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+      "first_seen_ts": 1797791131.7602608,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797789911595234",
+      "title": "England still 'miles off' despite SA win - Root",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo",
+      "summary": "England captain Joe Root says his team are still \u201cmiles off\u201d, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+      "published": "2026-12-20T17:47:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21fb/live/e2c1bfe0-fc8e-11f1-9ed3-398e6ca8259e.jpg",
+      "first_seen_ts": 1797791131.7602608,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797789911595231",
+      "title": "Bristol defeat Harlequins to climb to third in Prem",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cklye02l0w18o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cklye02l0w18o",
+      "summary": "Bristol Bears move up to third in the Prem after holding off Harlequins in a hard-working victory at Ashton Gate.",
+      "published": "2026-12-20T17:01:38+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebab/live/36216180-fc95-11f1-8610-e764a7a3660d.jpg",
+      "first_seen_ts": 1797791131.7602608,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
