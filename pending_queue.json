@@ -1,71 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo#3",
-      "title": "Two men die on M6 after lorry hits broken-down van",
-      "link": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c65yy837vy2zo",
-      "summary": "Police say the two men died after a lorry crashed into their broken-down van on the M6.",
-      "published": "2026-12-20T10:57:06+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/38cc/live/14109440-fbd6-11f1-9a8c-55ba8513df27.jpg",
-      "first_seen_ts": 1797769528.4140131,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo#1",
-      "title": "Seven arrested after teenager injured in suspected shooting",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6lyylvj20ldo",
-      "summary": "Kent Police appeals for witnesses and asks those who saw anything suspicious to contact the force.",
-      "published": "2026-12-20T12:31:31+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5a3/live/6652ea90-b294-11f1-9b18-ad61bef6e34f.jpg",
-      "first_seen_ts": 1797773139.3543413,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo#1",
-      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
-      "link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cjvggrk1g2vgo",
-      "summary": "Its government releases documents dating back to the 16th Century it says support the historic claim.",
-      "published": "2026-12-20T13:11:23+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6beb/live/2243b220-fc6e-11f1-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1797773139.3543413,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo#3",
-      "title": "Two men held after British man's death in Pakistan",
-      "link": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cq8jjly7pmyyo",
-      "summary": "Police say any formal charges against the two men will depend on the outcome of their investigation.",
-      "published": "2026-12-20T12:48:24+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/785e/live/1606ef20-fc5c-11f1-9f6d-4559d999607c.jpg",
-      "first_seen_ts": 1797773139.3543413,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro#1",
-      "title": "William dragging tree with family among festive images as Christmas card released",
-      "link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cwp99rzv8p3ro",
-      "summary": "The photo, one of six taken of the family, shows them preparing to celebrate the upcoming holidays.",
-      "published": "2026-12-20T13:33:23+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60d9/live/27bc7d70-fc7a-11f1-a601-dfcf3c550564.jpg",
-      "first_seen_ts": 1797774945.8543952,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno#3",
       "title": "UK weather: Snow on the way but will it last until Christmas?",
       "link": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
@@ -74,12 +9,39 @@
       "published": "2026-12-20T13:34:53+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da13/live/bab6b680-fc6c-11f1-833b-81c7d06cc3f7.jpg",
       "first_seen_ts": 1797774945.8543952,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797777913265741",
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo",
+      "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+      "published": "2026-12-20T14:42:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+      "first_seen_ts": 1797778544.1719787,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797777913265740",
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o",
+      "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+      "published": "2026-12-20T14:38:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797778544.1719787,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
