@@ -1,4 +1,17 @@
 {
   "date": "2026-12-20",
-  "keys": {}
+  "keys": {
+    "ff8b60d30e0f970d": {
+      "gemini-3.8-flash": {
+        "daily_requests": 1,
+        "exhausted": false
+      }
+    },
+    "7c9375937803a7a0": {
+      "gemini-3.8-flash": {
+        "daily_requests": 1,
+        "exhausted": false
+      }
+    }
+  }
 }
