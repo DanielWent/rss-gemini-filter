@@ -77,6 +77,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cw144zz42exeo#3",
+      "title": "Jordan executes three men over deadly church shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
+      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "published": "2026-12-20T10:57:22+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797765929.6571932,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -102,6 +115,32 @@
       "published": "2026-12-20T10:25:46+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7bd/live/bdbab780-fb97-11f1-a247-4b922bf3ae56.png",
       "first_seen_ts": 1797764134.6651597,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797765910816886",
+      "title": "Jordan executes three men over deadly church shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw144zz42exeo",
+      "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+      "published": "2026-12-20T10:57:22+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797765929.6571932,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797764413905334",
+      "title": "'Get me Foster' - Cacace targets unification bout",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cwm2j21z0zp8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cwm2j21z0zp8o",
+      "summary": "After defending his title against Nick Ball, WBA super-featherweight champion Anthony Cacace expresses his desire to face WBA, WBO and IBF holder O'Shaquie Foster for the undisputed crown next.",
+      "published": "2026-12-20T10:38:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f19/live/2ad0e3a0-fc1d-11f1-b87a-1f584752ee01.jpg",
+      "first_seen_ts": 1797765929.6571932,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
