@@ -1,10 +1,64 @@
 {
   "lenient": [],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797873615739952",
+      "title": "Two rides shut down by inspectors day before Glasgow carnival accident",
+      "link": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o",
+      "summary": "A 44-year-old woman is believed to have suffered life-threatening injuries on the Jumpin' Frog ride, shortly after the carnival opened on Friday.",
+      "published": "2026-12-21T17:15:26+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f2c/live/60f697b0-1203-11ef-82e8-cd354766a224.png",
+      "first_seen_ts": 1797873937.3459175,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797873615739951",
+      "title": "Man charged after almost \u00a3500,000-worth of suspected heroin found",
+      "link": "https://www.bbc.co.uk/news/articles/c9zrrgznz7zeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c9zrrgznz7zeo",
+      "summary": "A 63-year-old man is due to appear in court following a police search in South Queensferry.",
+      "published": "2026-12-21T17:11:38+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4c26/live/a4992890-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+      "first_seen_ts": 1797873937.3459175,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797873615739949",
+      "title": "Price opts to sit out 2027 Premier League Darts",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/ckgjjvq7pq44o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/ckgjjvq7pq44o",
+      "summary": "World number three Gerwyn Price rules himself out of competing in the 2027 Premier League Darts.",
+      "published": "2026-12-21T17:05:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37a3/live/6bb971d0-fd5c-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1797873937.3459175,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9520490",
+      "title": "Top 10 pubs in Glasgow named - is your favourite one of them?",
+      "link": "https://www.glasgowworld.com/news/top-10-pubs-in-glasgow-named-is-your-favourite-one-of-them-9520490",
+      "clean_link": "https://www.glasgowworld.com/news/top-10-pubs-in-glasgow-named-is-your-favourite-one-of-them-9520490",
+      "summary": "<p>The number 1 is also ranked first in the whole of Scotland</p>",
+      "published": "2026-12-21T17:10:03+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2025/03/24/11/30/PotStill-OM-28-copy-1024px.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1797873937.3459175,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
