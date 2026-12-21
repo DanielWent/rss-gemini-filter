@@ -1,6 +1,32 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#1",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "published": "2026-12-21T19:58:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797884734.3864791,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no#5",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "published": "2026-12-21T18:58:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797884734.3864791,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#1",
       "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
       "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
@@ -14,7 +40,47 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797884115019285",
+      "title": "Hotel operator fined over death of man after using contaminated hot tub",
+      "link": "https://www.bbc.co.uk/news/articles/c6vgg401d7ngo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6vgg401d7ngo",
+      "summary": "Brian Douglas Presswell, 60, died two weeks after he fell ill while staying at the Busby Hotel, East Renfrewshire with his new wife in July 2021.",
+      "published": "2026-12-21T20:08:41+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c270/live/5444f690-fd76-11f1-bba7-8df62552dfa9.jpg",
+      "first_seen_ts": 1797884734.3864791,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797884115019284",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "published": "2026-12-21T19:58:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797884734.3864791,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797884115019283",
+      "title": "Two polar bears killed in Iceland after rare sighting in country",
+      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no",
+      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
+      "published": "2026-12-21T18:58:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797884734.3864791,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -41,6 +107,19 @@
       "published": "2026-12-21T19:15:29+00:00",
       "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjQxMGQzNTY1LTlkNGItNDNiMi05OGY2LWM5YTViYTUyYWI0MTo0OGFhMzVlZS05ZDg5LTQ1YzItYjhjYy1hOGNmMDQwMDJhZDA=.?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1797881137.5327225,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9509946",
+      "title": "The Surrey spa where afternoon tea is served in a farmhouse older than the Tudors (aff)",
+      "link": "https://www.glasgowworld.com/recommended/lythe-hill-spa-serves-afternoon-tea-in-a-15th-century-farmhouse-9511713",
+      "clean_link": "https://www.glasgowworld.com/recommended/lythe-hill-spa-serves-afternoon-tea-in-a-15th-century-farmhouse-9511713",
+      "summary": "<p>A former farm near Haslemere has a 16-metre pool and a choice between breakfast and sparkling afternoon tea.  </p>",
+      "published": "2026-12-21T20:11:44+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/16/11/49/voco-Lythe-Hill-Hotel-Spa.jpeg?width=1200&auto=webp&trim=0%2C4%2C3%2C0",
+      "first_seen_ts": 1797884734.3864791,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
