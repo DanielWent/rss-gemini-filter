@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o#1",
+      "title": "Tina Daheley named as new BBC Breakfast host",
+      "link": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o",
+      "summary": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
+      "published": "2026-12-21T11:00:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b00c/live/66a7f3a0-fd2b-11f1-92be-130b135e015a.jpg",
+      "first_seen_ts": 1797852335.5635118,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o#1",
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
       "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
@@ -14,11 +27,65 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797851113917526",
+      "title": "Tina Daheley named as new BBC Breakfast host",
+      "link": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmy88x125nz7o",
+      "summary": "The BBC News and radio presenter is taking the reins after the departure of Naga Munchetty.",
+      "published": "2026-12-21T11:00:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b00c/live/66a7f3a0-fd2b-11f1-92be-130b135e015a.jpg",
+      "first_seen_ts": 1797852335.5635118,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797851113917524",
+      "title": "Man who kicked Celtic fan during mass pitch invasion jailed for 12 months",
+      "link": "https://www.bbc.co.uk/news/articles/cmp33dl6nyr5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmp33dl6nyr5o",
+      "summary": "Jamie Cameron, 29, was seen jumping over advertising boards and onto the pitch at Ibrox pitch after the Old Firm clash in March.",
+      "published": "2026-12-21T10:56:26+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33fa/live/5b218db0-fd2c-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797852335.5635118,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797851113917523",
+      "title": "Tottenham agree to sell Richarlison to Trabzonspor",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o",
+      "summary": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about \u00a310m.",
+      "published": "2026-12-21T10:44:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+      "first_seen_ts": 1797852335.5635118,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9518891",
+      "title": "Irn Bru Carnival had been inspected day before accident",
+      "link": "https://www.glasgowworld.com/news/irn-bru-carnival-had-been-inspected-day-before-accident-9518891",
+      "clean_link": "https://www.glasgowworld.com/news/irn-bru-carnival-had-been-inspected-day-before-accident-9518891",
+      "summary": "<p>Investigation into what led to the accident continues</p>",
+      "published": "2026-12-21T10:58:43+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/20/18/10/PA-86855130.jpeg?width=1200&auto=webp&trim=420%2C5%2C0%2C0",
+      "first_seen_ts": 1797852335.5635118,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
