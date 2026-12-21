@@ -1,5 +1,32 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o#1",
+      "title": "Two rides shut down by inspectors day before Glasgow carnival accident",
+      "link": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crjee28d0pn8o",
+      "summary": "The Health and Safety Executive took enforcement action after \"concerns were identified\" with the Lifting Cyclone Twist and XS Miami rides.",
+      "published": "2026-12-21T17:15:26+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2083/live/58714f40-fb12-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797875735.1089914,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o#9",
+      "title": "Pizza delivery driver Gawlas makes slice of darts history",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o",
+      "summary": "Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship.",
+      "published": "2026-12-21T17:18:26+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4988/live/2aa62240-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+      "first_seen_ts": 1797875735.1089914,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1797873615739952",
@@ -36,6 +63,19 @@
       "published": "2026-12-21T17:05:51+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37a3/live/6bb971d0-fd5c-11f1-83aa-1be806eb3ef7.jpg",
       "first_seen_ts": 1797873937.3459175,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797875118192254",
+      "title": "Pizza delivery driver Gawlas makes slice of darts history",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o",
+      "summary": "Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Championship.",
+      "published": "2026-12-21T17:18:26+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4988/live/2aa62240-fd5e-11f1-bba1-1dc7aaef0ea9.jpg",
+      "first_seen_ts": 1797875735.1089914,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
