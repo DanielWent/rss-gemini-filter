@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1797852619441711",
+        "title": "China threatens 'measures' against US laws to restrict AI chip exports",
+        "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+        "description": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+        "dedup_excerpt": "- Published China has threatened to take \"resolute measures\" ahead of a US vote on new laws to restrict Beijing's access to advanced AI chips, following the scandal at American semiconductor giant Nvidia. The legislation would impose controls on countries that build equipment containing US AI chips, and requirements for firms to track semiconductors to prevent smuggling to restricted nations. Conc",
+        "published": "2026-12-21T11:21:05+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1797660911157976",
         "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
         "link": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo",
@@ -920,15 +932,6 @@
         "description": "The brass lock, found in the sand near Port Talbot, forms part of a 1583 shipwreck treasure hoard.",
         "published": "Tue, 03 Nov 2026 23:02:55 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/799a/live/4864f4f0-d6d5-11f1-a701-fddedf244c16.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c59vz44epvk9o#5",
-        "title": "Young NYC Marathon runner collapses and dies two miles from finish line",
-        "link": "https://www.bbc.co.uk/news/articles/c59vz44epvk9o?at_medium=RSS&at_campaign=rss",
-        "description": "The city medical examiner's office said it is still investigating Rachel Apa's cause of death.",
-        "published": "Tue, 03 Nov 2026 21:17:36 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7db5/live/2033de90-d7c7-11f1-a719-bf3dc3a3d5b5.jpg",
         "published_to_rss": true
       }
     ],
