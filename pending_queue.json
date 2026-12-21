@@ -92,6 +92,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1797891617943294",
+      "title": "TV stars inspired by girl, 10, for Christmas song",
+      "link": "https://www.bbc.co.uk/news/articles/c8lydyw65y0no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c8lydyw65y0no",
+      "summary": "Pete Wicks and Sam Thompson feature in their son, Christmassy, with 10-year-old Florrie.",
+      "published": "2026-12-21T05:45:19+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbe/live/e4e3e1e0-faf4-11f1-80c4-a99833a66197.jpg",
+      "first_seen_ts": 1797891932.5242517,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
