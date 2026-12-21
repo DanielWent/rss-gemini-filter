@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1797890112251917",
+        "title": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
+        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
+        "description": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+        "dedup_excerpt": "- Published The US Congress has passed export legislation imposing controls on countries building equipment with American-made AI chips, and requiring firms to track semiconductors to prevent smuggling to restricted nations. The move comes in the wake of increased concern over whether advanced chips were illegally diverted to China and after Jensen Huang, the CEO of top chip maker Nvidia, revealed",
+        "published": "2026-12-21T21:43:20+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+        "substance_score": 8,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#1",
         "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
         "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
@@ -926,15 +938,6 @@
         "description": "Owners says threats to kill their cats unless they sent money left them angry and terrified.",
         "published": "Wed, 04 Nov 2026 00:44:44 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f2/live/720655d0-d151-11f1-9eb5-811878e0f07d.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c820vz6wyp65o#3",
-        "title": "Graduates are managing AI - but are they learning much else?",
-        "link": "https://www.bbc.co.uk/news/articles/c820vz6wyp65o?at_medium=RSS&at_campaign=rss",
-        "description": "Graduates are spending more time managing AI, but are they missing out on other work experience?",
-        "published": "Wed, 04 Nov 2026 00:04:35 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d9/live/cc0124d0-cd54-11f1-a64c-550be9e3c66b.jpg",
         "published_to_rss": true
       }
     ],

@@ -113,6 +113,10 @@
       "gemini-3.8-flash": {
         "daily_requests": 1,
         "exhausted": false
+      },
+      "gemini-3.7-flash": {
+        "daily_requests": 0,
+        "exhausted": true
       }
     },
     "8d8e6e0c4fccc2bf": {
@@ -129,6 +133,10 @@
         "exhausted": false
       },
       "gemini-4-hydrogen": {
+        "daily_requests": 1,
+        "exhausted": false
+      },
+      "gemini-3.7-flash": {
         "daily_requests": 1,
         "exhausted": false
       }
@@ -169,6 +177,10 @@
       "gemini-2.5-flash": {
         "daily_requests": 0,
         "exhausted": true
+      },
+      "gemini-4-hydrogen": {
+        "daily_requests": 1,
+        "exhausted": false
       }
     },
     "522d41e96dd4fda8": {

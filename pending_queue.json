@@ -66,47 +66,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797890112251917",
-      "title": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
-      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "published": "2026-12-21T21:43:20+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
-      "first_seen_ts": 1797890151.5561395,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797888621240878",
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-      "published": "2026-12-21T21:09:37+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
-      "first_seen_ts": 1797890151.5561395,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797891617943294",
-      "title": "TV stars inspired by girl, 10, for Christmas song",
-      "link": "https://www.bbc.co.uk/news/articles/c8lydyw65y0no?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c8lydyw65y0no",
-      "summary": "Pete Wicks and Sam Thompson feature in their son, Christmassy, with 10-year-old Florrie.",
-      "published": "2026-12-21T05:45:19+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bbe/live/e4e3e1e0-faf4-11f1-80c4-a99833a66197.jpg",
-      "first_seen_ts": 1797891932.5242517,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
