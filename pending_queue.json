@@ -64,9 +64,62 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o#2",
+      "title": "We have a fire station - but there's usually nobody in it to tackle a blaze in our village",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o",
+      "summary": "Many communities rely on stations with on-call staff but often they cannot respond to emergencies.",
+      "published": "2026-12-21T06:27:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97c5/live/750f20a0-fae0-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797841501.660559,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo#9",
+      "title": "Panthers and Jags clinch division titles - NFL week 15",
+      "link": "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo",
+      "summary": "Four NFL teams have now earned a shot at Super Bowl glory after more twists and turns in the play-off race on Sunday.",
+      "published": "2026-12-21T06:41:26+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c077/live/ce3e1170-fcf4-11f1-b462-6bbda1ac84cb.png",
+      "first_seen_ts": 1797841501.660559,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797840611781116",
+      "title": "O'Neill plays down McGregor injury fears - gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmlyylzw9ywjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmlyylzw9ywjo",
+      "summary": "Celtic manager plays down injury fears over captain as Dinamo Bucharest winger retains Scotland hopes.",
+      "published": "2026-12-21T07:51:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b61f/live/2b037990-fd13-11f1-857b-116d6e26972c.png",
+      "first_seen_ts": 1797841501.660559,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797840611781114",
+      "title": "We have a fire station - but there's usually nobody in it to tackle a blaze in our village",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3y0xxxq5jd4o",
+      "summary": "Many communities rely on stations with on-call staff but often they cannot respond to emergencies.",
+      "published": "2026-12-21T06:27:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97c5/live/750f20a0-fae0-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797841501.660559,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -80,6 +133,19 @@
       "published": "2026-12-21T07:30:00+00:00",
       "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjZhMTM2Mzk5LWEwNzgtNDE2NS1hMmY1LTk1ZDMyYzM3YTQ2ZjpjNTk2NmI2MS02NjNkLTQ2ODItOTZkNS1hOTFhNmFlMDY2ODk=.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1797839734.4350405,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9518330",
+      "title": "Maybelline New York introduces two-step CryoBlur routine for long-lasting makeup this festive season",
+      "link": "https://www.glasgowworld.com/must-read/maybelline-new-york-launches-two-step-cryoblur-routine-to-freeze-makeup-in-place-this-festive-season-9518330",
+      "clean_link": "https://www.glasgowworld.com/must-read/maybelline-new-york-launches-two-step-cryoblur-routine-to-freeze-makeup-in-place-this-festive-season-9518330",
+      "summary": "<p>Maybelline's new CryoBlur routine uses an ice-cold blast to freeze makeup in place with a soft-focus, airbrushed finish that lasts from day to night.  </p>",
+      "published": "2026-12-21T08:15:19+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/21/8/05/Maybelline-New-York-CryoBlur-Serum-Makeup-Primer-and-CryoBlur-Setting-Spray.jpg?width=1200&auto=webp&trim=278%2C12%2C630%2C0",
+      "first_seen_ts": 1797841501.660559,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
