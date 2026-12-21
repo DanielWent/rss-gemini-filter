@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno#1",
+        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "link": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno",
+        "description": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+        "dedup_excerpt": "- Published A mosaic dating back to the 4th Century BC has been discovered at the site of an ancient school in northern Greece, where Aristotle is widely believed to have taught Alexander the Great. An excavation at the Royal Gymnasium of Mieza, near the village of Naousa, unearthed the elaborate floor pattern made of thousands of tiny pebbles, Greece's culture ministry said on Monday. The mosaic ",
+        "published": "2026-12-21T17:59:27+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6c6/live/7b8ac180-fd53-11f1-846a-eb263a05727a.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1797852619441711",
         "title": "China threatens 'measures' against US laws to restrict AI chip exports",
         "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
@@ -923,15 +935,6 @@
         "description": "Graduates are spending more time managing AI, but are they missing out on other work experience?",
         "published": "Wed, 04 Nov 2026 00:04:35 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d9/live/cc0124d0-cd54-11f1-a64c-550be9e3c66b.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c69qz9jzq4jro#3",
-        "title": "Code cracked for shipwreck padlock solving 400-year-old mystery",
-        "link": "https://www.bbc.co.uk/news/articles/c69qz9jzq4jro?at_medium=RSS&at_campaign=rss",
-        "description": "The brass lock, found in the sand near Port Talbot, forms part of a 1583 shipwreck treasure hoard.",
-        "published": "Tue, 03 Nov 2026 23:02:55 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/799a/live/4864f4f0-d6d5-11f1-a701-fddedf244c16.jpg",
         "published_to_rss": true
       }
     ],
