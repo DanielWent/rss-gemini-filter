@@ -53,6 +53,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo#1",
+      "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+      "link": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo",
+      "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
+      "published": "2026-12-22T20:27:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84f9/live/71d77790-fe49-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1797972934.030027,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo#9",
+      "title": "Ipswich close to appointing England assistant Barry",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo",
+      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
+      "published": "2026-12-22T20:19:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg",
+      "first_seen_ts": 1797972934.030027,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c8755641ylxeo#5",
       "title": "At least 23 killed in second deadly mudslide in Peru",
       "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
@@ -66,47 +92,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797968112074268",
-      "title": "Aled Jones 'never thought' childhood hit would still be part of Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/cme33wjywn2eo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cme33wjywn2eo",
-      "summary": "The Walking in the Air singer said his career \"went nuts\" after his Top of the Pops debut in 1985.",
-      "published": "2026-12-22T19:18:49+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eab/live/15a12ae0-fe3d-11f1-956f-bf3173795f07.jpg",
-      "first_seen_ts": 1797969352.0805228,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797971118810533",
-      "title": "Deported foosball champ back in UK for Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/cm2006njw6vjo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm2006njw6vjo",
-      "summary": "Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.",
-      "published": "2026-12-22T17:59:58+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a016/live/e0071520-fe2d-11f1-a896-2bc67ff33f80.jpg",
-      "first_seen_ts": 1797971158.824473,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797969621852172",
-      "title": "Man Utd consider move for England striker Toney",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
-      "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
-      "published": "2026-12-22T19:46:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5d/live/d65ac890-fe3d-11f1-956f-bf3173795f07.jpg",
-      "first_seen_ts": 1797971158.824473,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
