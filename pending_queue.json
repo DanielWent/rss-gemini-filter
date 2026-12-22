@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo#1",
+      "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+      "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo",
+      "summary": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
+      "published": "2026-12-22T21:55:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda3/live/414fb740-fe53-11f1-912d-07df3ec805f9.jpg",
+      "first_seen_ts": 1797978339.9521687,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o#1",
       "title": "Severe weather threatens busy US holiday travel",
       "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
@@ -14,67 +27,13 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1797974116031512",
-      "title": "Ireland's Sharpe appeals for return of stolen medals",
-      "link": "https://www.bbc.co.uk/sport/cycling/articles/c60rr8pp7dj2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cycling/articles/c60rr8pp7dj2o",
-      "summary": "Olympic cyclist Alice Sharpe says she feels \"devastated\" after her medals were stolen from her car and appeals for their return.",
-      "published": "2026-12-22T20:42:34+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/960e/live/c21b5e70-fe48-11f1-a920-f130f17cd0c3.jpg",
-      "first_seen_ts": 1797974736.409082,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797975612040194",
-      "title": "Sunderland want Amad return - Wednesday's gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o",
-      "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
-      "published": "2026-12-22T21:18:22+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ff/live/6893cb20-fe49-11f1-b462-6bbda1ac84cb.png",
-      "first_seen_ts": 1797976537.5774155,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1797975612040191",
-      "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno",
-      "summary": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
-      "published": "2026-12-22T17:44:23+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/646d/live/b4043e80-fe28-11f1-8a12-ff4890b186c7.jpg",
-      "first_seen_ts": 1797976537.5774155,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
   "glasgow_world": [],
   "runabc_scotland": [],
-  "google": [
-    {
-      "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "title": "How we got Gemini back to the frontier",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "clean_link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-      "summary": "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.",
-      "published": "2026-12-22T19:20:00+00:00",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Thought_Leadership_Roundtable_O.max-600x600.format-webp.webp",
-      "first_seen_ts": 1797967529.731271,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "google": [],
   "google_sports": [],
   "dcrainmaker": [],
   "the5krunner": []
