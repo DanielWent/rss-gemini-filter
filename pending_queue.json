@@ -1,6 +1,32 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o#1",
+      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o",
+      "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+      "published": "2026-12-22T00:08:36+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/039d/live/54482bb0-fd46-11f1-846a-eb263a05727a.jpg",
+      "first_seen_ts": 1797899135.239583,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo#9",
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
+      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "published": "2026-12-22T00:06:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797899135.239583,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o#1",
       "title": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
@@ -37,6 +63,32 @@
       "published": "2026-12-21T23:02:47+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
       "first_seen_ts": 1797897333.1421416,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797899111225897",
+      "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o",
+      "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+      "published": "2026-12-22T00:08:36+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/039d/live/54482bb0-fd46-11f1-846a-eb263a05727a.jpg",
+      "first_seen_ts": 1797899135.239583,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797899111225895",
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo",
+      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "published": "2026-12-22T00:06:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797899135.239583,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
