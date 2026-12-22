@@ -1,6 +1,73 @@
 {
-  "lenient": [],
-  "strict": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo#5",
+      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+      "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo",
+      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
+      "published": "2026-12-22T16:41:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1797958541.7897804,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo#9",
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+      "published": "2026-12-22T16:30:02+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
+      "first_seen_ts": 1797958541.7897804,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
+  "strict": [
+    {
+      "id": "1797957618353098",
+      "title": "Brook to come out of retirement to face Eubank in Manchester",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno",
+      "summary": "Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.",
+      "published": "2026-12-22T16:37:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efb0/live/dd9bcfd0-fb1f-11f1-bded-df1e127ae3b6.png",
+      "first_seen_ts": 1797958541.7897804,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797957618353096",
+      "title": "Kerr to rejoin Chelsea - just six months after leaving",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+      "published": "2026-12-22T16:30:02+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
+      "first_seen_ts": 1797958541.7897804,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797957618353094",
+      "title": "Bellingham on 'unconditional love' for hometown Dudley",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvp88ezz2l32o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cvp88ezz2l32o",
+      "summary": "Jude Bellingham pays tribute to his family and the community he grew up in after being granted the Freedom of the Borough of Dudley.",
+      "published": "2026-12-22T16:24:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c61/live/28ac7840-fe26-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1797958541.7897804,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -14,6 +81,19 @@
       "published": "2026-12-22T15:27:36+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/22/15/46/gettyimages-1388943864.jpeg?width=1200&auto=webp&trim=0%2C9%2C7%2C0",
       "first_seen_ts": 1797956739.3276176,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9522937",
+      "title": "Vets warn families to keep mince pies out of dogs' reach",
+      "link": "https://www.glasgowworld.com/must-read/vets-warn-families-to-keep-mince-pies-out-of-dogs-reach-9522937",
+      "clean_link": "https://www.glasgowworld.com/must-read/vets-warn-families-to-keep-mince-pies-out-of-dogs-reach-9522937",
+      "summary": "<p>Vets have issued a Christmas warning to families leaving mince pies out for Santa, as new research reveals emergency cases involving dogs suspected of eating grapes, raisins, sultanas or currants more than treble in December.  </p>",
+      "published": "2026-12-22T16:38:56+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/22/16/58/shutterstock_2088333967.jpg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
+      "first_seen_ts": 1797958541.7897804,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
