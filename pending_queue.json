@@ -1,6 +1,32 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo#1",
+      "title": "Sixth man jailed for sexual abuse of Joanne Young",
+      "link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo",
+      "summary": "Mohammed Hassan sexually assaulted Joanne Young at her home in Swindon in February 2023.",
+      "published": "2026-12-22T10:51:34+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
+      "first_seen_ts": 1797936937.205192,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo#9",
+      "title": "Fraser-McGurk hits fastest Big Bash century off 32 balls",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo",
+      "summary": "Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.",
+      "published": "2026-12-22T10:09:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4246/live/7ba90dc0-fde9-11f1-aeca-836e7cd560a6.jpg",
+      "first_seen_ts": 1797936937.205192,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cqzjj9e9jm8do#1",
       "title": "Thousands watch winter solstice Stonehenge sunrise",
       "link": "https://www.bbc.co.uk/news/articles/cqzjj9e9jm8do?at_medium=RSS&at_campaign=rss",
@@ -27,11 +53,51 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797936613906107",
+      "title": "Sixth man jailed for sexual abuse of Joanne Young",
+      "link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo",
+      "summary": "Mohammed Hassan sexually assaulted Joanne Young at her home in Swindon in February 2023.",
+      "published": "2026-12-22T10:47:28+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
+      "first_seen_ts": 1797936937.205192,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797936613906106",
+      "title": "Fraser-McGurk hits fastest Big Bash century off 32 balls",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo",
+      "summary": "Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.",
+      "published": "2026-12-22T10:09:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4246/live/7ba90dc0-fde9-11f1-aeca-836e7cd560a6.jpg",
+      "first_seen_ts": 1797936937.205192,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
   "glasgow_world": [
+    {
+      "id": "9521321",
+      "title": "Young Govanhill musician joins history makers in London\u2019s National Portrait Gallery",
+      "link": "https://www.glasgowworld.com/news/young-govanhill-musician-joins-history-makers-in-londons-national-portrait-gallery-9521321",
+      "clean_link": "https://www.glasgowworld.com/news/young-govanhill-musician-joins-history-makers-in-londons-national-portrait-gallery-9521321",
+      "summary": "<p>\u2018Dream come true\u2019 for celebrated Glaswegian photographer</p>",
+      "published": "2026-12-22T10:40:15+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/22/10/57/Manel-Imagines-the-Future.jpeg?width=1200&auto=webp&trim=574%2C6%2C55%2C0",
+      "first_seen_ts": 1797936937.205192,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
     {
       "id": "9521154",
       "title": "Roamly launches in Great Britain",
