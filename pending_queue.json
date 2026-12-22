@@ -27,6 +27,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o#5",
+      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+      "link": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o",
+      "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
+      "published": "2026-12-22T22:37:13+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8aa/live/f40d58f0-fe45-11f1-a1c3-f32b9e31c188.jpg",
+      "first_seen_ts": 1797983736.806688,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o#1",
       "title": "Severe weather threatens busy US holiday travel",
       "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
@@ -50,6 +63,19 @@
       "published": "2026-12-22T17:14:37+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7511/live/2393de20-2dc0-11f1-b45a-13c2fd78bbe1.jpg",
       "first_seen_ts": 1797981932.5126214,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797983110873998",
+      "title": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+      "link": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o",
+      "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
+      "published": "2026-12-22T22:37:13+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8aa/live/f40d58f0-fe45-11f1-a1c3-f32b9e31c188.jpg",
+      "first_seen_ts": 1797983736.806688,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
