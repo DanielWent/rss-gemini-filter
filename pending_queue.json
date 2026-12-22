@@ -27,7 +27,47 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797929112537299",
+      "title": "Neymar extends contract with Santos",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c3vggw4rvwz7o",
+      "summary": "Neymar ends speculation about his future by signing a new contract until December 2027 with Brazilian club Santos.",
+      "published": "2026-12-22T08:34:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72b/live/895b7c70-fddd-11f1-b2ba-512104b4ad08.jpg",
+      "first_seen_ts": 1797929757.586404,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797929112537298",
+      "title": "Top for Christmas but will 2027 deliver for Boro?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cv622rew623do",
+      "summary": "Middlesbrough can enjoy Christmas at the top of the Championship, but will they  get the Premier League present they crave?",
+      "published": "2026-12-22T08:33:12+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21e0/live/27f6a460-fd37-11f1-bbf3-2f61110603a9.jpg",
+      "first_seen_ts": 1797929757.586404,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797929112537296",
+      "title": "The UFC fighter who also works as a paramedic",
+      "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno",
+      "summary": "UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.",
+      "published": "2026-12-22T08:13:35+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/380f/live/c9125640-fd4c-11f1-846a-eb263a05727a.jpg",
+      "first_seen_ts": 1797929757.586404,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
