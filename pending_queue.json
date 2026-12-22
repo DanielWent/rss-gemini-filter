@@ -77,32 +77,6 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqzjj9e9jm8do#1",
-      "title": "Thousands watch winter solstice Stonehenge sunrise",
-      "link": "https://www.bbc.co.uk/news/articles/cqzjj9e9jm8do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqzjj9e9jm8do",
-      "summary": "The first sunrise after the shortest day of the year was met with cheering crowds and druid ceremonies.",
-      "published": "2026-12-22T09:39:18+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/184b/live/60ad0320-fde7-11f1-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1797933329.3317435,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmzx9907n96vo#3",
-      "title": "How a London insult sparked a Christmas tradition",
-      "link": "https://www.bbc.co.uk/news/articles/cmzx9907n96vo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmzx9907n96vo",
-      "summary": "From angels to peacocks, the story of Regent Street's Christmas lights over seven decades.",
-      "published": "2026-12-22T07:14:47+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ac/live/74fab610-fa63-11f1-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1797935139.366338,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
     }
   ],
   "strict": [],
