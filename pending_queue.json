@@ -1,5 +1,19 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do#5",
+      "title": "Jude Bellingham takes his nan to civic honour ceremony",
+      "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do",
+      "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+      "published": "2026-12-22T13:15:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/77de/live/cd988950-fe0a-11f1-946f-6352b676968a.png",
+      "first_seen_ts": 1797947733.7952993,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
@@ -71,15 +85,15 @@
       "from_embedded_feed": false
     },
     {
-      "id": "9521154",
-      "title": "Roamly launches in Great Britain",
-      "link": "https://www.glasgowworld.com/must-read/roamly-launches-in-great-britain-9521154",
-      "clean_link": "https://www.glasgowworld.com/must-read/roamly-launches-in-great-britain-9521154",
-      "summary": "<p><a href=\"https://edge.prnewswire.com/c/link/?t=0&amp;l=en&amp;o=4849397-1&amp;h=3123675941&amp;u=https%3A%2F%2Fwww.roamly.co.uk%2F&amp;a=Roamly\">Roamly</a> has launched Roamly Off-Rental cover in England, Scotland and Wales. Roamly Off-Rental cover was designed in the UK, rated on UK exposure and placed with Lloyd's of London for the UK market  </p>",
-      "published": "2026-12-22T10:00:08+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/22/9/35/Roamly.jpg?width=1200&auto=webp&trim=144%2C349%2C156%2C301",
-      "first_seen_ts": 1797935139.366338,
-      "stage1_passed": true,
+      "id": "9522067",
+      "title": "Police in Glasgow ask: have you seen this woman?",
+      "link": "https://www.glasgowworld.com/news/police-in-glasgow-ask-have-you-seen-this-woman-9522067",
+      "clean_link": "https://www.glasgowworld.com/news/police-in-glasgow-ask-have-you-seen-this-woman-9522067",
+      "summary": "<p>Fears growing for missing Shaleena\u2019s welfare</p>",
+      "published": "2026-12-22T13:32:03+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/22/13/27/Shaleena-Hunt.png?width=1200&auto=webp&trim=85%2C0%2C86%2C0",
+      "first_seen_ts": 1797947733.7952993,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
