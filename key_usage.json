@@ -171,6 +171,10 @@
       "gemini-4-hydrogen": {
         "daily_requests": 1,
         "exhausted": false
+      },
+      "gemini-3.8-flash": {
+        "daily_requests": 1,
+        "exhausted": false
       }
     },
     "db2eec90e606bab8": {
@@ -207,6 +211,10 @@
         "exhausted": true
       },
       "gemini-4-hydrogen": {
+        "daily_requests": 1,
+        "exhausted": false
+      },
+      "gemini-3.5-flash-lite": {
         "daily_requests": 1,
         "exhausted": false
       }
