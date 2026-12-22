@@ -1,84 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo#5",
-      "title": "Source of Mers virus cases in China remains unexplained",
-      "link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo",
-      "summary": "No link between the people infected has been identified, leading scientists to say the outbreak needs to be managed carefully.",
-      "published": "2026-12-22T18:28:47+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d3a/live/79c24000-fe23-11f1-8a12-ff4890b186c7.jpg",
-      "first_seen_ts": 1797965731.9888945,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o#9",
-      "title": "Ruiz leaves Brighton after only four months",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o",
-      "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-      "published": "2026-12-22T18:54:36+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
-      "first_seen_ts": 1797967529.731271,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm2006njw6vjo#5",
-      "title": "Deported foosball champ back in UK for Christmas",
-      "link": "https://www.bbc.co.uk/news/articles/cm2006njw6vjo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm2006njw6vjo",
-      "summary": "Callum Oakes' family say they are overjoyed he has made it back to County Durham before Christmas.",
-      "published": "2026-12-22T17:59:58+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a016/live/e0071520-fe2d-11f1-a896-2bc67ff33f80.jpg",
-      "first_seen_ts": 1797971158.824473,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o#9",
-      "title": "Man Utd consider move for England striker Toney",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o",
-      "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
-      "published": "2026-12-22T19:46:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5d/live/d65ac890-fe3d-11f1-956f-bf3173795f07.jpg",
-      "first_seen_ts": 1797971158.824473,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo#1",
-      "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
-      "link": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo",
-      "summary": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
-      "published": "2026-12-22T20:27:10+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84f9/live/71d77790-fe49-11f1-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1797972934.030027,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo#9",
-      "title": "Ipswich close to appointing England assistant Barry",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo",
-      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
-      "published": "2026-12-22T20:19:51+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg",
-      "first_seen_ts": 1797972934.030027,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o#1",
       "title": "Severe weather threatens busy US holiday travel",
       "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
@@ -87,7 +9,7 @@
       "published": "2026-12-22T21:24:46+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
       "first_seen_ts": 1797974736.409082,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
@@ -102,6 +24,32 @@
       "published": "2026-12-22T20:42:34+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/960e/live/c21b5e70-fe48-11f1-a920-f130f17cd0c3.jpg",
       "first_seen_ts": 1797974736.409082,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797975612040194",
+      "title": "Sunderland want Amad return - Wednesday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmkgg9l83w00o",
+      "summary": "Sunderland want to re-sign Amad Diallo, Victor Osimhen is interested in joining Manchester United, Johan Manzambi is attracting clubs across Europe, plus more.",
+      "published": "2026-12-22T21:18:22+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29ff/live/6893cb20-fe49-11f1-b462-6bbda1ac84cb.png",
+      "first_seen_ts": 1797976537.5774155,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797975612040191",
+      "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno",
+      "summary": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+      "published": "2026-12-22T17:44:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/646d/live/b4043e80-fe28-11f1-8a12-ff4890b186c7.jpg",
+      "first_seen_ts": 1797976537.5774155,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
