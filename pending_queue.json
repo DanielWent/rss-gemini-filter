@@ -77,9 +77,49 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o#9",
+      "title": "Newcastle centre Hutchison retires aged 28",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o",
+      "summary": "Newcastle Red Bulls centre Cameron Hutchison retires at the age of 28 because of a serious shoulder injury.",
+      "published": "2026-12-22T12:38:44+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0865/live/b1595be0-fdfe-11f1-b16b-6d56b4275ee4.jpg",
+      "first_seen_ts": 1797953140.91757,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797953113921647",
+      "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
+      "link": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o",
+      "summary": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
+      "published": "2026-12-22T15:11:13+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55d8/live/e02afd60-fe18-11f1-8a12-ff4890b186c7.jpg",
+      "first_seen_ts": 1797953140.91757,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797953113921646",
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+      "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+      "published": "2026-12-22T15:02:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68d7/live/11cf1410-fe18-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1797953140.91757,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
