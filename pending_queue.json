@@ -77,9 +77,36 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o#1",
+      "title": "Severe weather threatens busy US holiday travel",
+      "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o",
+      "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+      "published": "2026-12-22T21:24:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+      "first_seen_ts": 1797974736.409082,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797974116031512",
+      "title": "Ireland's Sharpe appeals for return of stolen medals",
+      "link": "https://www.bbc.co.uk/sport/cycling/articles/c60rr8pp7dj2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cycling/articles/c60rr8pp7dj2o",
+      "summary": "Olympic cyclist Alice Sharpe says she feels \"devastated\" after her medals were stolen from her car and appeals for their return.",
+      "published": "2026-12-22T20:42:34+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/960e/live/c21b5e70-fe48-11f1-a920-f130f17cd0c3.jpg",
+      "first_seen_ts": 1797974736.409082,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
