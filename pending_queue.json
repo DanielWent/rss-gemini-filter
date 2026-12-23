@@ -64,6 +64,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3x22ller1dno#1",
+      "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+      "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno",
+      "summary": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
+      "published": "2026-12-23T22:00:01+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ef/live/92d17210-ff12-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798064735.1688337,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -89,6 +102,32 @@
       "published": "2026-12-23T21:25:13+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a6/live/a782a540-ff11-11f1-bf10-d565debcc287.jpg",
       "first_seen_ts": 1798062932.376727,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798064114727580",
+      "title": "Inside King's choice to deliver 'personal' Christmas message from Highgrove",
+      "link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3x22ller1dno",
+      "summary": "The contents of the King's message is being kept under wraps, but the Hawkstone Farmers Choir are set to appear.",
+      "published": "2026-12-23T22:00:01+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ef/live/92d17210-ff12-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798064735.1688337,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798064114727578",
+      "title": "Man Utd push for January Nunez deal - Thursday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6x22ywd0p9mo",
+      "summary": "Manchester United boss Mauricio Pochettino pushing to sign Darwin Nunez, Everton not prepared to sell Michael Keane despite Crystal Palace interest, Liverpool closely monitoring Lamine Camara, plus more.",
+      "published": "2026-12-23T21:39:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/49ca/live/20594340-ff0b-11f1-857b-116d6e26972c.png",
+      "first_seen_ts": 1798064735.1688337,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
