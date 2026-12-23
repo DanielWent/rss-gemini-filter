@@ -64,23 +64,22 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    }
-  ],
-  "strict": [
+    },
     {
-      "id": "1798040110595774",
-      "title": "Why are players complaining of an Ally Pally draught?",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/c8g44q77q4p5o",
-      "summary": "Republic of Ireland's William O'Connor was among the players to complain following draughts they have experienced while playing in the 2027 World Darts Championship.",
-      "published": "2026-12-23T14:04:10+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1c0/live/f451a4c0-fed0-11f1-839e-310ed0f73c2d.jpg",
-      "first_seen_ts": 1798041338.1978214,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o#10",
+      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o",
+      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
+      "published": "2026-12-23T15:59:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg",
+      "first_seen_ts": 1798043142.5308437,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
