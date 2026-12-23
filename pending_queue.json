@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o#10",
+      "title": "England retain Pope for final South Africa Tests",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o",
+      "summary": "England retain Ollie Pope in their squad for the final two Tests in South Africa, a day after he was due to travel home with the Lions.",
+      "published": "2026-12-23T08:45:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/3b63a760-fead-11f1-9254-ef00a0bb8b1e.jpg",
+      "first_seen_ts": 1798017931.5264668,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo#1",
       "title": "Mistletoe claims world record for its super-sized genome",
       "link": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
@@ -27,73 +40,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798013112631684",
-      "title": "Santillan given record seven-year ban over doping offences",
-      "link": "https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/tennis/articles/c3j44dgpv5p2o",
-      "summary": "Japan's Akira Santillan receives a record seven-year suspension by the International Tennis Integrity Agency for doping offences.",
-      "published": "2026-12-23T07:40:33+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1293/live/16684270-fea0-11f1-a986-a1980be45793.jpg",
-      "first_seen_ts": 1798014331.4482837,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798016110894616",
-      "title": "England retain Pope for final South Africa Tests",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o",
-      "summary": "England retain Ollie Pope in their squad for the final two Tests in South Africa, a day after he was due to travel home with the Lions.",
-      "published": "2026-12-23T08:45:50+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7fe/live/3b63a760-fead-11f1-9254-ef00a0bb8b1e.jpg",
-      "first_seen_ts": 1798016131.8361115,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798014612290009",
-      "title": "'My story won't end against a tree in the Czech Republic'",
-      "link": "https://www.bbc.co.uk/sport/motorsport/articles/cmq5vnwz4xq6o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/motorsport/articles/cmq5vnwz4xq6o",
-      "summary": "Liam Regan tells BBC Sport NI about his recovery from a crash in the European Rally Championship, which left him with extensive injuries.",
-      "published": "2026-12-23T08:10:02+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f30a/live/908554d0-fcc5-11f1-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1798016131.8361115,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798014612290007",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vu\u010di\u0107",
-      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o",
-      "summary": "As former governor of the National Bank of Serbia, Dejan \u0160o\u0161ki\u0107 is one of very few from the Student List with experience of running a major state institution.",
-      "published": "2026-12-23T08:03:46+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1798016131.8361115,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798014612290005",
-      "title": "A broken jaw and a thriving business - why is Paul still fighting?",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo",
-      "summary": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
-      "published": "2026-12-23T07:28:17+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f44e/live/dc2b4730-fa1f-11f1-a380-ff5aea4ad335.jpg",
-      "first_seen_ts": 1798016131.8361115,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
