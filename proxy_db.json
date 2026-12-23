@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1798020617826849",
+        "title": "Why new US chip controls will be all but impossible to enforce",
+        "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+        "description": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+        "dedup_excerpt": "- Published Countries around the world have condemned US plans to further restrict the sale of the most powerful AI chips overseas. And in Singapore and Malaysia, countries central to the alleged operation to smuggle Nvidia's chips to China, experts have warned efforts to curb China's access to them will be futile. \"The Chinese are a very determined bunch of people. They will find their own ways o",
+        "published": "2026-12-23T09:57:01+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1797890112251917",
         "title": "US Congress passes AI chip export control legislation in wake of Nvidia scandal",
         "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o",
@@ -929,15 +941,6 @@
         "description": "Gareth Hopkins suffered a cardiac arrest at the 25th mile of the London Marathon in April.",
         "published": "Wed, 04 Nov 2026 05:53:05 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d85a/live/7eba8770-d821-11f1-a9b6-0f4245e849b7.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/cdx8080nq74o#3",
-        "title": "Scammers using AI-generated images of missing pets to demand reward money",
-        "link": "https://www.bbc.co.uk/news/articles/cdx8080nq74o?at_medium=RSS&at_campaign=rss",
-        "description": "Owners says threats to kill their cats unless they sent money left them angry and terrified.",
-        "published": "Wed, 04 Nov 2026 00:44:44 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82f2/live/720655d0-d151-11f1-9eb5-811878e0f07d.jpg",
         "published_to_rss": true
       }
     ],
