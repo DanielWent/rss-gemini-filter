@@ -105,39 +105,25 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798053610620183",
+      "title": "Translator used local dialects in Welsh-dubbed Star Wars",
+      "link": "https://www.bbc.co.uk/news/articles/c6800r0kv7xvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6800r0kv7xvo",
+      "summary": "Star Wars: Gobaith Newydd features the voices of Hollywood stars Matthew Rhys and Rhys Ifans.",
+      "published": "2026-12-23T19:01:26+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ee/live/2999a410-fefa-11f1-b2da-2b3f653cd9b4.jpg",
+      "first_seen_ts": 1798053938.671662,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9525217",
-      "title": "Ewan McGregor joined by Trainspotting pal to serve Christmas dinner for Glasgow charity",
-      "link": "https://www.glasgowworld.com/news/ewan-mcgregor-joins-trainspotting-pals-to-serve-christmas-dinner-for-glasgow-charity-9525217",
-      "clean_link": "https://www.glasgowworld.com/news/ewan-mcgregor-joins-trainspotting-pals-to-serve-christmas-dinner-for-glasgow-charity-9525217",
-      "summary": "<p>Robert Carlyle also on hand to help</p>",
-      "published": "2026-12-23T15:39:12+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/23/14/2026_12_23_14_11_20_630_ewan%2520mcgregor%2520serves%2520up%2520christmas%2520dinner%252016g20.JPG?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1798041338.1978214,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9512665",
-      "title": "Hilton\u2019s winter sale extends into the Easter holidays with up to 20% off hotel stays (aff)",
-      "link": "https://www.glasgowworld.com/recommended/hilton-hotel-sale-extends-into-april-with-up-to-20-off-qualifying-stays-9512665",
-      "clean_link": "https://www.glasgowworld.com/recommended/hilton-hotel-sale-extends-into-april-with-up-to-20-off-qualifying-stays-9512665",
-      "summary": "<p>  Families looking to the Easter holidays have a new reason to start thinking about their spring break</p>",
-      "published": "2026-12-23T16:30:05+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/11/59/Hilton-Nicosia-hotel-pool.jpeg?width=1200&auto=webp&trim=0%2C190%2C0%2C0",
-      "first_seen_ts": 1798044936.3914862,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
