@@ -27,6 +27,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo#2",
+      "title": "In pictures: Clint Eastwood's life on screen and off",
+      "link": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo",
+      "summary": "See images from his most famous films and a life that took him from the Oscars to the White House.",
+      "published": "2026-12-23T02:35:21+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/65ff/live/5ec6ad20-fe7a-11f1-a733-5db001789a5a.jpg",
+      "first_seen_ts": 1797994532.756595,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo#1",
       "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
       "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
@@ -66,7 +79,34 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1797993609132270",
+      "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
+      "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o",
+      "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+      "published": "2026-12-23T02:27:39+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b579/live/d99053a0-8161-11ef-a217-b780a227dde7.jpg",
+      "first_seen_ts": 1797994532.756595,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797993609132269",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described the Trump as the \"best friend of Israel\".",
+      "published": "2026-12-23T02:16:02+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
+      "first_seen_ts": 1797994532.756595,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
