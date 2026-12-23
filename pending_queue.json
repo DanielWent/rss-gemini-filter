@@ -38,6 +38,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo#1",
+      "title": "Girl, 12, finds 700,000-year-old mammoth tooth",
+      "link": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c9m228z88rgdo",
+      "summary": "University of East Anglia experts confirm Jess's discovery belonged to a prehistoric animal.",
+      "published": "2026-12-23T05:57:57+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1310/live/cb1f89e0-fe95-11f1-8324-998d6fbe450e.jpg",
+      "first_seen_ts": 1798010734.6533647,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o#10",
+      "title": "'What happened to us can happen today' -  Man Utd's relegation warning",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o",
+      "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "published": "2026-12-23T06:57:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798010734.6533647,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
