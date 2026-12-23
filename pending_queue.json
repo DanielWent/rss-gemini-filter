@@ -1,6 +1,32 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o#1",
+      "title": "Clint Eastwood: gunslinging Hollywood giant turned Oscar-winning director",
+      "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o",
+      "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+      "published": "2026-12-23T02:19:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b579/live/d99053a0-8161-11ef-a217-b780a227dde7.jpg",
+      "first_seen_ts": 1797992730.604893,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#1",
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described the Trump as the \"best friend of Israel\".",
+      "published": "2026-12-23T02:16:02+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
+      "first_seen_ts": 1797992730.604893,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo#1",
       "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
       "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
