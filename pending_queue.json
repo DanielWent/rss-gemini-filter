@@ -27,6 +27,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798002608807980",
+      "title": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
+      "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o",
+      "summary": "Peers remember Eastwood's prolific career spanning seven decades \u2013 and his friendship behind the scenes.",
+      "published": "2026-12-23T04:51:32+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e614/live/dc588ea0-fe86-11f1-886c-c5c2626c636f.jpg",
+      "first_seen_ts": 1798003534.214519,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
