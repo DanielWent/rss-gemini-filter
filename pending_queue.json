@@ -79,15 +79,15 @@
       "from_embedded_feed": false
     },
     {
-      "id": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o#3",
-      "title": "Final supermoon of 2026 to brighten UK skies tonight",
-      "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o",
-      "summary": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
-      "published": "2026-12-23T09:18:38+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1b8/live/e1234b20-ee35-11f1-9d3a-1beaa81e5006.jpg",
-      "first_seen_ts": 1798044936.3914862,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o#1",
+      "title": "BBC appeals to UN against Iran after being called 'military target'",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o",
+      "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
+      "published": "2026-12-23T19:38:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
+      "first_seen_ts": 1798055753.9185815,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
@@ -115,6 +115,32 @@
       "published": "2026-12-23T19:01:26+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ee/live/2999a410-fefa-11f1-b2da-2b3f653cd9b4.jpg",
       "first_seen_ts": 1798053938.671662,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798055112868349",
+      "title": "BBC appeals to UN against Iran after being called 'military target'",
+      "link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o",
+      "summary": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
+      "published": "2026-12-23T19:38:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d30/live/61ac5590-fef6-11f1-b2da-2b3f653cd9b4.jpg",
+      "first_seen_ts": 1798055753.9185815,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798055112868348",
+      "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o",
+      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3\u20131 in the final of the Saudi Super Cup.",
+      "published": "2026-12-23T19:20:34+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg",
+      "first_seen_ts": 1798055753.9185815,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
