@@ -14,6 +14,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro#10",
+      "title": "Who is in Ballon d'Or contention at halfway point?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro",
+      "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+      "published": "2026-12-23T17:45:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg",
+      "first_seen_ts": 1798048535.808201,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo#10",
+      "title": "Firefighter & guide-dog raiser Soutar battles through",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo",
+      "summary": "Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.",
+      "published": "2026-12-23T17:24:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b11/live/aa650050-fef3-11f1-b2da-2b3f653cd9b4.jpg",
+      "first_seen_ts": 1798048535.808201,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o#3",
       "title": "Final supermoon of 2026 to brighten UK skies tonight",
       "link": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
@@ -27,7 +53,34 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798047611690306",
+      "title": "Man dies in hospital after 'disturbance' on Glasgow street",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy2lgzg9yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmlyy2lgzg9yo",
+      "summary": "The 28-year-old died in hospital after officers were called to the incident in Kelvindale.",
+      "published": "2026-12-23T17:25:12+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf9b/live/10338310-fef5-11f1-b2da-2b3f653cd9b4.png",
+      "first_seen_ts": 1798048535.808201,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798047611690305",
+      "title": "Firefighter & guide-dog raiser Soutar battles through",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo",
+      "summary": "Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.",
+      "published": "2026-12-23T17:24:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b11/live/aa650050-fef3-11f1-b2da-2b3f653cd9b4.jpg",
+      "first_seen_ts": 1798048535.808201,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
