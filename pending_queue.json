@@ -1,5 +1,19 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o#10",
+      "title": "Only eight to go... Ronaldo nears historic landmark with cup final goal",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o",
+      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3\u20131 in the final of the Saudi Super Cup.",
+      "published": "2026-12-23T19:20:34+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg",
+      "first_seen_ts": 1798059334.2290127,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1798052110616566",
