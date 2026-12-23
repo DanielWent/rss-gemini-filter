@@ -40,6 +40,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo#1",
+      "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+      "link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo",
+      "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+      "published": "2026-12-23T00:10:34+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c4a/live/db051d00-f87a-11f1-8602-43a0ec90194e.jpg",
+      "first_seen_ts": 1797985531.6156769,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o#1",
       "title": "Severe weather threatens busy US holiday travel",
       "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
@@ -76,6 +89,32 @@
       "published": "2026-12-22T22:37:13+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d8aa/live/f40d58f0-fe45-11f1-a1c3-f32b9e31c188.jpg",
       "first_seen_ts": 1797983736.806688,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797984614694272",
+      "title": "Why TV prices are beating inflation",
+      "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo",
+      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+      "published": "2026-12-23T00:01:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+      "first_seen_ts": 1797985531.6156769,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1797984614694271",
+      "title": "NBA approves new franchise in Las Vegas",
+      "link": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo",
+      "summary": "The NBA approves a new Las Vegas based franchise after accepting a bid worth a reported $13bn from a group led by Walmart heiress Nancy Walton Laurie and her husband Bill Laurie.",
+      "published": "2026-12-22T23:50:17+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c96a/live/6437cc90-fe60-11f1-8b9c-51a845b9d6e0.jpg",
+      "first_seen_ts": 1797985531.6156769,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
