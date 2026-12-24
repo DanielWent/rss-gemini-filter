@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1798116615502343",
+        "title": "Sale of Meta smart glasses banned in Netherlands",
+        "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+        "description": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+        "dedup_excerpt": "- Published Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled. The tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said. The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the wo",
+        "published": "2026-12-24T12:32:00+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e46/live/2be357a0-ff97-11f1-9dfe-497ae87e6995.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "https://www.bbc.co.uk/news/articles/c5744lpv293jo#2",
         "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
         "link": "https://www.bbc.co.uk/news/articles/c5744lpv293jo",
@@ -938,15 +950,6 @@
         "description": "An unprecedented early weakening of the polar vortex is causing uncertainty amongst experts over the impact it will have on UK weather as Simon King explains.",
         "published": "Fri, 06 Nov 2026 01:22:39 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dca/live/cb01af10-d8ed-11f1-b7ca-cbaa67b24b8c.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c54g14v42ykgo#5",
-        "title": "Altar Stone mystery continues as Stonehenge theory overturned",
-        "link": "https://www.bbc.co.uk/news/articles/c54g14v42ykgo?at_medium=RSS&at_campaign=rss",
-        "description": "It was thought the Stonehenge artefact was from north east Scotland but a new study disputes that.",
-        "published": "Thu, 05 Nov 2026 06:37:54 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b74/live/598ae780-bd55-11ef-bef2-3bd03e619b16.jpg",
         "published_to_rss": true
       }
     ],
