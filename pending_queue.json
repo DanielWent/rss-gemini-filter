@@ -66,6 +66,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o#1",
+      "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "link": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o",
+      "summary": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
+      "published": "2026-12-24T01:50:32+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6467/live/dd9a3520-ff30-11f1-98a3-c1a7b2fcc972.jpg",
+      "first_seen_ts": 1798077333.471378,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo#1",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "published": "2026-12-23T23:54:02+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798077333.471378,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo#1",
       "title": "Severe weather sweeps across US on busiest travel day before Christmas",
       "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
