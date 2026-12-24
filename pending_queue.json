@@ -1,5 +1,32 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr200g58l81yo#5",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "published": "2026-12-24T14:22:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
+      "first_seen_ts": 1798125935.1209505,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmlyygxd8w3go#5",
+      "title": "Boys face attempted murder charges over shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyygxd8w3go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmlyygxd8w3go",
+      "summary": "The pair are also accused of several other crimes following the shooting in Alum Rock.",
+      "published": "2026-12-24T15:13:45+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5e3/live/032f08a0-fef6-11f1-b2da-2b3f653cd9b4.png",
+      "first_seen_ts": 1798125935.1209505,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1798124129689153",
@@ -23,6 +50,19 @@
       "published": "2026-12-24T12:35:23+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/84de/live/9291de50-ff91-11f1-857b-116d6e26972c.png",
       "first_seen_ts": 1798124136.010849,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798125609793364",
+      "title": "Law firm to scrutinise licensing processes after rapist taxi driver row",
+      "link": "https://www.bbc.co.uk/news/articles/cx7vv3meq832o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cx7vv3meq832o",
+      "summary": "A public outcry over the driver keeping his operator's licences led to resignations at Highland Council.",
+      "published": "2026-12-24T15:02:55+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04d3/live/41fe2df0-7944-11f1-bfee-d367081f1131.jpg",
+      "first_seen_ts": 1798125935.1209505,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
