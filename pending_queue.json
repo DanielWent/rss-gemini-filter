@@ -14,15 +14,28 @@
       "from_embedded_feed": false
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cr200g58l81yo#5",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
-      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "published": "2026-12-24T14:22:48+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8da9/live/e0bcb2c0-ff9c-11f1-ac92-95e673322aa2.jpg",
-      "first_seen_ts": 1798125935.1209505,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo#5",
+      "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+      "link": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo",
+      "summary": "More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.",
+      "published": "2026-12-24T17:40:07+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6e7/live/93ef6920-ffaa-11f1-942a-a1fbc94268d0.jpg",
+      "first_seen_ts": 1798138535.9839077,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do#9",
+      "title": "Draper won't make injury comeback in Australia",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do",
+      "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
+      "published": "2026-12-24T18:41:07+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f74f/live/a26500f0-ffc3-11f1-9f13-292da05c728c.jpg",
+      "first_seen_ts": 1798138535.9839077,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
@@ -37,6 +50,19 @@
       "published": "2026-12-24T17:22:30+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4744/live/571af340-fed1-11f1-839e-310ed0f73c2d.jpg",
       "first_seen_ts": 1798136731.011269,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798137607886922",
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "link": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo",
+      "summary": "Mike Dowling and Lindsey Jenkins moved into the caravan after flooding caused by a quarry blast.",
+      "published": "2026-12-24T18:33:42+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbb3/live/5de33e30-ff7b-11f1-8061-f1fe7bbd3e63.jpg",
+      "first_seen_ts": 1798138535.9839077,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
