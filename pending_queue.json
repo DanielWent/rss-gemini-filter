@@ -1,58 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/crz66w6djndjo#2",
-      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-      "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
-      "summary": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-      "published": "2026-12-24T10:01:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3227/live/56e8a890-fee5-11f1-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798109732.2175636,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#9",
-      "title": "Norwich to appoint Tomasson as interim head coach",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do",
-      "summary": "Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.",
-      "published": "2026-12-24T10:36:58+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
-      "first_seen_ts": 1798109732.2175636,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno#1",
-      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
-      "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
-      "summary": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
-      "published": "2026-12-24T10:53:36+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86b8/live/1955d020-ff8a-11f1-9dfe-497ae87e6995.jpg",
-      "first_seen_ts": 1798111541.6750748,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o#9",
-      "title": "'In the dark ages' - or is rugby finally letting stars shine?",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/crkgv7qleyg1o",
-      "summary": "Has a focus on the team ethic held back rugby union as a sport? And is the power of personality starting to shine through?",
-      "published": "2026-12-24T11:18:37+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ce3/live/e0c5f990-f8a1-11f1-bf9a-b5a2f62eb40e.jpg",
-      "first_seen_ts": 1798111541.6750748,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo#1",
       "title": "Australian mainland set for first white Christmas in 20 years",
       "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
@@ -61,7 +9,7 @@
       "published": "2026-12-24T11:29:05+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png",
       "first_seen_ts": 1798113332.3364484,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     },
@@ -74,25 +22,52 @@
       "published": "2026-12-24T09:54:32+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/490d/live/18ff9f20-fdf0-11f1-aeca-836e7cd560a6.jpg",
       "first_seen_ts": 1798113332.3364484,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo#9",
-      "title": "Liverpool favour Fajardo as new technical director",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo",
-      "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
-      "published": "2026-12-24T12:01:03+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg",
-      "first_seen_ts": 1798115136.135593,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798116615502343",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "published": "2026-12-24T12:32:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0e46/live/2be357a0-ff97-11f1-9dfe-497ae87e6995.jpg",
+      "first_seen_ts": 1798116935.8434205,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798116615502341",
+      "title": "Wales flanker Botham signs new Cardiff contract",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gglgvpnm3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c64gglgvpnm3o",
+      "summary": "James Botham joins fellow Wales internationals Ben Thomas and Taine Basham in committing his longer-term future to Cardiff.",
+      "published": "2026-12-24T12:30:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700f/live/c9f58f90-fee7-11f1-b9c5-a5d8fb8034de.jpg",
+      "first_seen_ts": 1798116935.8434205,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798116615502340",
+      "title": "Man charged over \u00a3100,000 cannabis raid",
+      "link": "https://www.bbc.co.uk/news/articles/cw4ggp3x9edvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw4ggp3x9edvo",
+      "summary": "Police say more than 250 cannabis plants had been recovered from the raid in Glasgow.",
+      "published": "2026-12-24T12:28:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c421/live/76d29170-ff94-11f1-9dfe-497ae87e6995.jpg",
+      "first_seen_ts": 1798116935.8434205,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
