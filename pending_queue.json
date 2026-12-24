@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo#9",
+      "title": "Take on BBC Sport's Christmas crossword",
+      "link": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo",
+      "summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+      "published": "2026-12-24T06:27:38+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f2/live/d707ab70-fd6e-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798097131.371785,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo#1",
       "title": "Peru landslide death toll jumps as rescue efforts continue",
       "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
@@ -27,7 +40,47 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798097110223349",
+      "title": "How a small audio drama studio is landing big names",
+      "link": "https://www.bbc.co.uk/news/articles/cmlydqkk7gdko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmlydqkk7gdko",
+      "summary": "Miriam Margolyes, Tom Baker and Alfred Molina are among the stars behind the mic at the Luton studio.",
+      "published": "2026-12-24T06:46:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab78/live/b7979360-ff65-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1798097131.371785,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798097110223348",
+      "title": "Tracy Beaker star's struggle with perimenopause at 34",
+      "link": "https://www.bbc.co.uk/news/articles/c5n4e0ede7ewo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5n4e0ede7ewo",
+      "summary": "Dani Harmer says an important lesson has been to have the confidence to advocate for herself.",
+      "published": "2026-12-24T06:28:22+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/156f/live/bf460550-f8cc-11f1-9c22-6372077a69e0.jpg",
+      "first_seen_ts": 1798097131.371785,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798097110223345",
+      "title": "Oh yes it is! Panto proving a lifeline for theatres",
+      "link": "https://www.bbc.co.uk/news/articles/cm0ev3nd7qqgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm0ev3nd7qqgo",
+      "summary": "Every boo and cheer, and every ticket sold, gives support throughout the year, theatres tell the BBC.",
+      "published": "2026-12-24T06:24:36+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7999/live/feddcb50-fae1-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "first_seen_ts": 1798097131.371785,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
