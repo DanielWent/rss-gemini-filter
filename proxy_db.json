@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "https://www.bbc.co.uk/news/articles/c5744lpv293jo#2",
+        "title": "Grotto believed to be birthplace of Jesus gets first makeover for 600 years",
+        "link": "https://www.bbc.co.uk/news/articles/c5744lpv293jo",
+        "description": "Restoration work at one of Christianity's holiest sites is expected to be completed by mid-2027.",
+        "dedup_excerpt": "- Published Underneath the splendid 6th Century basilica of the Nativity Church in Bethlehem lies the older, tiny, rocky cave where it is believed the story of Christmas began two millennia ago. And this year - for the first time in about 600 years - urgently needed work has been going on to restore this place loaded with spiritual and historic meaning. As Christian pilgrims file past, stooping to",
+        "published": "2026-12-24T06:01:20+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10c4/live/afd181a0-fd75-11f1-bba7-8df62552dfa9.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1798029615786052",
         "title": "Anthropic AI agents could lie, cheat and bypass safety controls, says independent report",
         "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
@@ -935,15 +947,6 @@
         "description": "It was thought the Stonehenge artefact was from north east Scotland but a new study disputes that.",
         "published": "Thu, 05 Nov 2026 06:37:54 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b74/live/598ae780-bd55-11ef-bef2-3bd03e619b16.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "1793835318628615",
-        "title": "Typhoons batter East Asia as El Ni\u00f1o makes Pacific 'burn with fever'",
-        "link": "https://www.bbc.co.uk/news/articles/cw33kgj7nkemo?at_medium=RSS&at_campaign=rss",
-        "description": "Even for countries where typhoons are a way of life, the last few months have brought unusually wild weather.",
-        "published": "Thu, 05 Nov 2026 00:12:47 +0100",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30ea/live/eaa602a0-d75b-11f1-8f6b-d71817972456.jpg",
         "published_to_rss": true
       }
     ],
