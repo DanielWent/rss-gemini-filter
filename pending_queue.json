@@ -27,47 +27,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798131616957079",
-      "title": "Glen Hansard commemorated in Christmas Eve busk",
-      "link": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo",
-      "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
-      "published": "2026-12-24T16:48:30+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg",
-      "first_seen_ts": 1798133138.1551578,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798131616957076",
-      "title": "Man arrested after teenager found fatally stabbed at car accident scene",
-      "link": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmd66vw04228o",
-      "summary": "Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.",
-      "published": "2026-12-24T16:28:41+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44cf/live/07caad90-ffb6-11f1-8339-b1ccc0a8b0b9.jpg",
-      "first_seen_ts": 1798133138.1551578,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798131616957074",
-      "title": "Former homeless man to run 112 miles for YMCA",
-      "link": "https://www.bbc.co.uk/news/articles/c6vg2xzge8zxo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6vg2xzge8zxo",
-      "summary": "James Armstrong hopes to raise \u00a31,000 for the YMCA which has helped rebuild his life.",
-      "published": "2026-12-24T15:54:25+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3993/live/a5128510-fa2e-11f1-89f2-4ff09550d950.jpg",
-      "first_seen_ts": 1798133138.1551578,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
