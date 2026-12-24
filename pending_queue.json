@@ -38,6 +38,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo#5",
+      "title": "Musicians' emotional tribute to Glen Hansard at Christmas Eve busk",
+      "link": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo",
+      "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
+      "published": "2026-12-24T18:44:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/26e2/live/d2f304d0-ffa3-11f1-ac92-95e673322aa2.jpg",
+      "first_seen_ts": 1798140335.2480488,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o#9",
+      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o",
+      "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
+      "published": "2026-12-24T18:59:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png",
+      "first_seen_ts": 1798140335.2480488,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -66,6 +92,32 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798139113836507",
+      "title": "Draper won't make injury comeback in Australia",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do",
+      "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
+      "published": "2026-12-24T18:41:07+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f74f/live/a26500f0-ffc3-11f1-9f13-292da05c728c.jpg",
+      "first_seen_ts": 1798140335.2480488,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798139113836505",
+      "title": "Sharon Osbourne donation feeds hundreds at Christmas meal",
+      "link": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq5yy013x02jo",
+      "summary": "More than 300 people have been served a free Christmas eve meal at Birmingham's New Street Station.",
+      "published": "2026-12-24T17:40:07+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e6e7/live/93ef6920-ffaa-11f1-942a-a1fbc94268d0.jpg",
+      "first_seen_ts": 1798140335.2480488,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
@@ -81,6 +133,19 @@
       "published": "2026-12-24T16:30:35+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/18/11/44/The-Original-Tour-2.jpeg?width=1200&auto=webp&trim=0%2C5%2C4%2C0",
       "first_seen_ts": 1798131329.7716825,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9520012",
+      "title": "I\u2019ve visited some of the UK\u2019s best spas \u2013 here are 10 you can book through Spabreaks.com",
+      "link": "https://www.glasgowworld.com/recommended/spabreakscom-best-uk-spa-hotels-luxury-spa-breaks-uk-spa-days-spa-gift-vouchers-travel-9524024",
+      "clean_link": "https://www.glasgowworld.com/recommended/spabreakscom-best-uk-spa-hotels-luxury-spa-breaks-uk-spa-days-spa-gift-vouchers-travel-9524024",
+      "summary": "<p>From countryside retreats with spectacular outdoor pools to luxurious thermal spas, these are 10 destinations I've visited and would happily return to, all bookable through Spabreaks.com.</p>",
+      "published": "2026-12-24T19:00:57+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/22/13/49/Spa-Montage-NW.jpeg?width=1200&auto=webp&trim=0%2C19%2C0%2C236",
+      "first_seen_ts": 1798140335.2480488,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
