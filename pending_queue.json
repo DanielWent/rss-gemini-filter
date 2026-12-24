@@ -40,7 +40,34 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798085109270863",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo",
+      "summary": "Heavy rains linked to El Ni\u00f1o caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
+      "published": "2026-12-24T03:38:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+      "first_seen_ts": 1798086348.9018745,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798085109270862",
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
+      "published": "2026-12-24T03:20:17+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+      "first_seen_ts": 1798086348.9018745,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
