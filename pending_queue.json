@@ -79,6 +79,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798151106543514",
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "link": "https://www.bbc.co.uk/news/articles/c96228krg7leo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c96228krg7leo",
+      "summary": "A Scots-based scientist is spending her Christmas Day working on Christmas Island.",
+      "published": "2026-12-24T22:02:12+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92ee/live/5a58e6b0-ffc2-11f1-b462-6bbda1ac84cb.png",
+      "first_seen_ts": 1798151139.0640562,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
