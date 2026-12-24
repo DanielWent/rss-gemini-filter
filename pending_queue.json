@@ -1,6 +1,45 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o#1",
+      "title": "Drone restrictions introduced at over 150 UK defence sites",
+      "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o",
+      "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+      "published": "2026-12-24T00:00:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
+      "first_seen_ts": 1798071935.0255916,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko#1",
+      "title": "Notable deaths 2026",
+      "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko",
+      "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+      "published": "2026-12-24T00:09:06+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png",
+      "first_seen_ts": 1798071935.0255916,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o#1",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o",
+      "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "published": "2026-12-23T23:00:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
+      "first_seen_ts": 1798071935.0255916,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo#1",
       "title": "Severe weather sweeps across US on busiest travel day before Christmas",
       "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
@@ -14,47 +53,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798070111115708",
-      "title": "'Shark or seal?' - Sanderson on Sale's form turnaround",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c50mmzv7z930o",
-      "summary": "Alex Sanderson has challenged his team to adopt the mindset of a predator as they seek a top-four Prem spot.",
-      "published": "2026-12-23T23:43:57+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94da/live/99bd6650-ff27-11f1-bc76-03f2d107c95c.jpg",
-      "first_seen_ts": 1798070133.8872027,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798070111115707",
-      "title": "US-China trade truce extended by six months, Bessent says",
-      "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "published": "2026-12-23T23:38:51+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg",
-      "first_seen_ts": 1798070133.8872027,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798070111115706",
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-      "link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno",
-      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-      "published": "2026-12-23T23:00:52+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa94/live/b1960f40-faa7-11f1-85a8-35c443523bff.jpg",
-      "first_seen_ts": 1798070133.8872027,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
