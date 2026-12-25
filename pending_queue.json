@@ -51,9 +51,36 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#8",
+      "title": "Tribe out of tour after Christmas Eve eye surgery",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo",
+      "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England\u2019s tour of South Africa after having an eye operation on Christmas Eve.",
+      "published": "2026-12-25T09:43:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
+      "first_seen_ts": 1798192540.812206,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798191606693149",
+      "title": "Your pictures of Scotland: 18-25 December",
+      "link": "https://www.bbc.co.uk/news/articles/cvp868ng4d0ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cvp868ng4d0ro",
+      "summary": "A selection of photographs submitted to BBC Scotland News from around the country this week.",
+      "published": "2026-12-25T09:26:00+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb0/live/28016b00-fe01-11f1-b16b-6d56b4275ee4.jpg",
+      "first_seen_ts": 1798192540.812206,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
