@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1798203619066873",
+        "title": "China threatens reprisals as Trump says he'll sign chip controls law",
+        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+        "description": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+        "dedup_excerpt": "- Published China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law. Late on Thursday, President Trump said \"I'll sign it\" after Congress passed the legislation earlier in the week. It means chip exports face tighter licensing conditions, requirements to keep track of their locations and more controls on ch",
+        "published": "2026-12-25T12:50:42+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1798116615502343",
         "title": "Sale of Meta smart glasses banned in Netherlands",
         "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
@@ -941,15 +953,6 @@
         "description": "MPs and peers have urged retailers to remove AI toys from sale ahead of Black Friday and Christmas.",
         "published": "Fri, 06 Nov 2026 06:08:49 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d8a/live/8115c650-d9b2-11f1-bbc7-9574ed12e2df.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/weather/articles/cwyvrz09mnd6o#5",
-        "title": "Could the earliest weakening of the polar vortex on record bring UK snow?",
-        "link": "https://www.bbc.co.uk/weather/articles/cwyvrz09mnd6o?at_medium=RSS&at_campaign=rss",
-        "description": "An unprecedented early weakening of the polar vortex is causing uncertainty amongst experts over the impact it will have on UK weather as Simon King explains.",
-        "published": "Fri, 06 Nov 2026 01:22:39 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dca/live/cb01af10-d8ed-11f1-b7ca-cbaa67b24b8c.jpg",
         "published_to_rss": true
       }
     ],
