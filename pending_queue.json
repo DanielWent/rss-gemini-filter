@@ -64,6 +64,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo#1",
+      "title": "UK records its mildest Christmas Day morning on record",
+      "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo",
+      "summary": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
+      "published": "2026-12-25T09:58:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fde5/live/5ef081b0-003a-11f2-9235-edd8aa5f59ac.jpg",
+      "first_seen_ts": 1798194330.458525,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -76,6 +89,19 @@
       "published": "2026-12-25T09:26:00+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb0/live/28016b00-fe01-11f1-b16b-6d56b4275ee4.jpg",
       "first_seen_ts": 1798192540.812206,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798193109702344",
+      "title": "Tribe out of tour after Christmas Eve eye surgery",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo",
+      "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England\u2019s tour of South Africa after having an eye operation on Christmas Eve.",
+      "published": "2026-12-25T09:43:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
+      "first_seen_ts": 1798194330.458525,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
