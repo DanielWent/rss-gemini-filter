@@ -27,7 +27,34 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798212617726265",
+      "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+      "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o",
+      "summary": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
+      "published": "2026-12-25T15:19:36+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0b/live/6bd393c0-fec0-11f1-b629-6b90790b66f4.jpg",
+      "first_seen_ts": 1798214134.7189195,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798212617726264",
+      "title": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
+      "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o",
+      "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
+      "published": "2026-12-25T15:15:38+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798214134.7189195,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
