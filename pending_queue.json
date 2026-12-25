@@ -1,71 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo#4",
-      "title": "Man, 18, dies after being hit by police car",
-      "link": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo",
-      "summary": "The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.",
-      "published": "2026-12-24T20:20:43+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8e2/live/46bd5a80-ffc9-11f1-917d-9db92e78d1e1.jpg",
-      "first_seen_ts": 1798183545.4849489,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo#8",
-      "title": "What is it like to play sport on Christmas Day?",
-      "link": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo",
-      "summary": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
-      "published": "2026-12-25T08:13:50+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28a6/live/d7a8a740-feeb-11f1-9d10-b1d652b84ce0.jpg",
-      "first_seen_ts": 1798187139.3032384,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo#8",
-      "title": "The 26 best sports photos of 2026 - and the stories behind them",
-      "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo",
-      "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-      "published": "2026-12-25T08:35:33+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bc8/live/1d165370-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798188936.1277182,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#8",
-      "title": "BBC Sport's big cricket quiz of the year",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo",
-      "summary": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
-      "published": "2026-12-25T08:25:35+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4d4/live/dffea820-fe16-11f1-946f-6352b676968a.jpg",
-      "first_seen_ts": 1798188936.1277182,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#8",
-      "title": "Tribe out of tour after Christmas Eve eye surgery",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo",
-      "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England\u2019s tour of South Africa after having an eye operation on Christmas Eve.",
-      "published": "2026-12-25T09:43:10+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
-      "first_seen_ts": 1798192540.812206,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo#1",
       "title": "UK records its mildest Christmas Day morning on record",
       "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
@@ -74,7 +9,7 @@
       "published": "2026-12-25T09:58:08+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fde5/live/5ef081b0-003a-11f2-9235-edd8aa5f59ac.jpg",
       "first_seen_ts": 1798194330.458525,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
@@ -102,6 +37,19 @@
       "published": "2026-12-25T09:43:10+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
       "first_seen_ts": 1798194330.458525,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798196112983967",
+      "title": "UK records its mildest Christmas Day morning on record",
+      "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo",
+      "summary": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
+      "published": "2026-12-25T10:48:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fde5/live/5ef081b0-003a-11f2-9235-edd8aa5f59ac.jpg",
+      "first_seen_ts": 1798196129.138806,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
