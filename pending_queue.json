@@ -1,19 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno#1",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
-      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "published": "2026-12-24T20:56:02+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b43/live/6ef62210-ffd4-11f1-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798147536.9435773,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o#1",
       "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
@@ -22,7 +9,7 @@
       "published": "2026-12-24T21:22:33+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
       "first_seen_ts": 1798149346.3927815,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     },
@@ -35,7 +22,7 @@
       "published": "2026-12-24T20:54:43+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
       "first_seen_ts": 1798149346.3927815,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     },
@@ -48,33 +35,7 @@
       "published": "2026-12-24T22:28:24+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e59/live/7802c5b0-ffe4-11f1-857b-116d6e26972c.jpg",
       "first_seen_ts": 1798152933.1561751,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo#8",
-      "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
-      "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo",
-      "summary": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
-      "published": "2026-12-24T22:41:12+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/bc297d80-ffe7-11f1-bbfa-9bd082d2a0da.jpg",
-      "first_seen_ts": 1798152933.1561751,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo#8",
-      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo",
-      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-      "published": "2026-12-24T23:02:45+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
-      "first_seen_ts": 1798154733.974883,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
@@ -102,6 +63,32 @@
       "published": "2026-12-24T23:02:45+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png",
       "first_seen_ts": 1798154733.974883,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798157110179502",
+      "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+      "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o",
+      "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+      "published": "2026-12-25T00:02:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1798158331.2697384,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798157110179501",
+      "title": "Paul knocked out before farcical KSI confrontation",
+      "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo",
+      "summary": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+      "published": "2026-12-24T23:52:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4833/live/bde21e70-fff1-11f1-aa45-d19e6619669c.jpg",
+      "first_seen_ts": 1798158331.2697384,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
