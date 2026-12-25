@@ -79,60 +79,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798163108774206",
-      "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-      "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o",
-      "summary": "How much attention did you pay to what happened in the world between January and March 2026?",
-      "published": "2026-12-25T01:25:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bfe/live/88fc3710-f94b-11f1-a177-cdd300155b36.jpg",
-      "first_seen_ts": 1798163752.2118325,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798164608158608",
-      "title": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
-      "link": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o",
-      "summary": "Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.",
-      "published": "2026-12-25T02:05:23+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1887/live/154308b0-f984-11f1-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798165544.384505,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798164608158607",
-      "title": "Royal Family to attend traditional Christmas service at Sandringham",
-      "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o",
-      "summary": "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.",
-      "published": "2026-12-25T01:59:32+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e766/live/7429c120-ffab-11f1-942a-a1fbc94268d0.jpg",
-      "first_seen_ts": 1798165544.384505,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798164608158606",
-      "title": "The Nairobi roundabout home to 50 churches",
-      "link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crq88298l0nlo",
-      "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
-      "published": "2026-12-25T00:09:13+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4781/live/1e7b2140-ffb7-11f1-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798165544.384505,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
