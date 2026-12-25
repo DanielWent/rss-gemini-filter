@@ -14,6 +14,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo#8",
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo",
+      "summary": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+      "published": "2026-12-25T12:02:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c63/live/63ec5b10-ff65-11f1-9898-dd7b9c3a0ba8.jpg",
+      "first_seen_ts": 1798201532.6955023,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o#8",
+      "title": "When England's players held a Christmas panto",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o",
+      "summary": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
+      "published": "2026-12-25T12:04:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb3b/live/b31c53b0-fe21-11f1-8a12-ff4890b186c7.jpg",
+      "first_seen_ts": 1798201532.6955023,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo#1",
       "title": "UK records its mildest Christmas Day morning on record",
       "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
@@ -84,7 +110,34 @@
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9513173",
+      "title": "The Christmas Day hotel sale giving travellers until April to take a discounted break",
+      "link": "https://www.glasgowworld.com/recommended/hilton-christmas-day-sale-hotel-breaks-winter-spring-9513173",
+      "clean_link": "https://www.glasgowworld.com/recommended/hilton-christmas-day-sale-hotel-breaks-winter-spring-9513173",
+      "summary": "<p>With the family gathered together over Christmas, it\u2019s the perfect time to talk about holidays </p>",
+      "published": "2026-12-25T12:15:43+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/08/17/31/One-of-the-pools-at-the-Conrad-Athens-The-Ilisian-hotel.jpeg?width=1200&auto=webp&trim=0%2C271%2C0%2C0",
+      "first_seen_ts": 1798201532.6955023,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9511164",
+      "title": "The \u00a354 difference between two giffgaff SIMs that give new phone owners the same data (aff)",
+      "link": "https://www.glasgowworld.com/recommended/two-giffgaff-50gb-plans-come-with-a-54-difference-9511164",
+      "clean_link": "https://www.glasgowworld.com/recommended/two-giffgaff-50gb-plans-come-with-a-54-difference-9511164",
+      "summary": "<p>  The cheaper of the two monthly bills comes with an 18-month commitment, although the data allowance can change.  </p>",
+      "published": "2026-12-25T12:00:14+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/10/13/cs-5180ab58-f595-47f3-986d-27fbdc3f7b01.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1798201532.6955023,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
