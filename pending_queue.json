@@ -38,9 +38,62 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo#1",
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+      "published": "2026-12-26T13:45:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0592/live/f973eea0-012c-11f2-b23c-992667df8a33.jpg",
+      "first_seen_ts": 1798295130.863703,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798294810690785",
+      "title": "Boxing Day sales off to steady start, early data suggests",
+      "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo",
+      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+      "published": "2026-12-26T13:45:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0592/live/f973eea0-012c-11f2-b23c-992667df8a33.jpg",
+      "first_seen_ts": 1798295130.863703,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798294810690781",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
+      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "published": "2026-12-26T00:02:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2883/live/b458ef40-ffca-11f1-857b-116d6e26972c.png",
+      "first_seen_ts": 1798295130.863703,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798293310177609",
+      "title": "England captain Root returns after injury scare",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o",
+      "summary": "England captain Joe Root is able to return after a huge injury scare on the first day of the second Test against South Africa.",
+      "published": "2026-12-26T13:53:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/52e1/live/76a433b0-012f-11f2-b23c-992667df8a33.jpg",
+      "first_seen_ts": 1798295130.863703,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
