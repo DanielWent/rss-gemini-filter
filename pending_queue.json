@@ -53,7 +53,34 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798306813921238",
+      "title": "Six-try Bristol beat Newcastle to go top of Prem",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o",
+      "summary": "Bristol clinch a bonus point 36-14 win over Newcastle Red Bulls to move top of the Prem table.",
+      "published": "2026-12-26T17:20:21+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aeb9/live/bd9f4260-014c-11f2-b31d-41f86b6a9378.jpg",
+      "first_seen_ts": 1798307752.9389427,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798306813921237",
+      "title": "Dragons end 22-game losing streak against Cardiff",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/c5744x712kw4o",
+      "summary": "Dragons strike late to end nightmare 22-game losing streak against rivals Cardiff at Rodney Parade in the United Rugby Championship.",
+      "published": "2026-12-26T17:15:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ad1/live/2eee4cc0-014f-11f2-b31d-41f86b6a9378.jpg",
+      "first_seen_ts": 1798307752.9389427,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
