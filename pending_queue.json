@@ -92,6 +92,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798271108599357",
+      "title": "Drink-driving killed my little brother and tore a hole in our family",
+      "link": "https://www.bbc.co.uk/news/articles/cqvg2l4wj2lzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqvg2l4wj2lzo",
+      "summary": "Aled Bowen's sister says her family can't 'escape' the death of her 18-year-old brother.",
+      "published": "2026-12-26T07:38:28+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32f8/live/e2c2b870-00fb-11f2-9fda-af631b32ebf6.jpg",
+      "first_seen_ts": 1798271735.67571,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
