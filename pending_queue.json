@@ -66,6 +66,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798323310094550",
+      "title": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo",
+      "summary": "How Newcastle and Man City players rated following their Premier League match.",
+      "published": "2026-12-26T22:00:02+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fcd/live/699a5180-0171-11f2-b118-b398feeac5c9.jpg",
+      "first_seen_ts": 1798323932.3730633,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
