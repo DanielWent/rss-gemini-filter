@@ -40,7 +40,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798278608739289",
+      "title": "How sailing trips inspired Scottish knits",
+      "link": "https://www.bbc.co.uk/news/articles/cw4gn85j4226o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw4gn85j4226o",
+      "summary": "Rebecca Clow takes inspiration from places and her trips to them for her knitwear designs.",
+      "published": "2026-12-26T09:27:47+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9344/live/f28a8370-fa69-11f1-8b0a-d9efddd337e5.jpg",
+      "first_seen_ts": 1798278934.987252,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
