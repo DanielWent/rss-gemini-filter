@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko#3",
+      "title": "Dad and son rescued from beach mud on Christmas Day",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko",
+      "summary": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.",
+      "published": "2026-12-26T09:29:57+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/822e/live/b4ef9960-011c-11f2-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798287950.3394022,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo#1",
       "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
       "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
@@ -14,7 +27,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798287311603076",
+      "title": "Dad and son rescued from beach mud on Christmas Day",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko",
+      "summary": "The pair were found stuck in deep mud off Charmouth Beach at Cains Folly in Dorset.",
+      "published": "2026-12-26T09:29:57+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/822e/live/b4ef9960-011c-11f2-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798287950.3394022,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -45,6 +72,19 @@
       "scrape_attempts": 0,
       "from_embedded_feed": false,
       "embedded_fallback_text": "With festive errands out of the way, I\u2019ve used the quiet Christmas lull to dig into the real-world cost of buying a Fiat 600 Petrol Manual. From \u00a35,500 pre-registered discounts to sub-\u00a3300 monthlies\u2014and why a 6.1% bank loan beats high-APR dealer finance\u2014here is how the numbers stack up."
+    },
+    {
+      "id": "9514791",
+      "title": "Boxing Day holiday hunters offered up to 20% off Hilton hotels across three regions (aff)",
+      "link": "https://www.glasgowworld.com/recommended/boxing-day-hilton-sale-hotel-holidays-2027-9514791",
+      "clean_link": "https://www.glasgowworld.com/recommended/boxing-day-hilton-sale-hotel-holidays-2027-9514791",
+      "summary": "<p>The hotel group is offering discounts for qualifying weekend stays into spring, including destinations overseas.</p>",
+      "published": "2026-12-26T12:13:37+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/14/11/59/Hilton-Nicosia-hotel-pool.jpeg?width=1200&auto=webp&trim=0%2C190%2C0%2C0",
+      "first_seen_ts": 1798287950.3394022,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "runabc_scotland": [],
