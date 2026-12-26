@@ -1,60 +1,6 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo#4",
-      "title": "German voice actors fear being dubbed out of existence by AI",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
-      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "published": "2026-12-26T00:15:05+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
-      "first_seen_ts": 1798248328.7698524,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1798245610968724",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
-      "summary": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
-      "published": "2026-12-26T00:15:05+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
-      "first_seen_ts": 1798246533.9796486,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798245610968723",
-      "title": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-      "link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o",
-      "summary": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
-      "published": "2026-12-26T00:00:17+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89bf/live/4b8ef2b0-ffbc-11f1-a578-fdf7a44aa0ac.jpg",
-      "first_seen_ts": 1798246533.9796486,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798254611925583",
-      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-      "link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do",
-      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-      "published": "2026-12-26T02:46:24+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798255534.7013762,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
