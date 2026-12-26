@@ -1,6 +1,32 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o#1",
+      "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
+      "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o",
+      "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+      "published": "2026-12-26T16:34:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8e8/live/e970ea20-0141-11f2-a84a-8b8cbb0ee789.jpg",
+      "first_seen_ts": 1798304131.4198542,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo#10",
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
+      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+      "published": "2026-12-26T16:28:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
+      "first_seen_ts": 1798304131.4198542,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o#3",
       "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
       "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss",
@@ -37,6 +63,32 @@
       "published": "2026-12-26T14:23:03+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f464/live/deeb7840-0128-11f2-b23c-992667df8a33.jpg",
       "first_seen_ts": 1798302339.8830612,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798303812188198",
+      "title": "Harry Potter streamed by 2.7m on day one as UK Christmas viewing falls on TV channels",
+      "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o",
+      "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
+      "published": "2026-12-26T16:34:51+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f8e8/live/e970ea20-0141-11f2-a84a-8b8cbb0ee789.jpg",
+      "first_seen_ts": 1798304131.4198542,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798303812188196",
+      "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo",
+      "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
+      "published": "2026-12-26T16:28:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
+      "first_seen_ts": 1798304131.4198542,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
