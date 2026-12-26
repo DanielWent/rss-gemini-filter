@@ -1,45 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo#3",
-      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-      "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
-      "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-      "published": "2026-12-26T08:34:20+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-      "first_seen_ts": 1798275332.4307706,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo#10",
-      "title": "Why Donnarumma is struggling - and what Man City should do",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo",
-      "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-      "published": "2026-12-26T08:28:00+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
-      "first_seen_ts": 1798275332.4307706,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o#10",
-      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-      "link": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o",
-      "summary": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
-      "published": "2026-12-26T08:53:15+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798277135.3493075,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo#1",
       "title": "Heavy rain and strong winds to disrupt Boxing Day plans",
       "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
@@ -48,33 +9,7 @@
       "published": "2026-12-26T10:09:42+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg",
       "first_seen_ts": 1798280731.8640473,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo#10",
-      "title": "Bears seal play-off spot as Bills close in on AFC top seed",
-      "link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo",
-      "summary": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
-      "published": "2026-12-26T10:13:49+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2aea/live/0b10bc10-010f-11f2-854d-b36a61839c45.jpg",
-      "first_seen_ts": 1798280731.8640473,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o#3",
-      "title": "Two men die in Christmas Day house fire",
-      "link": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o",
-      "summary": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
-      "published": "2026-12-26T10:52:21+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9c9/live/c40cd720-011a-11f2-a460-354617f065bd.png",
-      "first_seen_ts": 1798284338.2864547,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
@@ -96,6 +31,20 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "9527176",
+      "title": "Fiat 600 petrol manual long-term test: Report 5, crunching numbers",
+      "link": "https://www.glasgowworld.com/lifestyle/cars/fiat-600-petrol-manual-deals-long-term-review-car-9527205",
+      "clean_link": "https://www.glasgowworld.com/lifestyle/cars/fiat-600-petrol-manual-deals-long-term-review-car-9527205",
+      "summary": "<p>With festive errands out of the way, I\u2019ve used the quiet Christmas lull to dig into the real-world cost of buying a Fiat 600 Petrol Manual. From \u00a35,500 pre-registered discounts to sub-\u00a3300 monthlies\u2014and why a 6.1% bank loan beats high-APR dealer finance\u2014here is how the numbers stack up.  </p>",
+      "published": "2026-12-26T11:47:56+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/26/10/02/WhatsApp-Image-2026-12-26-at-10-41-31.jpeg?width=1200&auto=webp&trim=37%2C1%2C98%2C0",
+      "first_seen_ts": 1798286134.4730983,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false,
+      "embedded_fallback_text": "With festive errands out of the way, I\u2019ve used the quiet Christmas lull to dig into the real-world cost of buying a Fiat 600 Petrol Manual. From \u00a35,500 pre-registered discounts to sub-\u00a3300 monthlies\u2014and why a 6.1% bank loan beats high-APR dealer finance\u2014here is how the numbers stack up."
     }
   ],
   "runabc_scotland": [],
