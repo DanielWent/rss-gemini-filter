@@ -40,60 +40,20 @@
       "from_embedded_feed": false
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko#1",
-      "title": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
-      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "published": "2026-12-27T13:34:38+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798380577.7092624,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o#3",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
-      "summary": "At least 10 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation.",
-      "published": "2026-12-27T15:04:29+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798386928.8102543,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1798389312657198",
-      "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-      "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo",
-      "summary": "An X Factor moment from Altena highlights the gulf between Hearts and Hibernian in Edinburgh derby, writes Tom English.",
-      "published": "2026-12-27T16:20:12+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffbc/live/4b9963b0-0211-11f2-8da9-0d258fad57f6.jpg",
-      "first_seen_ts": 1798390538.0595872,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798389312657196",
+      "id": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro#4",
       "title": "Historic Paris BHV department store closes after 170 years",
       "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
       "clean_link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro",
       "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
       "published": "2026-12-27T16:09:39+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
-      "first_seen_ts": 1798390538.0595872,
-      "stage1_passed": true,
+      "first_seen_ts": 1798392350.1449716,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
