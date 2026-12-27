@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1798410310169219",
+        "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+        "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+        "description": "In a Truth Social post, Donald Trump said the bill - passed unanimously by Congress - will damage the US relationship with China and is \"not necessary\".",
+        "dedup_excerpt": "- Published US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship. He added that he would allow the legislation to move forward without his signature. Trump's Sunday announcement marks a reversal from his position earlier this week, when he sa",
+        "published": "2026-12-27T22:12:03+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+        "substance_score": 8,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1798384814265773",
         "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
         "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
@@ -947,15 +959,6 @@
         "description": "Fears of more AI regulation appear to have sparked fear among investors, but  concerns about the industry have been growing for some time.",
         "published": "Fri, 06 Nov 2026 16:14:23 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f055/live/19529fe0-d9fb-11f1-93e1-3b657b665bcf.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/ckx2dd91vz51o#4",
-        "title": "Man investigated for leaving 17-year-old on Germany's highest mountain",
-        "link": "https://www.bbc.co.uk/news/articles/ckx2dd91vz51o?at_medium=RSS&at_campaign=rss",
-        "description": "The teenager was eventually rescued on Zugspitze and has since been discharged from hospital.",
-        "published": "Fri, 06 Nov 2026 12:31:34 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a16/live/dd2f48f0-d9ce-11f1-9e5a-c30c5e3d8c85.jpg",
         "published_to_rss": true
       }
     ],
