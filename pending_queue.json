@@ -14,34 +14,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798357811572829",
-      "title": "Rare The Hobbit book found in Oxfam sells for \u00a35,200",
-      "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o",
-      "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-      "published": "2026-12-27T07:25:52+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf51/live/5497fb00-01c8-11f2-9e32-c3993facf4d4.jpg",
-      "first_seen_ts": 1798358132.4908593,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798357811572826",
-      "title": "Demonstrators clash with police at Tel Aviv protest",
-      "link": "https://www.bbc.co.uk/programmes/p0pw863m?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/programmes/p0pw863m",
-      "summary": "Demonstrators clash with police at Tel Aviv protest",
-      "published": "2026-12-27T00:26:59+00:00",
-      "image_url": "https://ichef.bbci.co.uk/images/ic/240x135/p0pw86ry.jpg",
-      "first_seen_ts": 1798358132.4908593,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
