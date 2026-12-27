@@ -1,5 +1,19 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo#3",
+      "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+      "link": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo",
+      "summary": "A first look at what is dominating Sunday's front page headlines.",
+      "published": "2026-12-27T00:30:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg",
+      "first_seen_ts": 1798332935.1362016,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1798330812801994",
@@ -23,6 +37,19 @@
       "published": "2026-12-27T00:00:09+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ff/live/72754bf0-f96c-11f1-aa4a-73337801dd7a.jpg",
       "first_seen_ts": 1798330981.0316567,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798332315368483",
+      "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+      "link": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo",
+      "summary": "A first look at what is dominating Sunday's front page headlines.",
+      "published": "2026-12-27T00:30:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg",
+      "first_seen_ts": 1798332935.1362016,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
