@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro#9",
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
+      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+      "published": "2026-12-27T23:01:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg",
+      "first_seen_ts": 1798413941.1938822,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo#1",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -24,6 +37,19 @@
       "published": "2026-12-27T21:37:11+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2ed/live/39b46660-0142-11f2-a84a-8b8cbb0ee789.jpg",
       "first_seen_ts": 1798410336.0478344,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798413318706628",
+      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
+      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+      "published": "2026-12-27T23:01:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg",
+      "first_seen_ts": 1798413941.1938822,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
