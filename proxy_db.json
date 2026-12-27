@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1798384814265773",
+        "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+        "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+        "description": "At least 10 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation.",
+        "dedup_excerpt": "- Published Record snowfall and rain in parts of the western Himalayas have caused at least 12 deaths and travel disruption due to avalanches and landslides, Indian meteorological officials have said. Some areas of Indian-administered Kashmir have seen six to nine feet of snow in recent days, while three weather stations registered record rainfall in the past 24 hours - the highest measuring 126.6",
+        "published": "2026-12-27T15:04:29+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1798203619066873",
         "title": "China threatens reprisals as Trump says he'll sign chip controls law",
         "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
@@ -944,15 +956,6 @@
         "description": "The teenager was eventually rescued on Zugspitze and has since been discharged from hospital.",
         "published": "Fri, 06 Nov 2026 12:31:34 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a16/live/dd2f48f0-d9ce-11f1-9e5a-c30c5e3d8c85.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c6x2w4ej245ko#4",
-        "title": "AI teddy for three-year-olds makes unprompted 'I can't help with killing you' remark",
-        "link": "https://www.bbc.co.uk/news/articles/c6x2w4ej245ko?at_medium=RSS&at_campaign=rss",
-        "description": "MPs and peers have urged retailers to remove AI toys from sale ahead of Black Friday and Christmas.",
-        "published": "Fri, 06 Nov 2026 06:08:49 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d8a/live/8115c650-d9b2-11f1-bbc7-9574ed12e2df.jpg",
         "published_to_rss": true
       }
     ],
