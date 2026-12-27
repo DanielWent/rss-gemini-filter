@@ -51,6 +51,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o#2",
+      "title": "Five WSL players we should all know about for 2027",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c3x228dq14n7o",
+      "summary": "BBC Sport takes a look at five under-the-radar players in the Women's Super League.",
+      "published": "2026-12-27T08:35:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a7/live/c0c094d0-fd55-11f1-b462-6bbda1ac84cb.png",
+      "first_seen_ts": 1798408537.019064,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -76,6 +89,32 @@
       "published": "2026-12-27T18:22:24+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c03/live/7af7cf20-021b-11f2-bd56-651598cca0c5.jpg",
       "first_seen_ts": 1798406732.7026274,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798407310221736",
+      "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro",
+      "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+      "published": "2026-12-27T21:11:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c8c2/live/e28a4700-0232-11f2-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798408537.019064,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798407310221734",
+      "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo",
+      "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
+      "published": "2026-12-27T21:09:17+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1670/live/31f4c100-0236-11f2-ba97-611a076c63cf.jpg",
+      "first_seen_ts": 1798408537.019064,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
