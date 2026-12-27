@@ -14,6 +14,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cx2447z85m8do#1",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "published": "2026-12-27T23:05:52+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
+      "first_seen_ts": 1798415734.0371852,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o#9",
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
+      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+      "published": "2026-12-27T23:21:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798415734.0371852,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo#1",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -50,6 +76,19 @@
       "published": "2026-12-27T23:01:46+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg",
       "first_seen_ts": 1798413941.1938822,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798414813689809",
+      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
+      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+      "published": "2026-12-27T23:21:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798415734.0371852,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
