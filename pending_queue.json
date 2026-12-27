@@ -38,9 +38,75 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o#3",
+      "title": "Man charged with murder of teen stabbed in Eltham",
+      "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o",
+      "summary": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
+      "published": "2026-12-27T15:14:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b854/live/6065cb90-0206-11f2-a9ee-63164e9a10c6.jpg",
+      "first_seen_ts": 1798385133.8751469,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo#3",
+      "title": "Two police motorcyclists seriously injured in M40 crash",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo",
+      "summary": "Thames Valley Police said two of its motorcycle officers were seriously injured in the crash.",
+      "published": "2026-12-27T15:07:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb50/live/7afaca40-01f8-11f2-9859-e70c1162d62b.png",
+      "first_seen_ts": 1798385133.8751469,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798384814265774",
+      "title": "Two police motorcyclists seriously injured in M40 crash",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo",
+      "summary": "Thames Valley Police said two of its motorcycle officers were seriously injured in the crash.",
+      "published": "2026-12-27T15:07:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb50/live/7afaca40-01f8-11f2-9859-e70c1162d62b.png",
+      "first_seen_ts": 1798385133.8751469,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798384814265773",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+      "summary": "At least 10 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation.",
+      "published": "2026-12-27T15:04:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798385133.8751469,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798384814265772",
+      "title": "Kennedy 'sore but conscious' after Leopardstown fall",
+      "link": "https://www.bbc.co.uk/sport/horse-racing/articles/cv1jjgxwjzyno?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/horse-racing/articles/cv1jjgxwjzyno",
+      "summary": "Irish jockey Jack Kennedy is \"very sore but conscious\" after a heavy final-flight fall in Sunday's opening race at Leopardstown.",
+      "published": "2026-12-27T14:47:32+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3dd/live/e0e837f0-01ff-11f2-a9ee-63164e9a10c6.jpg",
+      "first_seen_ts": 1798385133.8751469,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
