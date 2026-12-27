@@ -25,62 +25,22 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    }
-  ],
-  "strict": [
+    },
     {
-      "id": "1798345807778284",
+      "id": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro#1",
       "title": "People killed in crush at Cameroon stadium before Tiakola concert",
       "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
       "clean_link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro",
       "summary": "A number of people died during a crowd surge before a stadium concert in Yaound\u00e9, officials say.",
-      "published": "2026-12-27T04:12:33+00:00",
+      "published": "2026-12-27T05:20:03+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-      "first_seen_ts": 1798345536.4594486,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798347309643997",
-      "title": "Cardiff's Williams to miss start of Six Nations",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm0ee1q4ezn1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cm0ee1q4ezn1o",
-      "summary": "Cardiff lock Teddy Williams to miss Wales' Six Nations campaign after having surgery on knee injury.",
-      "published": "2026-12-26T18:28:49+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/41bd/live/5d684eb0-fe03-11f1-8035-77e944f4cbcf.jpg",
-      "first_seen_ts": 1798347352.20701,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798348809238582",
-      "title": "England faces more water restrictions this summer unless heavy rain falls",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo",
-      "summary": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
-      "published": "2026-12-27T05:08:33+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5fac/live/301151e0-01b0-11f2-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798349131.0419333,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798353310462102",
-      "title": "The basketball player who has a whole tribe watching him",
-      "link": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o",
-      "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
-      "published": "2026-12-27T06:16:51+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7436/live/9023f950-fd25-11f1-adc9-23e6e114da34.jpg",
-      "first_seen_ts": 1798354534.165187,
-      "stage1_passed": true,
+      "first_seen_ts": 1798356334.3264802,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
