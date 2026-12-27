@@ -64,6 +64,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o#3",
+      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o",
+      "summary": "At least 10 people have died in the region in the past 48 hours, with experts linking El Ni\u00f1o to the heavier precipitation.",
+      "published": "2026-12-27T15:04:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798386928.8102543,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo#10",
+      "title": "Atkinson keeps England alive in gripping Test",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo",
+      "summary": "Gus Atkinson\u2019s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+      "published": "2026-12-27T15:54:26+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61fc/live/d4940440-020c-11f2-8da9-0d258fad57f6.jpg",
+      "first_seen_ts": 1798386928.8102543,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -102,6 +128,19 @@
       "published": "2026-12-27T14:47:32+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3dd/live/e0e837f0-01ff-11f2-a9ee-63164e9a10c6.jpg",
       "first_seen_ts": 1798385133.8751469,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798386308767693",
+      "title": "Man charged with murder of teen stabbed in Eltham",
+      "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o",
+      "summary": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
+      "published": "2026-12-27T15:14:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b854/live/6065cb90-0206-11f2-a9ee-63164e9a10c6.jpg",
+      "first_seen_ts": 1798386928.8102543,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
