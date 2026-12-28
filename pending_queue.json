@@ -40,7 +40,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798490411782045",
+      "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o",
+      "summary": "Chelsea and Liverpool eye Real Madrid left-back Alvaro Carreras, Manchester United winger Amad Diallo is attracting attention from AC Milan and Atletico Madrid, plus more.",
+      "published": "2026-12-28T20:08:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22dd/live/d9f36730-02f4-11f2-b972-61ff98af3d16.png",
+      "first_seen_ts": 1798491334.9267638,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
