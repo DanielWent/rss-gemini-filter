@@ -1,71 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm1dv22z4q6po#3",
-      "title": "Dog attack victim meets doctor who saved her sight",
-      "link": "https://www.bbc.co.uk/news/articles/cm1dv22z4q6po?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm1dv22z4q6po",
-      "summary": "Jenni Cross reunites with the doctor who performed emergency surgery to save her sight.",
-      "published": "2026-12-28T07:06:58+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1cdd/live/be28e0e0-fb0e-11f1-a65e-c357c97eeb8b.jpg",
-      "first_seen_ts": 1798455108.989676,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo#1",
-      "title": "UK should condemn US strike on Cuba as illegal, says senior Labour MP",
-      "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo",
-      "summary": "Trump said on Monday that the US carried out a \"precision strike\" on Cuba.",
-      "published": "2026-12-28T10:52:11+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ba/live/f63be0e0-02a7-11f2-842d-97e6dbca8917.jpg",
-      "first_seen_ts": 1798455346.9123814,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo#10",
-      "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo",
-      "summary": "BBC Scotland's chief sports writer, Tom English, guides us through a dramatic and event-filled 12 months in Scottish football.",
-      "published": "2026-12-28T10:48:42+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07f7/live/2c0f1940-feec-11f1-857b-116d6e26972c.png",
-      "first_seen_ts": 1798455346.9123814,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cm755z9y31plo#2",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "published": "2026-12-28T10:58:53+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg",
-      "first_seen_ts": 1798458930.7474134,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go#5",
-      "title": "Japan executes man who stabbed 19 people in a care home",
-      "link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
-      "summary": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
-      "published": "2026-12-28T07:15:27+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg",
-      "first_seen_ts": 1798458930.7474134,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o#10",
       "title": "The athlete who made history 11 seconds too late",
       "link": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
@@ -74,7 +9,7 @@
       "published": "2026-12-28T11:14:28+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c67d/live/98e627f0-f499-11f1-95e4-7551c3b45a6e.jpg",
       "first_seen_ts": 1798458930.7474134,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
