@@ -25,6 +25,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go#9",
+      "title": "South Africa apology after Markram's bat hits fan",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go",
+      "summary": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
+      "published": "2026-12-27T17:50:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8cc/live/6d5379f0-0216-11f2-bd56-651598cca0c5.jpg",
+      "first_seen_ts": 1798440936.0324163,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
