@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1798458007070426",
+        "title": "The athlete who made history 11 seconds too late",
+        "link": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o",
+        "description": "Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who went into the history books.",
+        "dedup_excerpt": "When Yomif Kejelcha crossed the line at this year's London Marathon, he had achieved a feat once thought impossible - running 26.2 miles in under two hours. Not only that, he'd done it in his first marathon. A history maker. An iconic physical and psychological barrier broken. On any other day, in any other year, the headlines and plaudits would have been all about the Ethiopian. Unfortunately for",
+        "published": "2026-12-28T11:14:28+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c67d/live/98e627f0-f499-11f1-95e4-7551c3b45a6e.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1798410310169219",
         "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
         "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
@@ -950,15 +962,6 @@
         "description": "The Leonid meteor shower, known for its bright and fast meteors, will kick off this weekend and continue until the end of November.",
         "published": "Sat, 07 Nov 2026 02:03:28 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/797d/live/89b36240-d903-11f1-9c68-d767468fa269.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/crlykkzwwpydo#3",
-        "title": "Could the US midterms burst the AI bubble?",
-        "link": "https://www.bbc.co.uk/news/articles/crlykkzwwpydo?at_medium=RSS&at_campaign=rss",
-        "description": "Fears of more AI regulation appear to have sparked fear among investors, but  concerns about the industry have been growing for some time.",
-        "published": "Fri, 06 Nov 2026 16:14:23 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f055/live/19529fe0-d9fb-11f1-93e1-3b657b665bcf.jpg",
         "published_to_rss": true
       }
     ],
