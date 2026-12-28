@@ -14,6 +14,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo#2",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo",
+      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+      "published": "2026-12-28T14:16:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44c3/live/94fb85f0-ee67-11f1-99a1-253766e7ad8b.jpg",
+      "first_seen_ts": 1798467937.472833,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o#10",
       "title": "The athlete who made history 11 seconds too late",
       "link": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss",
@@ -37,6 +50,32 @@
       "published": "2026-12-28T12:45:17+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2335/live/d7a493d0-02b5-11f2-8f7a-674c63c71558.jpg",
       "first_seen_ts": 1798464336.5399055,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798467913940112",
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo",
+      "summary": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+      "published": "2026-12-28T14:16:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44c3/live/94fb85f0-ee67-11f1-99a1-253766e7ad8b.jpg",
+      "first_seen_ts": 1798467937.472833,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798467007632252",
+      "title": "Swans must become more ruthless - Stewart",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c69qqjyp353xo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c69qqjyp353xo",
+      "summary": "Ross Stewart says Swansea City must be better in both boxes if they are to turn disappointing draws into valuable victories.",
+      "published": "2026-12-28T13:54:40+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d91/live/a2537b20-023c-11f2-9fcc-57d474c14787.jpg",
+      "first_seen_ts": 1798467937.472833,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
