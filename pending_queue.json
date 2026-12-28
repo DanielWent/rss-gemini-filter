@@ -27,7 +27,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798463408125055",
+      "title": "Grant for charity's pen pal befriending service",
+      "link": "https://www.bbc.co.uk/news/articles/cq744mgx0v0do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq744mgx0v0do",
+      "summary": "Omega, which is based in Shrewsbury, has been awarded \u00a33,000.",
+      "published": "2026-12-28T12:45:17+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2335/live/d7a493d0-02b5-11f2-8f7a-674c63c71558.jpg",
+      "first_seen_ts": 1798464336.5399055,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
