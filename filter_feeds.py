@@ -158,6 +158,19 @@ SPONSORED_PATTERN = re.compile(
     re.IGNORECASE
 )
 
+# Zero-cost pre-filter for Science & History Magazines (Knowable bio/health/mind sections & non-article formats)
+MAGAZINE_REJECT_URL_PATTERN = re.compile(
+    r"(/content/article/(living-world|health-disease|mind)/"
+    r"|/(podcast|podcasts|quiz|quizzes|puzzle|puzzles|crossword|crosswords|competition|competitions|subscribe|membership|shop|offers)/)",
+    re.IGNORECASE
+)
+
+MAGAZINE_REJECT_TITLE_PATTERN = re.compile(
+    r"(\b(quiz|quizzes|crossword|puzzles?\s+advent|history\s+puzzles?|podcast\s+episode|listen\s+now|best\s+nature\s+photos)\b"
+    r"|^(quiz|puzzle|podcast|watch|listen)\s*:)",
+    re.IGNORECASE
+)
+
 # =========================================================================
 # PROMPT TEMPLATES
 # =========================================================================
@@ -267,6 +280,48 @@ SECONDARY CRITERIA (SPORTS, WEARABLES & HEALTH METRICS):
 Return exactly {batch_len} evaluations, one for every article_index from 1 to {batch_len}."""
 )
 
+SCIENCE_MAGAZINES_PROMPT_TEMPLATE = """You are a highly selective science and history magazine curator reviewing long-form articles from Nautilus, HistoryExtra, and Knowable Magazine.
+
+USER CRITERIA:
+{interests_text}
+
+""" + READER_COMPLEXITY_PROFILE + """
+INSTRUCTIONS FOR STRICT DISCIPLINE-FIRST EVALUATION (MAGAZINE MODE):
+Magazines publish polished, deeply reported essays on almost every topic—including many biology, ecology, neuroscience, and taxonomy studies the reader strictly does NOT want. You MUST classify the true underlying discipline FIRST and NEVER reward prose quality, essay length, or peer-reviewed citation count on an excluded or minor topic.
+
+Evaluate each article independently by completing the fields in this exact order:
+
+1. article_index:
+   Exact integer matching `--- Article N ---`.
+
+2. primary_discipline & is_excluded_life_science_or_psych:
+   State the article's TRUE underlying academic/scientific discipline in `primary_discipline` (e.g. "astrophysics", "plate tectonics", "Roman Britain history", "cellular biology", "wildlife ecology", "neuroscience", "dinosaur paleontology"). Ignore surface framing such as "the physics of...", "at the molecular level", or "climate change impact on..." if the real subject is an organism, disease, brain, ecosystem, or fossil species.
+   Then set `is_excluded_life_science_or_psych` to `true` if the core subject belongs to ANY of:
+   - Biology, biomedicine, medicine, human health, physiology, nutrition/dieting, immunology, virology, microbiology, cellular/molecular biology, biochemistry, genetics/genomics, or forensic DNA;
+   - Ecology, wildlife, zoology, animal behaviour, insects, birds, mammals, marine life, botany, plants, agriculture, ecosystems, biodiversity, or conservation;
+   - Neuroscience, brain mapping, cognitive science, sensory perception, mental health, psychology, behavioural science, or self-help habits;
+   - Taxonomy, naming/profiling extinct animal/plant species, dinosaur/fossil anatomy, or non-human evolutionary trait histories.
+   Otherwise set `is_excluded_life_science_or_psych` to `false`.
+
+3. exclusion_reason & triggers_exclusion:
+   Check whether the article triggers ANY HARD REJECT rule above (including excluded disciplines, low-substance magazine formats like quizzes/podcasts/photo galleries/listicles/reviews/royal gossip, or narrow specialist/academic scope). Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
+
+4. match_reason & primary_subject_match:
+   Check whether the CORE SUBJECT satisfies at least ONE explicit INCLUDE rule in Physics/Astronomy/Space/Math, Planetary-Scale Earth Science/Geology/Physical Climatology, Human History/Archaeology/Anthropology/Philosophy of Science, or substantive AI/computing breakthroughs. If `is_excluded_life_science_or_psych` is true, `primary_subject_match` MUST be `false`. Write your reasoning FIRST in `match_reason` (quoting the exact INCLUDE category matched, or "None"), then set `primary_subject_match` (true/false).
+
+5. complexity_reason & appropriate_complexity:
+   Check the article against READER KNOWLEDGE, TOPIC SCOPE & COMPLEXITY CALIBRATION above. Reject dense specialist research papers, niche sub-field formalisms, academic historiography, or shallow pop-sci/trivia fluff. Write your reasoning FIRST in `complexity_reason`, then set `appropriate_complexity` (true/false).
+
+6. substance_reason & substance_score (1 to 10):
+   Write your reasoning FIRST in `substance_reason`, then assign `substance_score` (integer 1 to 10) based ONLY on the intellectual weight, real-world significance, or big-picture historical/scientific value of the underlying subject—NEVER essay length or writing polish:
+   - 1-4: Any excluded biology/ecology/neuroscience/taxonomy topic, photo galleries, quizzes, podcast promos, listicles, book/TV reviews, or quirky trivia.
+   - 5-6: Competent but narrow single-study summary, minor historical anecdote, or familiar overview without major new insight.
+   - 7-8: Strong, substantive feature, major conceptual synthesis, or compelling deep-dive narrative in an explicitly included core domain.
+   - 9-10: Landmark discovery, paradigm-shifting synthesis, or exceptional big-picture feature in a core interest area.
+
+Return exactly {batch_len} evaluations, one for every article_index from 1 to {batch_len}.
+"""
+
 # =========================================================================
 # UNIFIED OUTPUT FEEDS & CONFIGURATION REGISTRY
 # =========================================================================
@@ -366,6 +421,30 @@ OUTPUT_FEEDS = {
         "description": "AI Filtered RunABC Scotland Local Events & Regional Athletics News.",
         "icon_url": "https://runabc.co.uk/favicon.ico",
         "output_file": "RunABC_Scotland_AI_Filtered.xml",
+        "dedup_mode": "none"
+    },
+    "nautilus_ai_filtered": {
+        "title": "Nautilus",
+        "link": "https://nautil.us",
+        "description": "AI Filtered Nautilus Physical Sciences, History & Philosophy Features.",
+        "icon_url": "https://nautil.us/favicon.ico",
+        "output_file": "Nautilus_AI_Filtered.xml",
+        "dedup_mode": "none"
+    },
+    "historyextra_ai_filtered": {
+        "title": "HistoryExtra",
+        "link": "https://www.historyextra.com",
+        "description": "AI Filtered HistoryExtra Deep-Dive History & Archaeology.",
+        "icon_url": "https://www.historyextra.com/favicon.ico",
+        "output_file": "HistoryExtra_AI_Filtered.xml",
+        "dedup_mode": "none"
+    },
+    "knowable_ai_filtered": {
+        "title": "Knowable Magazine",
+        "link": "https://knowablemagazine.org",
+        "description": "AI Filtered Knowable Magazine Physical Sciences, Earth Science & History.",
+        "icon_url": "https://knowablemagazine.org/favicon.ico",
+        "output_file": "Knowable_AI_Filtered.xml",
         "dedup_mode": "none"
     }
 }
@@ -533,6 +612,57 @@ PIPELINES = [
         "min_score": 7,
         "lookback_days": 7,
         "stage2_models": STAGE2_MODELS
+    },
+    {
+        "name": "Nautilus Magazine Queue",
+        "archive_key": "nautilus",
+        "target_feed_id": "nautilus_ai_filtered",
+        "urls": ["https://nautil.us/feed/"],
+        "criteria_file": os.path.join(CRITERIA_DIR, "science_magazines.txt"),
+        "template": SCIENCE_MAGAZINES_PROMPT_TEMPLATE,
+        "schema_class": "science_magazine",
+        "requires_stage1": False,
+        "reject_url_regex": MAGAZINE_REJECT_URL_PATTERN,
+        "reject_title_regex": MAGAZINE_REJECT_TITLE_PATTERN,
+        "pending_min_batch": 1,
+        "batch_size": 6,
+        "min_score": 7,
+        "lookback_days": 7,
+        "stage2_models": HIGH_REASONING_MODELS
+    },
+    {
+        "name": "HistoryExtra Magazine Queue",
+        "archive_key": "historyextra",
+        "target_feed_id": "historyextra_ai_filtered",
+        "urls": ["https://www.historyextra.com/feed/"],
+        "criteria_file": os.path.join(CRITERIA_DIR, "science_magazines.txt"),
+        "template": SCIENCE_MAGAZINES_PROMPT_TEMPLATE,
+        "schema_class": "science_magazine",
+        "requires_stage1": False,
+        "reject_url_regex": MAGAZINE_REJECT_URL_PATTERN,
+        "reject_title_regex": MAGAZINE_REJECT_TITLE_PATTERN,
+        "pending_min_batch": 1,
+        "batch_size": 6,
+        "min_score": 7,
+        "lookback_days": 7,
+        "stage2_models": HIGH_REASONING_MODELS
+    },
+    {
+        "name": "Knowable Magazine Queue",
+        "archive_key": "knowable",
+        "target_feed_id": "knowable_ai_filtered",
+        "urls": ["https://knowablemagazine.org/rss"],
+        "criteria_file": os.path.join(CRITERIA_DIR, "science_magazines.txt"),
+        "template": SCIENCE_MAGAZINES_PROMPT_TEMPLATE,
+        "schema_class": "science_magazine",
+        "requires_stage1": False,
+        "reject_url_regex": MAGAZINE_REJECT_URL_PATTERN,
+        "reject_title_regex": MAGAZINE_REJECT_TITLE_PATTERN,
+        "pending_min_batch": 1,
+        "batch_size": 6,
+        "min_score": 7,
+        "lookback_days": 7,
+        "stage2_models": HIGH_REASONING_MODELS
     }
 ]
 
@@ -568,6 +698,27 @@ class GoogleBlogArticleEvaluation(ArticleEvaluation):
 
 class GoogleBlogBatchEvaluation(BaseModel):
     results: list[GoogleBlogArticleEvaluation]
+
+class MagazineArticleEvaluation(BaseModel):
+    article_index: int
+    primary_discipline: str
+    is_excluded_life_science_or_psych: bool
+    exclusion_reason: str
+    triggers_exclusion: bool
+    match_reason: str
+    primary_subject_match: bool
+    complexity_reason: str
+    appropriate_complexity: bool
+    substance_reason: str
+    substance_score: int
+
+class MagazineBatchEvaluation(BaseModel):
+    results: list[MagazineArticleEvaluation]
+
+STAGE2_SCHEMA_CLASSES = {
+    "google_blog": GoogleBlogBatchEvaluation,
+    "science_magazine": MagazineBatchEvaluation,
+}
 
 class DuplicateGroup(BaseModel):
     reason: str
@@ -1628,6 +1779,17 @@ def scrape_articles_for_stage2(articles: list[dict], archive_set: dict, now_ts: 
 
     return ready, requeued
 
+def should_accept_evaluation(eval_result, min_score: int) -> bool:
+    """Enforces Stage 2 acceptance gates, including the hard discipline reject for science/history magazines."""
+    is_excluded_discipline = bool(getattr(eval_result, "is_excluded_life_science_or_psych", False))
+    return (
+        (not is_excluded_discipline)
+        and (not eval_result.triggers_exclusion)
+        and eval_result.primary_subject_match
+        and eval_result.appropriate_complexity
+        and (eval_result.substance_score >= min_score)
+    )
+
 # =========================================================================
 # MAIN EXECUTION PIPELINE
 # =========================================================================
@@ -1948,7 +2110,7 @@ def main():
             continue
 
         interests_text = load_text(pipeline["criteria_file"])
-        schema_cls = GoogleBlogBatchEvaluation if pipeline.get("schema_class") == "google_blog" else BatchEvaluation
+        schema_cls = STAGE2_SCHEMA_CLASSES.get(pipeline.get("schema_class"), BatchEvaluation)
         total_s2_batches = math.ceil(len(scraped_ready) / batch_size)
 
         for i in range(0, len(scraped_ready), batch_size):
@@ -1980,15 +2142,16 @@ def main():
 
                     archive_article(archive_set, art_id, art.get("clean_link", ""), art_title, now_ts)
 
-                    is_interesting = (
-                        (not eval_result.triggers_exclusion)
-                        and eval_result.primary_subject_match
-                        and eval_result.appropriate_complexity
-                        and (eval_result.substance_score >= min_score)
-                    )
+                    is_interesting = should_accept_evaluation(eval_result, min_score)
 
                     decision_str = "Accepted" if is_interesting else "Rejected"
                     print(f"  -> Title: {art_title}", flush=True)
+                    if hasattr(eval_result, "primary_discipline"):
+                        print(
+                            f"     Pass 0 (Discipline):    {eval_result.primary_discipline} | "
+                            f"excluded_bio_eco_neuro_tax={eval_result.is_excluded_life_science_or_psych}",
+                            flush=True
+                        )
                     print(f"     Pass 1 (Reject Match):  {eval_result.triggers_exclusion} | {eval_result.exclusion_reason}", flush=True)
                     print(f"     Pass 2 (Include Match): {eval_result.primary_subject_match} | {eval_result.match_reason}", flush=True)
                     print(f"     Pass 3 (Complexity):    {eval_result.appropriate_complexity} | {eval_result.complexity_reason}", flush=True)
