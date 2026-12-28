@@ -4762,5 +4762,67 @@
         "published_to_rss": true
       }
     ]
+  },
+  "nautilus_ai_filtered": {
+    "title": "Nautilus",
+    "link": "https://nautil.us",
+    "description": "AI Filtered Nautilus Physical Sciences, History & Philosophy Features.",
+    "output_file": "Nautilus_AI_Filtered.xml",
+    "articles": [],
+    "icon_url": "https://nautil.us/favicon.ico",
+    "image_url": "https://lede-admin.nautil.us/wp-content/uploads/sites/70/sites/3/nautilus/cropped-thicker_smaller_logo.png?w=32"
+  },
+  "historyextra_ai_filtered": {
+    "title": "HistoryExtra",
+    "link": "https://www.historyextra.com",
+    "description": "AI Filtered HistoryExtra Deep-Dive History & Archaeology.",
+    "output_file": "HistoryExtra_AI_Filtered.xml",
+    "articles": [
+      {
+        "id": "https://www.historyextra.com/period/how-did-miguel-de-cervantes-change-literature-forever/",
+        "title": "How did Miguel de Cervantes change literature forever?",
+        "link": "https://www.historyextra.com/period/how-did-miguel-de-cervantes-change-literature-forever",
+        "description": "\u201cGreat writers are often marked by trauma, and make their art out of it\u201d, writes Michael Wood",
+        "dedup_excerpt": "It has often been remarked by historians that Europe began the 16th century still in the Middle Ages, and ended with Hamlet and Don Quixote . The critic Harold Bloom went so far as to call this huge shift in mentalities The Invention of the Human , by which he meant the emergence of modern ideas about the self-reflexive personality. Medievalists may take that with a pinch of salt, yet all would ag",
+        "published": "2026-12-28T15:30:27+00:00",
+        "image_url": "https://images.production.immediate.co.uk/volatile/sites/7/2026/12/Wood-Femke-illo-Web-ready-1f9c8ab.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
+        "id": "https://www.historyextra.com/period/ancient-egypt/life-in-ancient-egypt/",
+        "title": "A 10-day week? The exhausting reality of daily life in ancient Egypt",
+        "link": "https://www.historyextra.com/period/ancient-egypt/life-in-ancient-egypt",
+        "description": "How did ordinary people get through the days in the time of the pharaohs? The archaeological evidence is relatively scarce, but you can catch glimpses of non-elite life if you look carefully",
+        "dedup_excerpt": "When you think about ancient Egypt , pharaohs, pyramids and gold-covered sarcophagi immediately spring to mind. But these are symbols of a tiny minority \u2013 the Egyptian elite. In truth, most who laboured around the Nile wouldn\u2019t have enjoyed gilded lives, but had to graft to survive. Speaking on the HistoryExtra podcast , Dr Campbell Price, curator of Egypt and Sudan at Manchester Museum, explains ",
+        "published": "2026-12-28T11:16:02+00:00",
+        "image_url": "https://images.production.immediate.co.uk/volatile/sites/7/2026/11/GettyImages-918992366-42b57ea-e1798110759460.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
+        "id": "https://www.historyextra.com/period/georgian/how-american-revolutionary-war-ended/",
+        "title": "George Washington's victory over the British wasn't won the way you think",
+        "link": "https://www.historyextra.com/period/georgian/how-american-revolutionary-war-ended",
+        "description": "Over eight years, George Washington\u2019s forces wore down the British, to the point where a country on the way to becoming a superpower withdrew its forces",
+        "dedup_excerpt": "Although a war might end in a dramatic battle and the waving of a white flag, it\u2019s often the way the war is fought in the lead up to that final encounter that determines who is going to be the victor \u2013 and this was the case for the American Revolutionary War of 1775 to 1783. \u201cThe British gave up on America rather than being defeated in the Revolutionary War \u2013 they, in the end, withdrew. The Britis",
+        "published": "2026-12-25T11:26:12+00:00",
+        "image_url": "https://images.production.immediate.co.uk/volatile/sites/7/2026/11/GettyImages-625141480-f78b2ed-e1797934186309.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      }
+    ],
+    "icon_url": "https://www.historyextra.com/favicon.ico"
+  },
+  "knowable_ai_filtered": {
+    "title": "Knowable Magazine",
+    "link": "https://knowablemagazine.org",
+    "description": "AI Filtered Knowable Magazine Physical Sciences, Earth Science & History.",
+    "output_file": "Knowable_AI_Filtered.xml",
+    "articles": [],
+    "icon_url": "https://knowablemagazine.org/favicon.ico"
   }
 }
