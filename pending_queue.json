@@ -38,9 +38,62 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o#1",
+      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+      "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o",
+      "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+      "published": "2026-12-28T16:53:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dad/live/46771130-02d3-11f2-abcf-c1c05d62fe1b.jpg",
+      "first_seen_ts": 1798478734.3885283,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o#1",
+      "title": "Macron and UN say US strikes on Cuba violated international law",
+      "link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o",
+      "summary": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
+      "published": "2026-12-28T17:05:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5d7/live/fd69eec0-02de-11f2-93fb-ad5532332e86.jpg",
+      "first_seen_ts": 1798478734.3885283,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798478412942827",
+      "title": "Macron and UN say US strikes on Cuba violated international law",
+      "link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o",
+      "summary": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
+      "published": "2026-12-28T17:05:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5d7/live/fd69eec0-02de-11f2-93fb-ad5532332e86.jpg",
+      "first_seen_ts": 1798478734.3885283,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798478412942826",
+      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+      "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o",
+      "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+      "published": "2026-12-28T16:53:59+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dad/live/46771130-02d3-11f2-abcf-c1c05d62fe1b.jpg",
+      "first_seen_ts": 1798478734.3885283,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
