@@ -53,47 +53,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798408812008627",
-      "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
-      "link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo",
-      "summary": "Children are missing out on movement skills that could affect their long-term health, experts say.",
-      "published": "2026-12-27T21:37:11+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2ed/live/39b46660-0142-11f2-a84a-8b8cbb0ee789.jpg",
-      "first_seen_ts": 1798410336.0478344,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798413318706628",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
-      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-      "published": "2026-12-27T23:01:46+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg",
-      "first_seen_ts": 1798413941.1938822,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798414813689809",
-      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
-      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-      "published": "2026-12-27T23:21:56+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798415734.0371852,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
