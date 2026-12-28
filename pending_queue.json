@@ -38,6 +38,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cqd01k5xle15o#2",
+      "title": "I was love-bombed and stalked on Snapchat",
+      "link": "https://www.bbc.co.uk/news/articles/cqd01k5xle15o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqd01k5xle15o",
+      "summary": "Gaia Rose Cawley says it took a conversation with university staff to realise she was experiencing abuse.",
+      "published": "2026-12-28T06:18:58+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ea7/live/a8357040-028f-11f2-8618-17d6bf156cc2.jpg",
+      "first_seen_ts": 1798442743.2940361,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo#9",
+      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+      "link": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo",
+      "summary": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
+      "published": "2026-12-28T07:15:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5417/live/8cecac90-028a-11f2-8600-cf8e94688b59.jpg",
+      "first_seen_ts": 1798442743.2940361,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -76,6 +102,19 @@
       "published": "2026-12-28T06:20:32+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cac7/live/fab1df70-fae2-11f1-9a3b-5d1eca5dc5f4.jpg",
       "first_seen_ts": 1798439147.2494624,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798441506514903",
+      "title": "How bowling pins are helping Jenkins' Olympic dream",
+      "link": "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo",
+      "summary": "World record holder Mike Jenkins is aiming to become the first British Para-athlete to compete at an Olympic Games in athletics.",
+      "published": "2026-12-28T04:39:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/189f/live/8ee4a0a0-d6c7-11f1-ac20-7783925c811f.jpg",
+      "first_seen_ts": 1798442743.2940361,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
