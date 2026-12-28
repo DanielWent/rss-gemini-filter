@@ -1,58 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro#9",
-      "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro",
-      "summary": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
-      "published": "2026-12-27T23:01:46+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c92e/live/b5dfd1d0-0245-11f2-bbe6-b9c16e1f1995.jpg",
-      "first_seen_ts": 1798413941.1938822,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cx2447z85m8do#1",
-      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
-      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
-      "published": "2026-12-27T23:05:52+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg",
-      "first_seen_ts": 1798415734.0371852,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o#9",
-      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-      "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o",
-      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-      "published": "2026-12-27T23:21:56+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798415734.0371852,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo#2",
-      "title": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
-      "link": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo",
-      "summary": "A first look at what is dominating Monday's front page headlines.",
-      "published": "2026-12-28T00:53:17+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b99b/live/67420df0-0253-11f2-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798422935.3254588,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1798417809742438",
@@ -76,6 +23,19 @@
       "published": "2026-12-28T00:53:17+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b99b/live/67420df0-0253-11f2-83aa-1be806eb3ef7.jpg",
       "first_seen_ts": 1798422935.3254588,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798425007880607",
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "published": "2026-12-28T01:13:42+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798425624.6309497,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
