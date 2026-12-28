@@ -77,6 +77,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo#1",
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+      "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo",
+      "summary": "The US president's rationale for the attack will be tested in the weeks ahead.",
+      "published": "2026-12-28T18:15:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/54d7/live/71efaf90-02e0-11f2-93fb-ad5532332e86.jpg",
+      "first_seen_ts": 1798482340.406388,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -115,6 +128,19 @@
       "published": "2026-12-28T17:25:57+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg",
       "first_seen_ts": 1798480534.6970084,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798481417613048",
+      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do",
+      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
+      "published": "2026-12-28T17:40:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg",
+      "first_seen_ts": 1798482340.406388,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
