@@ -92,60 +92,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798478412942827",
-      "title": "Macron and UN say US strikes on Cuba violated international law",
-      "link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o",
-      "summary": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
-      "published": "2026-12-28T17:05:14+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5d7/live/fd69eec0-02de-11f2-93fb-ad5532332e86.jpg",
-      "first_seen_ts": 1798478734.3885283,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798478412942826",
-      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-      "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o",
-      "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
-      "published": "2026-12-28T16:53:59+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dad/live/46771130-02d3-11f2-abcf-c1c05d62fe1b.jpg",
-      "first_seen_ts": 1798478734.3885283,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798479912592179",
-      "title": "Man Utd transfer stance could open door to Amad exit",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo",
-      "summary": "Manchester United are open to the idea of selling Amad Diallo next month if it generates funds to bolster Mauricio Pochettino's squad.",
-      "published": "2026-12-28T17:25:57+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg",
-      "first_seen_ts": 1798480534.6970084,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798481417613048",
-      "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do",
-      "summary": "Cristiano Ronaldo says scoring 1,000 competitive goals would be a greater achievement than winning the Champions League or Ballon d'Or.",
-      "published": "2026-12-28T17:40:29+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b48/live/2ff4ded0-02e5-11f2-93fb-ad5532332e86.jpg",
-      "first_seen_ts": 1798482340.406388,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
