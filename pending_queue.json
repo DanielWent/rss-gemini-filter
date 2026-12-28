@@ -66,60 +66,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798437004136966",
-      "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-      "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o",
-      "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
-      "published": "2026-12-28T05:25:21+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f997/live/9c5f9d20-0214-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798437333.7867568,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798437004136964",
-      "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis",
-      "link": "https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o",
-      "summary": "Meg Draper was 18 when she died from meningitis while at university in October 2025.",
-      "published": "2026-12-27T21:34:36+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d615/live/3b8abc00-2ea7-11f1-aa0c-dd9a23733a84.jpg",
-      "first_seen_ts": 1798437333.7867568,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798439407719668",
-      "title": "Why I have travelled to India for endometriosis treatment",
-      "link": "https://www.bbc.co.uk/news/articles/ckq6ee660yqeo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckq6ee660yqeo",
-      "summary": "Yoganshi Bhatt is seeking private treatment at a hospital that specialises in women's health.",
-      "published": "2026-12-28T06:20:32+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cac7/live/fab1df70-fae2-11f1-9a3b-5d1eca5dc5f4.jpg",
-      "first_seen_ts": 1798439147.2494624,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798441506514903",
-      "title": "How bowling pins are helping Jenkins' Olympic dream",
-      "link": "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/olympics/articles/crx23vp2q0zgo",
-      "summary": "World record holder Mike Jenkins is aiming to become the first British Para-athlete to compete at an Olympic Games in athletics.",
-      "published": "2026-12-28T04:39:29+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/189f/live/8ee4a0a0-d6c7-11f1-ac20-7783925c811f.jpg",
-      "first_seen_ts": 1798442743.2940361,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
