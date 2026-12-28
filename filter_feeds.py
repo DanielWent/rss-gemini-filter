@@ -161,7 +161,8 @@ SPONSORED_PATTERN = re.compile(
 # Zero-cost pre-filter for Science & History Magazines (Knowable bio/health/mind sections & non-article formats)
 MAGAZINE_REJECT_URL_PATTERN = re.compile(
     r"(/content/article/(living-world|health-disease|mind)/"
-    r"|/(podcast|podcasts|quiz|quizzes|puzzle|puzzles|crossword|crosswords|competition|competitions|subscribe|membership|shop|offers)/)",
+    r"|/(podcast|podcasts|quiz|quizzes|puzzle|puzzles|crossword|crosswords|competition|competitions|subscribe|membership|shop|offers)/"
+    r"|-(podcast|quiz)/?$)",
     re.IGNORECASE
 )
 
@@ -280,14 +281,14 @@ SECONDARY CRITERIA (SPORTS, WEARABLES & HEALTH METRICS):
 Return exactly {batch_len} evaluations, one for every article_index from 1 to {batch_len}."""
 )
 
-SCIENCE_MAGAZINES_PROMPT_TEMPLATE = """You are a highly selective science and history magazine curator reviewing long-form articles from Nautilus, HistoryExtra, and Knowable Magazine.
+SCIENCE_MAGAZINES_PROMPT_TEMPLATE = """You are a highly selective science and history magazine curator reviewing articles and news briefs from Nautilus, HistoryExtra, and Knowable Magazine.
 
 USER CRITERIA:
 {interests_text}
 
 """ + READER_COMPLEXITY_PROFILE + """
 INSTRUCTIONS FOR STRICT DISCIPLINE-FIRST EVALUATION (MAGAZINE MODE):
-Magazines publish polished, deeply reported essays on almost every topic—including many biology, ecology, neuroscience, and taxonomy studies the reader strictly does NOT want. You MUST classify the true underlying discipline FIRST and NEVER reward prose quality, essay length, or peer-reviewed citation count on an excluded or minor topic.
+Magazines publish polished essays on almost every topic—including many biology, ecology, neuroscience, taxonomy, and "everyday life" historical trivia pieces the reader strictly does NOT want. Classify the true underlying discipline FIRST and NEVER reward essay length on an excluded or trivial topic. Conversely, do NOT penalize a genuine discovery or major observatory/mission milestone in Physics, Astronomy/Space, or Planetary Earth Science merely for being a concise magazine news brief.
 
 Evaluate each article independently by completing the fields in this exact order:
 
@@ -304,19 +305,19 @@ Evaluate each article independently by completing the fields in this exact order
    Otherwise set `is_excluded_life_science_or_psych` to `false`.
 
 3. exclusion_reason & triggers_exclusion:
-   Check whether the article triggers ANY HARD REJECT rule above (including excluded disciplines, low-substance magazine formats like quizzes/podcasts/photo galleries/listicles/reviews/royal gossip, or narrow specialist/academic scope). Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
+   Check whether the article triggers ANY HARD REJECT rule above—including excluded disciplines, "everyday/domestic life" history trivia ("what was daily life like in a Tudor manor / ancient Egypt", "how did the Romans wash their clothes", fashion/food/hygiene/marital trivia), literary/arts appreciation or book/TV/film tie-ins, low-substance formats (quizzes, podcasts, single-image photo captions/galleries, listicles, royal gossip), or impenetrable specialist/academic scope. Write your reasoning FIRST in `exclusion_reason` (quoting the exact REJECT rule matched, or "None"), then set `triggers_exclusion` (true/false).
 
 4. match_reason & primary_subject_match:
-   Check whether the CORE SUBJECT satisfies at least ONE explicit INCLUDE rule in Physics/Astronomy/Space/Math, Planetary-Scale Earth Science/Geology/Physical Climatology, Human History/Archaeology/Anthropology/Philosophy of Science, or substantive AI/computing breakthroughs. If `is_excluded_life_science_or_psych` is true, `primary_subject_match` MUST be `false`. Write your reasoning FIRST in `match_reason` (quoting the exact INCLUDE category matched, or "None"), then set `primary_subject_match` (true/false).
+   Check whether the CORE SUBJECT satisfies at least ONE explicit INCLUDE rule in Physics/Astronomy/Space/Math, Planetary-Scale Earth Science/Geology/Physical Climatology, Human History/Archaeology/Anthropology/Philosophy of Science (core eras/archaeology, OR wider history offering a fresh perspective on a major event or explaining impact on modern life/environment), or substantive AI/computing breakthroughs. If `is_excluded_life_science_or_psych` is true, `primary_subject_match` MUST be `false`. Write your reasoning FIRST in `match_reason` (quoting the exact INCLUDE category matched, or "None"), then set `primary_subject_match` (true/false).
 
 5. complexity_reason & appropriate_complexity:
-   Check the article against READER KNOWLEDGE, TOPIC SCOPE & COMPLEXITY CALIBRATION above. Reject dense specialist research papers, niche sub-field formalisms, academic historiography, or shallow pop-sci/trivia fluff. Write your reasoning FIRST in `complexity_reason`, then set `appropriate_complexity` (true/false).
+   Check the article against READER KNOWLEDGE, TOPIC SCOPE & COMPLEXITY CALIBRATION above. Reject dense specialist research papers, niche sub-field formalisms, academic historiography, or shallow pop-sci/photo-caption trivia. Concise, well-reported astronomy/physics discovery briefs ARE appropriate complexity as long as they explain a real scientific finding or engineering milestone rather than elementary textbook facts. Write your reasoning FIRST in `complexity_reason`, then set `appropriate_complexity` (true/false).
 
 6. substance_reason & substance_score (1 to 10):
-   Write your reasoning FIRST in `substance_reason`, then assign `substance_score` (integer 1 to 10) based ONLY on the intellectual weight, real-world significance, or big-picture historical/scientific value of the underlying subject—NEVER essay length or writing polish:
-   - 1-4: Any excluded biology/ecology/neuroscience/taxonomy topic, photo galleries, quizzes, podcast promos, listicles, book/TV reviews, or quirky trivia.
-   - 5-6: Competent but narrow single-study summary, minor historical anecdote, or familiar overview without major new insight.
-   - 7-8: Strong, substantive feature, major conceptual synthesis, or compelling deep-dive narrative in an explicitly included core domain.
+   Write your reasoning FIRST in `substance_reason`, then assign `substance_score` (integer 1 to 10) based on the genuine scientific, conceptual, or historical weight of the underlying subject—NOT raw essay word count:
+   - 1-4: Any excluded biology/ecology/neuroscience/taxonomy topic, "everyday/domestic life" history trivia, elementary photo-caption blurbs (e.g. basic axial-tilt/APOD captions), photo galleries, quizzes, podcast promos, listicles, or book/TV/film reviews.
+   - 5-6: Minor isolated curiosities/anecdotes (e.g. a single preserved fruit or minor routine update), incremental findings with little broad significance, or familiar surface-level historical summaries lacking a fresh perspective or modern-impact angle.
+   - 7-8: Notable discoveries, astronomical observations, or major observatory/space-mission milestones in Physics, Astronomy/Space, or Planetary Earth Science (e.g. Hubble/JWST/ELT observations or milestones, exoplanet atmospheric stripping, major seismic/climate findings)—even when written as a concise magazine news brief—OR strong, substantive features, conceptual syntheses, and fresh-perspective/modern-impact historical deep dives in an included core domain.
    - 9-10: Landmark discovery, paradigm-shifting synthesis, or exceptional big-picture feature in a core interest area.
 
 Return exactly {batch_len} evaluations, one for every article_index from 1 to {batch_len}.

@@ -4,20 +4,22 @@ Your default action is to REJECT an article.
 An article must ONLY be approved if:
 1. Its true underlying subject falls squarely within an INCLUDE domain below (NOT biology, ecology, neuroscience, psychology, or taxonomy),
 2. It triggers NONE of the HARD REJECT criteria below, AND
-3. It delivers genuine intellectual weight, major conceptual insight, or compelling historical/archaeological substance (not just polished magazine prose about a narrow study or trivia).
+3. It delivers genuine scientific, conceptual, or historical interest (not excluded life-science essays, "everyday life" historical trivia, or photo-caption fluff).
 
 INCLUDE CRITERIA (STRICT ALLOWLIST):
 
 1. PHYSICS, ASTRONOMY, SPACE SCIENCE & MATHEMATICS
-   INCLUDE: Substantive conceptual or quantitative features, explainers, and discovery reports about astrophysics, cosmology, exoplanets, telescopes, space missions/probes, space/plasma physics, core physics, or undergraduate-accessible mathematics.
+   INCLUDE: Substantive features, conceptual/quantitative explainers, AND concise discovery or milestone reports about astrophysics, cosmology, exoplanets, telescopes, major observatories/space missions (e.g. Hubble, JWST, ELT, Rubin, planetary probes), space/plasma physics, core physics, or undergraduate-accessible mathematics.
    INCLUDE: Major physical/materials chemistry or scientific instrumentation milestones with broad physics, energy, or space implications.
+   NOTE: Concise, well-reported news briefs on notable astrophysics/space discoveries or landmark observatory/mission milestones DO qualify even if short or reporting a single study.
 
 2. PLANETARY-SCALE EARTH SCIENCE, GEOLOGY & PHYSICAL CLIMATOLOGY
-   INCLUDE: Features and analyses on plate tectonics, seismology, volcanism, planetary geology, ice sheets, ocean/atmosphere dynamics, extreme geophysical phenomena, and global/planetary climate physics (e.g. El Niño, global temperature records, paleoclimate mechanisms).
+   INCLUDE: Features, explainers, and discovery reports on plate tectonics, seismology, volcanism, planetary geology, ice sheets, ocean/atmosphere dynamics, extreme geophysical phenomena, and global/planetary climate physics (e.g. El Niño, global temperature records, paleoclimate mechanisms).
 
 3. HUMAN HISTORY, ARCHAEOLOGY, ANTHROPOLOGY & PHILOSOPHY OF SCIENCE
-   INCLUDE: Concrete, rigorous narrative features and deep dives into major historical periods, events, civilisations, or themes (e.g. ancient civilisations, Roman Britain, prehistory, British/Scottish history, major world history).
-   INCLUDE: Substantive archaeological discoveries, ancient human technology/migrations, and well-grounded essays on the history or philosophy of science.
+   INCLUDE (Core Eras & Archaeology): Substantive features and major archaeological discoveries covering Prehistory, Ancient Civilisations, Roman history (including Roman Britain), and British or Scottish history—focusing on major events, political/military/geopolitical turning points, large-scale societal transformations, ancient engineering/technology, or significant archaeological findings.
+   INCLUDE (Wider History — Perspective or Modern Impact): History features from ANY era or region that either (a) challenge conventional wisdom or offer a genuinely fresh perspective on a major historical era or event (e.g. re-evaluating why a major war, empire, or turning point unfolded as it did), OR (b) explain how a historical event, policy, or shift directly shaped modern life, institutions, or the present-day environment.
+   INCLUDE (History & Philosophy of Science): Well-grounded essays on major scientific revolutions, ideas, or discoveries.
 
 4. SUBSTANTIVE AI & COMPUTING BREAKTHROUGHS
    INCLUDE: High-substance conceptual explainers on major AI/LLM capabilities, scientific AI applications in physical/space/earth sciences, or transformative computing/smart-home/wearable technology.
@@ -36,8 +38,9 @@ HARD REJECT CRITERIA (ALWAYS REJECT — NO EXCEPTIONS):
 4. ALL TAXONOMY & ROUTINE PALEONTOLOGY
    REJECT: Naming or profiling extinct animal/plant species, dinosaur/fossil anatomy studies, or evolutionary trait histories (e.g. bird feathers, Triceratops vs. T. rex, newly discovered fossil crocodilians/dinosaurs). Deep-time pieces ONLY qualify if the core subject is planetary geology/physical extinction mechanisms or human prehistory/archaeology.
 
-5. LOW-SUBSTANCE MAGAZINE FORMATS & PROMOTIONAL CONTENT
-   REJECT: Quizzes, puzzles, crosswords, advent calendars, podcast/audio episode promos, book/TV/film reviews or roundups, "best photos" galleries, "10 facts" listicles, royal/celebrity gossip, personal memoirs, lifestyle guides, or sponsored/advertorial posts.
+5. "EVERYDAY LIFE" SOCIAL HISTORY, LITERARY TRIVIA & LOW-SUBSTANCE MAGAZINE FORMATS
+   REJECT: "What was daily life like..." and mundane domestic/social-custom history pieces—e.g. "what was life like in a Tudor manor", "daily life in ancient Egypt", "how did the Romans wash their clothes", historical fashion/clothing quirks, food/hygiene trivia, or biographical/marital gossip—EVEN WHEN set in an included era like Ancient Egypt, Rome, or Britain.
+   REJECT: Pure literary/arts appreciation essays, book/TV/film reviews or tie-in roundups, quizzes, puzzles, crosswords, advent calendars, podcast/audio episode promos, single-image photo captions/galleries ("best photos", elementary APOD blurbs), "10 facts" listicles, royal/celebrity gossip, personal memoirs, lifestyle guides, or sponsored/advertorial posts.
 
-6. WRONG COMPLEXITY OR NARROW SPECIALIST SCOPE
-   REJECT: Narrow single-paper research recaps, niche sub-field formalisms (e.g. specialist condensed-matter/particle theory or lab-bench instrumentation requiring active domain research background), dense academic historiography, developer code tutorials, or corporate/finance AI hype.
+6. WRONG COMPLEXITY OR IMPENETRABLE SPECIALIST SCOPE
+   REJECT: Dense specialist research papers or niche sub-field formalisms requiring active domain research background (e.g. specialist condensed-matter/particle theory or lab-bench apparatus minutiae), dense academic historiography, developer code tutorials, or corporate/finance AI hype.
