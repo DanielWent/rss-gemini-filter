@@ -1,6 +1,46 @@
 {
   "lenient": [],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798450503302179",
+      "title": "'Kuhn among Celtic wing targets' - gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cq144nv5y74ko",
+      "summary": "Celtic are reportedly considering a move to bring back Nicolas Kuhn from Como, while former Rangers midfielder Ianis Hagi could sign for Europa League opponents Marseille.",
+      "published": "2026-12-28T09:24:15+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/903b/live/ec41d660-029f-11f2-857b-116d6e26972c.png",
+      "first_seen_ts": 1798451735.0896566,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798450503302178",
+      "title": "Your most-read Scottish stories of 2026",
+      "link": "https://www.bbc.co.uk/news/articles/cw8r72zln6r2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw8r72zln6r2o",
+      "summary": "BBC Scotland News is looking back at our most-read stories and this is the top 20 for 2026.",
+      "published": "2026-12-28T09:20:52+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f5d/live/9b0df140-f55a-11f1-a3b0-edb0cfb0b68a.jpg",
+      "first_seen_ts": 1798451735.0896566,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798450503302176",
+      "title": "Scotland's papers: Policing crisis looms and Holyrood's \u00a3330k VAT blunder",
+      "link": "https://www.bbc.co.uk/news/articles/cqwyy12edg2eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqwyy12edg2eo",
+      "summary": "A review of the front page stories from the daily newspapers in Scotland.",
+      "published": "2026-12-28T09:12:23+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/46ab/live/3d553f10-029b-11f2-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798451735.0896566,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
