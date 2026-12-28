@@ -1,6 +1,60 @@
 {
-  "lenient": [],
-  "strict": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o#10",
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
+      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "published": "2026-12-28T19:25:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3a7/live/b94b37f0-02b4-11f2-8f7a-674c63c71558.jpg",
+      "first_seen_ts": 1798487736.082056,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
+  "strict": [
+    {
+      "id": "1798487413318975",
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o",
+      "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+      "published": "2026-12-28T19:25:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3a7/live/b94b37f0-02b4-11f2-8f7a-674c63c71558.jpg",
+      "first_seen_ts": 1798487736.082056,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798485912919784",
+      "title": "McParland hat-trick helps Northampton past Quins",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo",
+      "summary": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
+      "published": "2026-12-28T19:09:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f52/live/784d5540-02ef-11f2-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1798487736.082056,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798485912919782",
+      "title": "Stokesian Sonny shows he can handle the heat",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo",
+      "summary": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+      "published": "2026-12-28T19:06:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c008/live/620ef460-02da-11f2-84ce-9bba6ea5f2eb.jpg",
+      "first_seen_ts": 1798487736.082056,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
