@@ -53,6 +53,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo#2",
+      "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+      "link": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo",
+      "summary": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicol\u00e1s Maduro.",
+      "published": "2026-12-29T18:35:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg",
+      "first_seen_ts": 1798572333.5784984,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo#10",
+      "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo",
+      "summary": "There is an inescapable feeling that England\u2019s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
+      "published": "2026-12-29T19:13:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2d97/live/a575a060-03b5-11f2-94e4-85c06d6c7043.jpg",
+      "first_seen_ts": 1798572333.5784984,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o#1",
       "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
       "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
@@ -89,6 +115,19 @@
       "published": "2026-12-29T17:54:00+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
       "first_seen_ts": 1798568736.6789916,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798571413568747",
+      "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
+      "link": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo",
+      "summary": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicol\u00e1s Maduro.",
+      "published": "2026-12-29T18:35:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg",
+      "first_seen_ts": 1798572333.5784984,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
