@@ -25,6 +25,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o#2",
+      "title": "US strike on Havana in maps and images",
+      "link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+      "summary": "Satellite images showed at least one building had been almost entirely destroyed.",
+      "published": "2026-12-29T13:34:52+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d27d/live/b94dfc60-038b-11f2-961e-b970dd85c568.jpg",
+      "first_seen_ts": 1798552545.487927,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o#5",
+      "title": "Appeal for women sexually assaulted in Canary Wharf",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o",
+      "summary": "Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.",
+      "published": "2026-12-29T12:49:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a82f/live/d4389750-038c-11f2-961e-b970dd85c568.jpg",
+      "first_seen_ts": 1798552545.487927,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -50,6 +76,32 @@
       "published": "2026-12-29T12:52:10+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/e1ec3720-0383-11f2-9b86-01c10af872fa.jpg",
       "first_seen_ts": 1798550735.0919383,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798551612029633",
+      "title": "A collective top-order disappointment - SA-England player ratings",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o",
+      "summary": "Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.",
+      "published": "2026-12-29T13:06:40+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4620/live/0f42edb0-0378-11f2-bee4-d9097f1e3b0d.jpg",
+      "first_seen_ts": 1798552545.487927,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798551612029632",
+      "title": "Appeal for women sexually assaulted in Canary Wharf",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmx22epywlv9o",
+      "summary": "Police want to trace four women after incidents on 1 December, while a man has been arrested and is on bail.",
+      "published": "2026-12-29T12:49:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a82f/live/d4389750-038c-11f2-961e-b970dd85c568.jpg",
+      "first_seen_ts": 1798552545.487927,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
