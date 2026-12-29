@@ -77,6 +77,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo#10",
+      "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo",
+      "summary": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
+      "published": "2026-12-29T08:59:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07e0/live/7afdc2d0-fa29-11f1-89f2-4ff09550d950.jpg",
+      "first_seen_ts": 1798536335.536181,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -89,6 +102,19 @@
       "published": "2026-12-29T08:21:46+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093a/live/08a23be0-02b6-11f2-8f7a-674c63c71558.jpg",
       "first_seen_ts": 1798534556.4356053,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798535113062753",
+      "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+      "link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo",
+      "summary": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
+      "published": "2026-12-29T08:59:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07e0/live/7afdc2d0-fa29-11f1-89f2-4ff09550d950.jpg",
+      "first_seen_ts": 1798536335.536181,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
@@ -107,6 +133,19 @@
       "published": "2026-12-29T08:40:26+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/29/8/39/LNY-GROUP-SHOT_DR_MARTENS_26_09_17_0505-FINAL-PRE-GRAIN_cropreference.jpg?width=1200&auto=webp&trim=800%2C9%2C465%2C0",
       "first_seen_ts": 1798534556.4356053,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9529730",
+      "title": "Parkdean Resorts winter sale cuts four-night UK beach breaks to \u00a379",
+      "link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-79-pound-beach-holidays-uk-caravan-breaks-parkdean-2027-sale-cheap-february-staycations-9529730",
+      "clean_link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-79-pound-beach-holidays-uk-caravan-breaks-parkdean-2027-sale-cheap-february-staycations-9529730",
+      "summary": "<p>Covering all 65 UK parks until 11.59pm on January 6, the offer includes coastal stays at Looe Bay and Kessingland Beach from under \u00a320 a night plus free swimming and evening entertainment  </p>",
+      "published": "2026-12-29T08:59:11+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/24/14/19/rb_jumping-in-sand_img_7447_48186.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
+      "first_seen_ts": 1798536335.536181,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
