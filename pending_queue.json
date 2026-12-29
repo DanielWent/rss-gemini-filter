@@ -77,62 +77,9 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o#1",
-      "title": "Snow and ice warnings for parts of UK as colder weather set to arrive",
-      "link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/weather/articles/cwe88v2qr2y5o",
-      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-      "published": "2026-12-29T16:09:29+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6830/live/1bec0c70-039d-11f2-95fd-433a5331e6e7.jpg",
-      "first_seen_ts": 1798561538.3125582,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798568414859031",
-      "title": "Stanley Cup ring, NHL lockouts and wet noodles - Skille's journey to Scotland",
-      "link": "https://www.bbc.co.uk/sport/ice-hockey/articles/ck055l7j9mm1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/ice-hockey/articles/ck055l7j9mm1o",
-      "summary": "BBC Scotland's Scott Mullen talks to Glasgow Clan head coach Jack Skille before the first of two historic ice hockey matches at the Hydro.",
-      "published": "2026-12-29T18:09:03+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fd7/live/42afdfe0-03ab-11f2-a41a-23ad6c33c3a9.jpg",
-      "first_seen_ts": 1798568736.6789916,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798568414859030",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "published": "2026-12-29T17:54:00+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
-      "first_seen_ts": 1798568736.6789916,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798571413568747",
-      "title": "Why US strike on Cuba won't play out like its attack on Venezuela",
-      "link": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6p99y8k31xgo",
-      "summary": "The US military action in Havana comes almost a year after the country seized Venezuela's leader, Nicol\u00e1s Maduro.",
-      "published": "2026-12-29T18:35:25+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d814/live/fd004ee0-038b-11f2-961e-b970dd85c568.jpg",
-      "first_seen_ts": 1798572333.5784984,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
