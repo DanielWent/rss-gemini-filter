@@ -77,9 +77,49 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o#1",
+      "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+      "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o",
+      "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+      "published": "2026-12-29T05:48:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b7c/live/559ae600-02ce-11f2-abcf-c1c05d62fe1b.jpg",
+      "first_seen_ts": 1798523737.575209,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798523110216530",
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+      "published": "2026-12-29T01:41:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e046/live/4a9dc1c0-0326-11f2-a1dd-dbf9f6fdb878.jpg",
+      "first_seen_ts": 1798523737.575209,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798523110216526",
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo",
+      "summary": "David Worcester was determined to save the injured dog after witnessing the Malamute's devotion to its dead owner.",
+      "published": "2026-12-28T19:00:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7523/live/192a3fe0-fe64-11f1-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798523737.575209,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
