@@ -1,6 +1,47 @@
 {
-  "lenient": [],
-  "strict": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko#3",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+      "summary": "Hasina\u2019s failed homecoming exposes India\u2019s risky bet on the Awami League and strains ties with Dhaka.",
+      "published": "2026-12-29T00:02:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg",
+      "first_seen_ts": 1798503934.3916636,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
+  "strict": [
+    {
+      "id": "1798503910735272",
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo",
+      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+      "published": "2026-12-29T00:08:40+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df7d/live/0e3efce0-fa51-11f1-8842-a7f17367fb32.jpg",
+      "first_seen_ts": 1798503934.3916636,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798503910735271",
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+      "summary": "Hasina\u2019s failed homecoming exposes India\u2019s risky bet on the Awami League and strains ties with Dhaka.",
+      "published": "2026-12-29T00:02:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1451/live/4c9f2620-031d-11f2-b8b3-d573479f85cd.jpg",
+      "first_seen_ts": 1798503934.3916636,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
