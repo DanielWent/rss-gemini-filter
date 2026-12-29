@@ -1,46 +1,6 @@
 {
   "lenient": [],
-  "strict": [
-    {
-      "id": "1798575613695003",
-      "title": "Man City's Donnarumma dropped for Everton game",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo",
-      "summary": "Manchester City goalkeeper Gianluigi Donnarumma is dropped for Tuesday's Premier League match at Everton following a string of mistakes.",
-      "published": "2026-12-29T20:00:14+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58ac/live/b39c3630-03c0-11f2-8023-254009876ebe.jpg",
-      "first_seen_ts": 1798575948.3074355,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798575613695002",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
-      "summary": "UN Secretary General Ant\u00f3nio Guterres accused the US of breaching international law with the strike.",
-      "published": "2026-12-29T19:53:33+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798575948.3074355,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798574120793185",
-      "title": "Empty shelves over festive period as Barra faces days without deliveries",
-      "link": "https://www.bbc.co.uk/news/articles/cvj667njr7x9o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cvj667njr7x9o",
-      "summary": "Bad weather and ferry cancellations leave islanders struggling to get hold of milk and fresh produce.",
-      "published": "2026-12-29T19:44:25+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/89b0/live/596798d0-03a7-11f2-9391-51c9875fea60.jpg",
-      "first_seen_ts": 1798575948.3074355,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
