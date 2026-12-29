@@ -1,75 +1,24 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxg55y535y61o#5",
+      "title": "BBC faces probe over claims \u00a39m cuts could breach Welsh language standards",
+      "link": "https://www.bbc.co.uk/news/articles/cxg55y535y61o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cxg55y535y61o",
+      "summary": "The investigation will assess whether cuts to Radio Cymru programmes comply with Welsh-language standards.",
+      "published": "2026-12-29T11:00:35+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7537/live/91c3c5e0-b835-11f1-b4bc-39c67eb36497.jpg",
+      "first_seen_ts": 1798545613.7686315,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
   "glasgow_world": [
-    {
-      "id": "9529715",
-      "title": "Dr. Martens celebrates Lunar New Year with Year of the Goat collection",
-      "link": "https://www.glasgowworld.com/must-read/dr-martens-celebrates-lunar-new-year-with-year-of-the-goat-collection-9529715",
-      "clean_link": "https://www.glasgowworld.com/must-read/dr-martens-celebrates-lunar-new-year-with-year-of-the-goat-collection-9529715",
-      "summary": "<p>Dr. Martens is marking Lunar New Year with a new collection of boots, shoes and accessories inspired by the Year of the Goat. </p>",
-      "published": "2026-12-29T08:40:26+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/29/8/39/LNY-GROUP-SHOT_DR_MARTENS_26_09_17_0505-FINAL-PRE-GRAIN_cropreference.jpg?width=1200&auto=webp&trim=800%2C9%2C465%2C0",
-      "first_seen_ts": 1798534556.4356053,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9529730",
-      "title": "Parkdean Resorts winter sale cuts four-night UK beach breaks to \u00a379",
-      "link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-79-pound-beach-holidays-uk-caravan-breaks-parkdean-2027-sale-cheap-february-staycations-9529730",
-      "clean_link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-79-pound-beach-holidays-uk-caravan-breaks-parkdean-2027-sale-cheap-february-staycations-9529730",
-      "summary": "<p>Covering all 65 UK parks until 11.59pm on January 6, the offer includes coastal stays at Looe Bay and Kessingland Beach from under \u00a320 a night plus free swimming and evening entertainment  </p>",
-      "published": "2026-12-29T08:59:11+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/24/14/19/rb_jumping-in-sand_img_7447_48186.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
-      "first_seen_ts": 1798536335.536181,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9529719",
-      "title": "EuroMillions jackpot is \u00a314m tonight and new players can get 500 syndicate lines for \u00a39",
-      "link": "https://www.glasgowworld.com/recommended/euromillions-jackpot-euromillions-syndicate-500-lines-for-9-pounds-tonights-euromillions-wowcher-lottery-deal-silentmode-9529719",
-      "clean_link": "https://www.glasgowworld.com/recommended/euromillions-jackpot-euromillions-syndicate-500-lines-for-9-pounds-tonights-euromillions-wowcher-lottery-deal-silentmode-9529719",
-      "summary": "<p>Rather than relying on a single ticket ahead of Tuesday's \u00a314m draw, new You Play We Play customers can join a 50-player syndicate for \u00a39 and share 500 National Lottery entries and 500 Millionaires Raffle tickets  </p>",
-      "published": "2026-12-29T09:30:08+00:00",
-      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjBiMTBhYWU2LTIyMDQtNDJkNS04NTA1LTIyY2ZmOTE4MDNlOTowYWExNjQ0OS04ZTkwLTQ4MDAtOGEyMC0wODQ0ZTYxYjA0ZTk=.jpg?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1798538137.7247722,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9517011",
-      "title": "Stars of 2027: Fast lanes to flat whites \u2013 The Glasgow cycling sensation who turned sibling dream into reality",
-      "link": "https://www.glasgowworld.com/sport/stars-of-2027-fast-lanes-to-flat-whites-the-glasgow-cycling-sensation-who-turned-sibling-dream-into-reality-9517011",
-      "clean_link": "https://www.glasgowworld.com/sport/stars-of-2027-fast-lanes-to-flat-whites-the-glasgow-cycling-sensation-who-turned-sibling-dream-into-reality-9517011",
-      "summary": "<p>After a home Commonwealth Games, the 24-year-old Scot is chasing road race glory while expanding her business venture, Koju Coffee on Cresswell Lane  </p>",
-      "published": "2026-12-29T10:00:04+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/19/22/21/GettyImages-2035867985.jpeg?width=1200&auto=webp&trim=141%2C229%2C92%2C122",
-      "first_seen_ts": 1798539935.5457044,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9529964",
-      "title": "Man, 73, dies in incident at Coatbridge property as 26-year-old is charged",
-      "link": "https://www.glasgowworld.com/news/coatbridge-man-dies-property-incident-9529964",
-      "clean_link": "https://www.glasgowworld.com/news/coatbridge-man-dies-property-incident-9529964",
-      "summary": "<p>A 73-year-old man has died at a property in Coatbridge, with a 26-year-old man arrested and charged in connection with the man\u2019s death</p>",
-      "published": "2026-12-29T10:33:09+00:00",
-      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjE0Y2U3MmZkLWUwNjEtNDEzOS1iYjM1LTNiYmU1ZWMwZWI3Zjo4OGVmOTllMy00MmY0LTRiYzMtOTYyNC1jNzc2NjA0MDU4MmM=.jpg?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1798541735.6603656,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
     {
       "id": "9530257",
       "title": "Met Office issues yellow weather warning for Glasgow as heavy showers and sleet expected on Wednesday",
@@ -79,7 +28,7 @@
       "published": "2026-12-29T11:44:38+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2025/12/09/14/33/558898509_1119454570360705_4992579357613421379_n.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1798545330.9445472,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
