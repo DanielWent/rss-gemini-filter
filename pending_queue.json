@@ -118,6 +118,32 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798536608802872",
+      "title": "How life changed for the people behind some of 2026's biggest online trends",
+      "link": "https://www.bbc.co.uk/news/articles/cm3wg23glz7do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm3wg23glz7do",
+      "summary": "From pub karaoke to TikTok dances, we hear from the people behind some of the year's most shared moments.",
+      "published": "2026-12-29T09:13:35+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c87a/live/3de656f0-fb05-11f1-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1798538137.7247722,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798536608802871",
+      "title": "'Hibs eye Tottenham centre-back Dorrington' - gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c8r44225gzzro",
+      "summary": "Hibernian are linked with Alfie Dorrington with the centre-back reportedly poised to leave Tottenham Hotspur, while Besiktas are said to still be interested in Nicolas Raskin while wanting to offload Vaclav Cerny.",
+      "published": "2026-12-29T09:12:12+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a488/live/79fb3dd0-0367-11f2-857b-116d6e26972c.png",
+      "first_seen_ts": 1798538137.7247722,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
@@ -146,6 +172,19 @@
       "published": "2026-12-29T08:59:11+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/24/14/19/rb_jumping-in-sand_img_7447_48186.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
       "first_seen_ts": 1798536335.536181,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9529719",
+      "title": "EuroMillions jackpot is \u00a314m tonight and new players can get 500 syndicate lines for \u00a39",
+      "link": "https://www.glasgowworld.com/recommended/euromillions-jackpot-euromillions-syndicate-500-lines-for-9-pounds-tonights-euromillions-wowcher-lottery-deal-silentmode-9529719",
+      "clean_link": "https://www.glasgowworld.com/recommended/euromillions-jackpot-euromillions-syndicate-500-lines-for-9-pounds-tonights-euromillions-wowcher-lottery-deal-silentmode-9529719",
+      "summary": "<p>Rather than relying on a single ticket ahead of Tuesday's \u00a314m draw, new You Play We Play customers can join a 50-player syndicate for \u00a39 and share 500 National Lottery entries and 500 Millionaires Raffle tickets  </p>",
+      "published": "2026-12-29T09:30:08+00:00",
+      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjBiMTBhYWU2LTIyMDQtNDJkNS04NTA1LTIyY2ZmOTE4MDNlOTowYWExNjQ0OS04ZTkwLTQ4MDAtOGEyMC0wODQ0ZTYxYjA0ZTk=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1798538137.7247722,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
