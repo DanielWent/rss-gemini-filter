@@ -83,34 +83,7 @@
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9514879",
-      "title": "The Liverpool hotel built on the site of the city\u2019s old Customs House",
-      "link": "https://www.glasgowworld.com/recommended/hilton-liverpool-city-centre-old-customs-house-albert-dock-9514879",
-      "clean_link": "https://www.glasgowworld.com/recommended/hilton-liverpool-city-centre-old-customs-house-albert-dock-9514879",
-      "summary": "<p>The riverside hotel stands close to the Royal Albert Dock and Liverpool ONE, giving winter visitors several nearby attractions</p>",
-      "published": "2026-12-29T16:30:48+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/05/05/12/28/Royal-Albert-Dock-Liverpool.jpeg?width=1200&auto=webp&trim=0%2C0%2C28%2C0",
-      "first_seen_ts": 1798563332.2164652,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9526685",
-      "title": "A whole week away from \u00a3199 in Parkdean\u2019s UK holiday sale",
-      "link": "https://www.glasgowworld.com/recommended/parkdean-seven-night-holidays-199-sale-9526685",
-      "clean_link": "https://www.glasgowworld.com/recommended/parkdean-seven-night-holidays-199-sale-9526685",
-      "summary": "<p>Parkdean has seven-night stays from \u00a3199, with savings of up to \u00a3200 on eligible weeks in its main sale.</p>",
-      "published": "2026-12-29T18:40:23+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/24/14/19/rb_jumping-in-sand_img_7447_48186.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
-      "first_seen_ts": 1798570536.8185651,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
   "google": [
     {
