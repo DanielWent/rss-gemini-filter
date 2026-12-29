@@ -118,6 +118,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798524612510296",
+      "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+      "link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o",
+      "summary": "The government says its strategy of going after people smugglers is working - opposition parties claim it is failing to \"smash the gangs\".",
+      "published": "2026-12-29T05:48:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b7c/live/559ae600-02ce-11f2-abcf-c1c05d62fe1b.jpg",
+      "first_seen_ts": 1798525536.6361563,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
