@@ -12,6 +12,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o#3",
+      "title": "I travelled six hours a day to watch my husband die",
+      "link": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o",
+      "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
+      "published": "2026-12-28T21:34:45+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f451/live/40025830-f2f9-11f1-b2f5-7586a7efd2e4.jpg",
+      "first_seen_ts": 1798507534.435457,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
