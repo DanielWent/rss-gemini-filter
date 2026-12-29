@@ -1,6 +1,45 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/c3n001v128ero#3",
+      "title": "Beau Greaves buzz inspiring new darts players, clubs say",
+      "link": "https://www.bbc.co.uk/news/articles/c3n001v128ero?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3n001v128ero",
+      "summary": "The Doncaster star is the first woman to reach the last 16 of the World Darts Championship.",
+      "published": "2026-12-29T07:21:06+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7918/live/0e09d1b0-02d9-11f2-84ce-9bba6ea5f2eb.jpg",
+      "first_seen_ts": 1798541735.6603656,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo#10",
+      "title": "Australian rules player Impey dies in boat accident",
+      "link": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo",
+      "summary": "Australian Football League star Jarman Impey dies at the age of 31 after a boating accident in northern Victoria.",
+      "published": "2026-12-29T09:48:37+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a57/live/f3cb76b0-0363-11f2-aad7-afc42b7c34d6.jpg",
+      "first_seen_ts": 1798541735.6603656,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o#10",
+      "title": "Misfiring Bath, a Bristol bolter and restart skullduggery - Prem talking points",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cjr442zwnqw6o",
+      "summary": "A festive round of fixtures featured big crowds, big moments and movement among the top four in the Prem.",
+      "published": "2026-12-29T10:34:07+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b234/live/1c7473f0-0369-11f2-857b-116d6e26972c.png",
+      "first_seen_ts": 1798541735.6603656,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo#5",
       "title": "Chinese trail runner stripped of 100km title over missing cable",
       "link": "https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo?at_medium=RSS&at_campaign=rss",
@@ -67,6 +106,19 @@
       "published": "2026-12-29T10:00:04+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/19/22/21/GettyImages-2035867985.jpeg?width=1200&auto=webp&trim=141%2C229%2C92%2C122",
       "first_seen_ts": 1798539935.5457044,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9529964",
+      "title": "Man, 73, dies in incident at Coatbridge property as 26-year-old is charged",
+      "link": "https://www.glasgowworld.com/news/coatbridge-man-dies-property-incident-9529964",
+      "clean_link": "https://www.glasgowworld.com/news/coatbridge-man-dies-property-incident-9529964",
+      "summary": "<p>A 73-year-old man has died at a property in Coatbridge, with a 26-year-old man arrested and charged in connection with the man\u2019s death</p>",
+      "published": "2026-12-29T10:33:09+00:00",
+      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjE0Y2U3MmZkLWUwNjEtNDEzOS1iYjM1LTNiYmU1ZWMwZWI3Zjo4OGVmOTllMy00MmY0LTRiYzMtOTYyNC1jNzc2NjA0MDU4MmM=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1798541735.6603656,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
