@@ -53,6 +53,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798517286388734",
+      "title": "The Papers:  Trump's 'Cuban missile crisis' condemned",
+      "link": "https://www.bbc.co.uk/news/articles/c62334k5g27yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c62334k5g27yo",
+      "summary": "Tuesday's papers are dominated by Donald Trump's air strikes on Cuba, and his warnings that more action may come.",
+      "published": "2026-12-29T03:46:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edc5/live/d234cf20-032b-11f2-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1798518346.8795762,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
