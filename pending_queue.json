@@ -46,34 +46,7 @@
   "glasgow_live": [],
   "glasgow_world": [],
   "runabc_scotland": [],
-  "google": [
-    {
-      "id": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "title": "60 of our biggest announcements in 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
-      "clean_link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
-      "published": "2026-12-29T15:00:00+00:00",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp",
-      "first_seen_ts": 1798568736.6789916,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "title": "The latest AI news we announced in December 2026",
-      "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-      "clean_link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
-      "published": "2026-12-29T15:00:00+00:00",
-      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
-      "first_seen_ts": 1798568736.6789916,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "google": [],
   "google_sports": [],
   "dcrainmaker": [],
   "the5krunner": [],

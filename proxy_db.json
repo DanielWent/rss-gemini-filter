@@ -978,6 +978,18 @@
     "description": "AI Filtered Google Blog Updates.",
     "articles": [
       {
+        "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "title": "The latest AI news we announced in December 2026",
+        "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+        "description": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+        "dedup_excerpt": "The latest AI news we announced in December 2026 For more than 20 years, we\u2019ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI\u2019s benefits in fields as wide-ranging as healthcare, crisis response, and education. To keep you posted on our progress, we're doin",
+        "published": "2026-12-29T15:00:00+00:00",
+        "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp",
+        "substance_score": 8,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
         "title": "How we got Gemini back to the frontier",
         "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
