@@ -51,9 +51,75 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo#10",
+      "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo",
+      "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless draw at Everton.",
+      "published": "2026-12-29T20:00:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff0e/live/f48e0a50-03da-11f2-bab7-8798ccafe38e.jpg",
+      "first_seen_ts": 1798588532.638291,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o#10",
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
+      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "published": "2026-12-29T23:23:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7950/live/c5afbca0-03d6-11f2-987f-918cf10ebde9.jpg",
+      "first_seen_ts": 1798588532.638291,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798587313839696",
+      "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o",
+      "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
+      "published": "2026-12-29T23:23:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7950/live/c5afbca0-03d6-11f2-987f-918cf10ebde9.jpg",
+      "first_seen_ts": 1798588532.638291,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798587313839694",
+      "title": "Cardiff confident of keeping 19-goal midfielder Moylan",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm8xx47jwk7ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm8xx47jwk7ro",
+      "summary": "The Republic of Ireland international finishes 2026 as the leading marksman in the second tier.",
+      "published": "2026-12-29T23:23:05+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f860/live/a1d92e00-03dc-11f2-bab7-8798ccafe38e.jpg",
+      "first_seen_ts": 1798588532.638291,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798587313839693",
+      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo",
+      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "published": "2026-12-29T23:12:26+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg",
+      "first_seen_ts": 1798588532.638291,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
