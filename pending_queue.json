@@ -12,9 +12,49 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o#10",
+      "title": "England crumble to huge defeat in second Test",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o",
+      "summary": "England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.",
+      "published": "2026-12-29T13:15:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f51c/live/bae8ef10-0388-11f2-961e-b970dd85c568.jpg",
+      "first_seen_ts": 1798550735.0919383,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798550110128891",
+      "title": "England crumble to huge defeat in second Test",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o",
+      "summary": "England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.",
+      "published": "2026-12-29T13:14:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f51c/live/bae8ef10-0388-11f2-961e-b970dd85c568.jpg",
+      "first_seen_ts": 1798550735.0919383,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798550110128889",
+      "title": "Travel warning as snow and ice expected across most of Scotland",
+      "link": "https://www.bbc.co.uk/news/articles/c5399vd1znp3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5399vd1znp3o",
+      "summary": "The Met Office has issued a yellow warning for snow and ice from 03:00 on Wednesday until midnight.",
+      "published": "2026-12-29T12:52:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e67/live/e1ec3720-0383-11f2-9b86-01c10af872fa.jpg",
+      "first_seen_ts": 1798550735.0919383,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
