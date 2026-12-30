@@ -14,6 +14,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo#3",
+      "title": "'The space mission that's kept me awake at night'",
+      "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "published": "2026-12-30T06:05:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
+      "first_seen_ts": 1798611939.6165955,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cw300l7240gdo#1",
       "title": "The end of the world? Why some experts are worried - and others aren't",
       "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
@@ -50,6 +63,32 @@
       "published": "2026-12-30T05:02:01+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1635/live/d289d9a0-03ff-11f2-83aa-1be806eb3ef7.jpg",
       "first_seen_ts": 1798610136.9089773,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798611312716978",
+      "title": "Through something utterly traumatic, I found a true passion",
+      "link": "https://www.bbc.co.uk/news/articles/cxr5gpmpjm83o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cxr5gpmpjm83o",
+      "summary": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
+      "published": "2026-12-30T06:14:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8faf/live/ce7def60-f48a-11f1-82ed-d7a9ea026b70.jpg",
+      "first_seen_ts": 1798611939.6165955,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798611312716976",
+      "title": "'The space mission that's kept me awake at night'",
+      "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "published": "2026-12-30T06:05:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
+      "first_seen_ts": 1798611939.6165955,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
