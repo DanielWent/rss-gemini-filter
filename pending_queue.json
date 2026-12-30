@@ -53,47 +53,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798614316882069",
-      "title": "Scotland's papers: Prison vape 'riot' and parliament's Sturgeon event probe",
-      "link": "https://www.bbc.co.uk/news/articles/cqm22d468lx8o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqm22d468lx8o",
-      "summary": "A review of the front page stories from the daily newspapers in Scotland.",
-      "published": "2026-12-30T06:41:05+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d31c/live/921e6400-041b-11f2-a84e-25f0ef83c790.jpg",
-      "first_seen_ts": 1798615530.2240596,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798617307689901",
-      "title": "Where are Banksy's Spraycation artworks five years on?",
-      "link": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do",
-      "summary": "Some of the pieces created by the artist on his trip to the East Anglian coast can still be seen.",
-      "published": "2026-12-30T05:22:45+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cbd/live/08595020-f4cd-11f1-9328-4b2948afd13d.png",
-      "first_seen_ts": 1798617339.5483441,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798615811329248",
-      "title": "Guy Ritchie estate investigated over bird flu rule",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyyjnxj509o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6lyyjnxj509o",
-      "summary": "Guy Ritchie's shooting estate faces bird flu rule breach allegations after feed spread on ground.",
-      "published": "2026-12-29T13:51:11+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10cd/live/81851660-0395-11f2-961e-b970dd85c568.png",
-      "first_seen_ts": 1798617339.5483441,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
