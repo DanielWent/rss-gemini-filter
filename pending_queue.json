@@ -1,28 +1,15 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo#3",
-      "title": "'The space mission that's kept me awake at night'",
-      "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
-      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "published": "2026-12-30T06:05:25+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
-      "first_seen_ts": 1798611939.6165955,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo#1",
-      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-      "link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
-      "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
-      "published": "2026-12-30T07:09:20+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6de/live/e8ffb220-03fc-11f2-925e-c78da7ff20aa.png",
-      "first_seen_ts": 1798615530.2240596,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o#10",
+      "title": "Rain denies New Zealand chance of victory against Australia",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o",
+      "summary": "Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.",
+      "published": "2026-12-30T08:47:32+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c812/live/22bfab60-042e-11f2-867a-3f6d23f2a099.jpg",
+      "first_seen_ts": 1798622740.5438201,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
@@ -40,12 +27,65 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798621811947941",
+      "title": "Rain denies New Zealand chance of victory against Australia",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o",
+      "summary": "Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.",
+      "published": "2026-12-30T08:47:32+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c812/live/22bfab60-042e-11f2-867a-3f6d23f2a099.jpg",
+      "first_seen_ts": 1798622740.5438201,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798621811947939",
+      "title": "New UK-funded French task force to target small boat crossings from remote spots",
+      "link": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cky887z36686o",
+      "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
+      "published": "2026-12-30T08:27:38+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4b/live/d0079ef0-0428-11f2-9be4-255d8ae9759a.jpg",
+      "first_seen_ts": 1798622740.5438201,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798621811947936",
+      "title": "Santos' Diogenes missing after fatal boat accident",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego",
+      "summary": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+      "published": "2026-12-30T08:23:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b28d/live/6749b9e0-0426-11f2-9be4-255d8ae9759a.jpg",
+      "first_seen_ts": 1798622740.5438201,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9531806",
+      "title": "Parkdean Resorts winter sale slashes seven-night UK breaks to \u00a3199",
+      "link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-199-pound-holidays-uk-caravan-weeks-25-pound-deposit-holidays-parkdean-2027-sale-9531806",
+      "clean_link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-199-pound-holidays-uk-caravan-weeks-25-pound-deposit-holidays-parkdean-2027-sale-9531806",
+      "summary": "<p>Working out at less than \u00a329 a night for the whole caravan, selected coastal weeks in Devon, Yorkshire, Dorset and Kent are down to \u00a3199 until 11.59pm on January 6, with summer stays lockable for \u00a325 today  </p>",
+      "published": "2026-12-30T09:26:45+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/30/9/32/rb_jumping-in-sand_img_7447_48186.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
+      "first_seen_ts": 1798622740.5438201,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
