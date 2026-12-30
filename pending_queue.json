@@ -77,36 +77,22 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1798624819221041",
-      "title": "Rangers set to offer Raskin new deal - Gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c3n00j4wlq51o",
-      "summary": "Rangers to discuss new contract with Nicolas Raskin, while Gornik Zabrze aim to secure on-loan Celtic midfielder Paulo Bernardo on permanent deal.",
-      "published": "2026-12-30T09:43:08+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47ef/live/1c55a7a0-0435-11f2-b462-6bbda1ac84cb.png",
-      "first_seen_ts": 1798626338.1902425,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
     },
     {
-      "id": "1798624819221040",
-      "title": "Man charged with murder of woman in Dulwich",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o",
-      "summary": "Joseph Carew, 43, is charged with the murder of Melanie Carew, 69, in a Dulwich home.",
-      "published": "2026-12-30T09:38:49+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1798626338.1902425,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o#4",
+      "title": "Barra faces empty supermarket shelves into the new year as ferries cancelled",
+      "link": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckp88y0j2e47o",
+      "summary": "Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.",
+      "published": "2026-12-30T10:47:17+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9c2/live/7dd14e30-043a-11f2-867a-3f6d23f2a099.jpg",
+      "first_seen_ts": 1798628131.8265166,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -172,6 +158,19 @@
       "published": "2026-12-30T10:00:35+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/17/18/05/Image-2026-12-17.jpeg?width=1200&auto=webp&trim=0%2C1%2C0%2C0",
       "first_seen_ts": 1798626338.1902425,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9525069",
+      "title": "Seven luxury body moisturisers to give dry winter skin a little TLC - from as little as \u00a310.50",
+      "link": "https://www.glasgowworld.com/recommended/best-body-moisturisers-body-lotion-for-dry-skin-best-body-creams-winter-skincare-luxury-body-care-9525069",
+      "clean_link": "https://www.glasgowworld.com/recommended/best-body-moisturisers-body-lotion-for-dry-skin-best-body-creams-winter-skincare-luxury-body-care-9525069",
+      "summary": "<p>Cold weather and central heating can play havoc with dry skin. From affordable high street buys to indulgent spa-worthy creams, we round up seven body moisturisers worth exploring this winter.</p>",
+      "published": "2026-12-30T10:30:47+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/23/15/53/Luxury-Floral-Body-Care-Collection.png?width=1200&auto=webp&trim=0%2C6%2C0%2C368",
+      "first_seen_ts": 1798628131.8265166,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
