@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1798611312716976",
+        "title": "'The space mission that's kept me awake at night'",
+        "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
+        "description": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+        "dedup_excerpt": "- Published Astronaut Luca Parmitano has spent a total of 366 days in space during his career, but the prospect of his next mission was enough to keep him awake for two nights. Despite completing two missions to the International Space Station, the Italian astronaut said he has had to start from scratch and learn completely new systems as he prepares to be the pilot for Nasa's Artemis III next yea",
+        "published": "2026-12-30T06:05:25+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1798557614586193",
         "title": "How the rivalry between the US and Cuba began",
         "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o",
@@ -956,15 +968,6 @@
         "description": "AI safety regulator will also be created after a rogue OpenAI agent hacked government websites.",
         "published": "Tue, 10 Nov 2026 06:22:39 +0100",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c11d/live/472ca6e0-dcc6-11f1-a594-d13718d7f889.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "https://www.bbc.co.uk/news/articles/c6pvgg7mdvdvo#1",
-        "title": "Scientists predict 2026 hottest year on record as climate talks begin",
-        "link": "https://www.bbc.co.uk/news/articles/c6pvgg7mdvdvo?at_medium=RSS&at_campaign=rss",
-        "description": "Scientists are predictng this could be the hottest year on record as the COP31 climate summit opens.",
-        "published": "Mon, 09 Nov 2026 07:30:12 GMT",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3d7/live/1adcf6d0-db63-11f1-adda-c54f54e3ce6a.jpg",
         "published_to_rss": true
       }
     ],
