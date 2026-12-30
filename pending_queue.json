@@ -53,6 +53,32 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798617307689901",
+      "title": "Where are Banksy's Spraycation artworks five years on?",
+      "link": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cx5y1z5rdg3do",
+      "summary": "Some of the pieces created by the artist on his trip to the East Anglian coast can still be seen.",
+      "published": "2026-12-30T05:22:45+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cbd/live/08595020-f4cd-11f1-9328-4b2948afd13d.png",
+      "first_seen_ts": 1798617339.5483441,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798615811329248",
+      "title": "Guy Ritchie estate investigated over bird flu rule",
+      "link": "https://www.bbc.co.uk/news/articles/c6lyyjnxj509o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6lyyjnxj509o",
+      "summary": "Guy Ritchie's shooting estate faces bird flu rule breach allegations after feed spread on ground.",
+      "published": "2026-12-29T13:51:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/10cd/live/81851660-0395-11f2-961e-b970dd85c568.png",
+      "first_seen_ts": 1798617339.5483441,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
