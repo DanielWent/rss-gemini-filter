@@ -40,15 +40,15 @@
       "from_embedded_feed": false
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo#1",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "published": "2026-12-30T01:21:01+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03a3/live/b2378730-03ee-11f2-a4df-bd3d9194950a.jpg",
-      "first_seen_ts": 1798595735.1445005,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/crx22gw8891wo#1",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "published": "2026-12-29T21:34:32+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
+      "first_seen_ts": 1798606551.3086894,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
