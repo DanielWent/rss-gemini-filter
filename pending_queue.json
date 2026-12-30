@@ -1,116 +1,63 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o#1",
-      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
-      "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o",
-      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-      "published": "2026-12-30T13:29:04+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d979/live/91890100-044b-11f2-843a-090f7c71d401.jpg",
-      "first_seen_ts": 1798638929.252973,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo#1",
-      "title": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
-      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "published": "2026-12-30T15:32:19+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "first_seen_ts": 1798646134.185235,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo#4",
-      "title": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo",
-      "summary": "Three commandos were on an afternoon hike on Tryfan when they heard a cry of \u201chelp\u201d.",
-      "published": "2026-12-30T13:11:10+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/680e/live/3c5baaa0-044d-11f2-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798646134.185235,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1798644313858009",
-      "title": "Adult obesity has risen in past decade - survey",
-      "link": "https://www.bbc.co.uk/news/articles/c6rrrzlpjgdqo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6rrrzlpjgdqo",
-      "summary": "Over half of respondents were overweight, according to their BMI.",
-      "published": "2026-12-30T15:18:40+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2655/live/8dada0f0-045e-11f2-b858-7d969661e661.jpg",
-      "first_seen_ts": 1798644335.7415445,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798644313858006",
-      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
-      "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
-      "summary": "The latest attacks have drawn condemnation from countries around the world.",
-      "published": "2026-12-30T15:01:36+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db71/live/93deaed0-0461-11f2-bf77-69cfcc2b6d8b.jpg",
-      "first_seen_ts": 1798644335.7415445,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798645822004280",
-      "title": "Meta's chief AI officer apologises for using slur and calling humans 'stupid'",
-      "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "published": "2026-12-30T15:32:19+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9963/live/629e6a60-045f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "first_seen_ts": 1798646134.185235,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798647311308249",
-      "title": "'Delirious' tourist trapped on mountain rescued after Royal Marines hear cry for help",
-      "link": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cwm22j2y36jyo",
-      "summary": "Three commandos were on an afternoon hike on Tryfan when they heard a cry of \u201chelp\u201d.",
-      "published": "2026-12-30T13:11:10+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/680e/live/3c5baaa0-044d-11f2-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798647879.281664,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
-  "grassroots_running": [],
-  "glasgow_times": [],
-  "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9531844",
-      "title": "Parkdean Resorts winter sale knocks up to \u00a3200 off lodge and hot tub breaks",
-      "link": "https://www.glasgowworld.com/recommended/parkdean-lodge-holidays-hot-tub-lodges-uk-parkdean-resorts-sale-2027-cheap-lodge-breaks-200-off-parkdean-lodges-9531844",
-      "clean_link": "https://www.glasgowworld.com/recommended/parkdean-lodge-holidays-hot-tub-lodges-uk-parkdean-resorts-sale-2027-cheap-lodge-breaks-200-off-parkdean-lodges-9531844",
-      "summary": "<p>Working out at under \u00a340 a night for a full week, selected lodges and private hot tub decks across the Lake District, Dorset, Yorkshire and Wales can be locked in with a \u00a325 deposit before the sale ends at 11.59pm on January 6  </p>",
-      "published": "2026-12-30T13:30:15+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/30/9/44/rb_lodge-edit_rb_lodge-campaign_rb_lodge-setting__dsc3989_3817_web_39712-copy_51759.png?width=1200&auto=webp&trim=0%2C2%2C417%2C0",
-      "first_seen_ts": 1798637136.2333302,
+      "id": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko#1",
+      "title": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
+      "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+      "summary": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "published": "2026-12-30T16:12:12+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f90/live/0e086dd0-0468-11f2-bf77-69cfcc2b6d8b.jpg",
+      "first_seen_ts": 1798651533.9033854,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo#1",
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+      "summary": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+      "published": "2026-12-30T17:04:41+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+      "first_seen_ts": 1798651533.9033854,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o#9",
+      "title": "Ruthless Anderson books spot in 11th quarter-final",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o",
+      "summary": "Two-time champion Gary Anderson books his place in an 11th PDC World Darts Championship quarter-final with a comfortable win over Daryl Gurney.",
+      "published": "2026-12-30T17:08:28+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c2dd/live/71907440-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "first_seen_ts": 1798651533.9033854,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo#9",
+      "title": "Bristol City appoint Oxford's Ramsey as head coach",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmx203le9gzqo",
+      "summary": "Bristol City appoint Oxford United boss Aaron Ramsey as their new manager.",
+      "published": "2026-12-30T17:00:58+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d03/live/7fb9f990-02b4-11f2-8f7a-674c63c71558.jpg",
+      "first_seen_ts": 1798651533.9033854,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
+  "strict": [],
+  "grassroots_running": [],
+  "glasgow_times": [],
+  "glasgow_live": [],
+  "glasgow_world": [
     {
       "id": "9532133",
       "title": "Ugreen AirCool vs MagFlow 2-in-1 Review: 25W Qi2.2 From \u00a324.99",
@@ -120,7 +67,7 @@
       "published": "2026-12-30T16:00:15+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/30/11/13/Gemini_Generated_Image_4e3586bc27b5503d.jpeg?width=1200&auto=webp&trim=0%2C195%2C6%2C239",
       "first_seen_ts": 1798647879.281664,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
