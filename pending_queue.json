@@ -1,58 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo#4",
-      "title": "Fifteen taken to hospital after tower block fire",
-      "link": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo",
-      "summary": "Firefighters led 40 people to safety using escape hoods after a fire on the eighth floor.",
-      "published": "2026-12-30T18:40:02+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6616/live/f757d540-0475-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798656935.725583,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o#1",
-      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-      "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
-      "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-      "published": "2026-12-30T19:17:46+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1798660534.0763261,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o#9",
-      "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o",
-      "summary": "With Joao Pedro only fit enough for the bench against Ipswich, who is Chizaram Ezenwata, the 18-year-old Chelsea boss Xabi Alonso has turned to?",
-      "published": "2026-12-30T20:08:01+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5bc1/live/a1407cf0-048b-11f2-8bbd-1fb17f04c9ed.jpg",
-      "first_seen_ts": 1798664132.8610475,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo#1",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo",
-      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "published": "2026-12-30T21:03:27+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
-      "first_seen_ts": 1798665930.2212257,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1798663818440644",
@@ -79,39 +26,25 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798666813540544",
+      "title": "Heating problems continue at Aberdeen Maternity Hospital",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyyqjxvqjlo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmwyyqjxvqjlo",
+      "summary": "The hospital has been without its main heating supply since Christmas Day.",
+      "published": "2026-12-30T21:28:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c57/live/c08f6170-0391-11f2-961e-b970dd85c568.jpg",
+      "first_seen_ts": 1798667735.7738605,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9532657",
-      "title": "Netgear Orbi 970 review: living with the most remarkable router setup on the market",
-      "link": "https://www.glasgowworld.com/recommended/netgear-orbi-970-review-wifi-7-mesh-system-uk-orbi-rbe973sb-review-best-mesh-wifi-2026-netgear-orbi-970-black-edition-9532657",
-      "clean_link": "https://www.glasgowworld.com/recommended/netgear-orbi-970-review-wifi-7-mesh-system-uk-orbi-rbe973sb-review-best-mesh-wifi-2026-netgear-orbi-970-black-edition-9532657",
-      "summary": "<p>Delivering up to 27Gbps across four bands and 10Gbps ports on every unit, the Black Edition Orbi 970 3-pack is a serious, future-proof upgrade for large homes tired of patchy Wi-Fi  </p>",
-      "published": "2026-12-30T18:30:46+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/30/14/34/Gemini_Generated_Image_68cd4f303aec9737.jpeg?width=1200&auto=webp&trim=52%2C4%2C1%2C0",
-      "first_seen_ts": 1798656935.725583,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9512793",
-      "title": "Two 55-inch TCL art televisions share a screen technology but have different model numbers (aff)",
-      "link": "https://www.glasgowworld.com/recommended/tcl-a400m-and-a400u-55-inch-art-tvs-9512793",
-      "clean_link": "https://www.glasgowworld.com/recommended/tcl-a400m-and-a400u-55-inch-art-tvs-9512793",
-      "summary": "<p>The A400M and A400U models combine a picture-like display with modern television technology.</p>",
-      "published": "2026-12-30T19:16:53+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/17/12/44/TCL-TV-2.jpeg?width=1200&auto=webp&trim=0%2C40%2C0%2C40",
-      "first_seen_ts": 1798658735.5081854,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
