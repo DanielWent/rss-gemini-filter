@@ -1,5 +1,19 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo#4",
+      "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo",
+      "summary": "Nigel Farage's party wants to abolish the licence fee and stop government plans to charge every household an annual \u00a3150.",
+      "published": "2026-12-30T22:00:12+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea1e/live/304cac60-0451-11f2-b858-7d969661e661.jpg",
+      "first_seen_ts": 1798669138.6916351,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1798663818440644",
