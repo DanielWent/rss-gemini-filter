@@ -105,6 +105,45 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798639814489469",
+      "title": "Woman dies after fire breaks out at house in Edinburgh",
+      "link": "https://www.bbc.co.uk/news/articles/cmx226ng7y6yo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmx226ng7y6yo",
+      "summary": "Emergency services received reports of the blaze on Saughton Mains Avenue in the early hours.",
+      "published": "2026-12-30T14:05:16+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a855/live/9fb3f1b0-0458-11f2-b858-7d969661e661.jpg",
+      "first_seen_ts": 1798640736.0427136,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798639814489466",
+      "title": "'It seems to be turning' - trailblazer Greaves inspiring both boys and girls",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/cry44l41xyygo",
+      "summary": "Twenty-two-year-old Beau Greaves is inspiring young girls and boys after making history with her run to the fourth round of the PDC World Championship.",
+      "published": "2026-12-30T13:36:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e3/live/72500140-044f-11f2-b858-7d969661e661.jpg",
+      "first_seen_ts": 1798640736.0427136,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798639814489464",
+      "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+      "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o",
+      "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+      "published": "2026-12-30T13:29:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d979/live/91890100-044b-11f2-843a-090f7c71d401.jpg",
+      "first_seen_ts": 1798640736.0427136,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
