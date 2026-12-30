@@ -1,32 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo#1",
-      "title": "Newly released government files show concerns over George Best's funeral funding",
-      "link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo",
-      "summary": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
-      "published": "2026-12-30T01:20:21+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8364/live/e9d30680-ff00-11f1-9fa6-cf13276c3d88.jpg",
-      "first_seen_ts": 1798597531.3247228,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c920x27re746o#3",
-      "title": "New video games and industry trends to watch in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c920x27re746o",
-      "summary": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
-      "published": "2026-12-30T02:56:15+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6304/live/e10c8500-fd6e-11f1-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798601136.8713698,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cw300l7240gdo#1",
       "title": "The end of the world? Why some experts are worried - and others aren't",
       "link": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss",
@@ -35,20 +9,7 @@
       "published": "2026-12-30T01:03:49+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ce4/live/97d80ec0-fe1a-11f1-857b-116d6e26972c.jpg",
       "first_seen_ts": 1798602931.6551993,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crx22gw8891wo#1",
-      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-      "link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
-      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
-      "published": "2026-12-29T21:34:32+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
-      "first_seen_ts": 1798606551.3086894,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
