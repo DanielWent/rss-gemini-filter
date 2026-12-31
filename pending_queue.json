@@ -38,23 +38,22 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    }
-  ],
-  "strict": [
+    },
     {
-      "id": "1798720812813283",
-      "title": "What secured Calvin Harris a place in the Guinness Book of World Records?",
-      "link": "https://www.bbc.co.uk/news/articles/cmy55yn0p07zo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmy55yn0p07zo",
-      "summary": "The year in news stories for the south of Scotland - were you paying attention?",
-      "published": "2026-12-30T22:41:12+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c371/live/50a8cec0-04a2-11f2-86c3-c5a2ba69f4de.jpg",
-      "first_seen_ts": 1798721729.225665,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o#5",
+      "title": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
+      "link": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o",
+      "summary": "Social media users contacted the police after Clarke posted footage of himself driving erratically.",
+      "published": "2026-12-31T11:53:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dad/live/07c2b780-050a-11f2-8c99-63d4bb1b0bbe.jpg",
+      "first_seen_ts": 1798723541.9271598,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -82,19 +81,6 @@
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2023/12/07/20/37/2.67938608.jpg?width=1200&auto=webp&trim=0%2C0%2C0%2C0",
       "first_seen_ts": 1798719933.667118,
       "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9532845",
-      "title": "Ecovacs Deebot X12S OmniCyclone review: The roller-mopping robot vacuum that pre-treats stains",
-      "link": "https://www.glasgowworld.com/recommended/ecovacs-deebot-x12s-review-ecovacs-x12s-omnicyclone-uk-best-robot-vacuum-and-mop-2026-roller-mop-robot-vacuum-robot-vacuum-for-dogs-9532845",
-      "clean_link": "https://www.glasgowworld.com/recommended/ecovacs-deebot-x12s-review-ecovacs-x12s-omnicyclone-uk-best-robot-vacuum-and-mop-2026-roller-mop-robot-vacuum-robot-vacuum-for-dogs-9532845",
-      "summary": "<p>Tested over several weeks against muddy paws and wooden laminate, the Deebot X12S pairs a self-rinsing roller mop with a built-in stain sprayer and a bagless dock to take the faff out of daily floor care  </p>",
-      "published": "2026-12-31T09:31:35+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/30/15/07/imgi_43_061915_47742.jpeg?width=1200&auto=webp&trim=0%2C60%2C0%2C540",
-      "first_seen_ts": 1798710933.0910673,
-      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
