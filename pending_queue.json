@@ -1,84 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o#3",
-      "title": "Why has the US banned Chinese cars?",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o",
-      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-      "published": "2026-12-31T15:16:36+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2663/live/16824510-052d-11f2-99bc-6bc8f8b395ce.jpg",
-      "first_seen_ts": 1798732532.4895687,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo#5",
-      "title": "Google Maps waterfall joke got 'a bit out of hand'",
-      "link": "https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c3j44n4r9v7jo",
-      "summary": "Google is investigating reviews and photos of the so-called waterfall in Levenshulme.",
-      "published": "2026-12-31T15:08:20+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/377b/live/f2e83a50-051e-11f2-8926-5b8e201ee494.jpg",
-      "first_seen_ts": 1798734331.2205732,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmx22y85enewo#5",
-      "title": "Wildcats breed in England for first time in a century",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmx22y85enewo",
-      "summary": "The critically endangered species has been spotted after being released in Somerset in 2025.",
-      "published": "2026-12-31T16:30:59+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd09/live/092ecb80-030b-11ef-9925-2d623391649b.png",
-      "first_seen_ts": 1798736129.4232006,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro#10",
-      "title": "Real Madrid agree to sign Gabriel on three-year deal",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro",
-      "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
-      "published": "2026-12-31T16:28:02+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfab/live/fcd5d2a0-052f-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798736129.4232006,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go#5",
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
-      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "published": "2026-12-31T17:09:13+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
-      "first_seen_ts": 1798737931.7645853,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo#10",
-      "title": "Everton aiming to have new owners by summer 2027",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo",
-      "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
-      "published": "2026-12-31T17:01:59+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798737931.7645853,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1798737312741079",
@@ -102,6 +23,19 @@
       "published": "2026-12-31T17:01:59+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d34f/live/e6d10740-0539-11f2-857b-116d6e26972c.jpg",
       "first_seen_ts": 1798737931.7645853,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798743308852974",
+      "title": "Trio of sport stars unveiled as 2026 Nos Galan mystery runners",
+      "link": "https://www.bbc.co.uk/news/articles/c34ggr4e9dp1o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c34ggr4e9dp1o",
+      "summary": "Nos Galan organisers said the unveiling marked a special celebration of Welsh sporting achievement.",
+      "published": "2026-12-31T18:04:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/c30f7fe0-0542-11f2-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1798743333.4065003,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
