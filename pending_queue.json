@@ -1,5 +1,19 @@
 {
-  "lenient": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no#10",
+      "title": "The men's footballers who could be on the move in January",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no",
+      "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+      "published": "2026-12-31T19:07:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
+      "first_seen_ts": 1798745131.6012928,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "strict": [
     {
       "id": "1798737312741079",
@@ -36,6 +50,19 @@
       "published": "2026-12-31T18:04:24+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/c30f7fe0-0542-11f2-b462-6bbda1ac84cb.jpg",
       "first_seen_ts": 1798743333.4065003,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798744812543659",
+      "title": "The men's footballers who could be on the move in January",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no",
+      "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+      "published": "2026-12-31T19:07:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png",
+      "first_seen_ts": 1798745131.6012928,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
