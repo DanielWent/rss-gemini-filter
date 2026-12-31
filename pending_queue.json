@@ -27,60 +27,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798677311971080",
-      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
-      "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o",
-      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
-      "published": "2026-12-31T00:10:50+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d14/live/a1b81590-fd46-11f1-846a-eb263a05727a.jpg",
-      "first_seen_ts": 1798678550.9907706,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798677311971076",
-      "title": "Why Man Utd's January agenda hangs on Rashford's future",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
-      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-      "published": "2026-12-31T00:08:49+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg",
-      "first_seen_ts": 1798678550.9907706,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798680313845011",
-      "title": "Can the food we eat boost our mood?",
-      "link": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cwddd7l337pqo",
-      "summary": "There is a deep connection between our mind and our gut - so could the right foods boost our mental health?",
-      "published": "2026-12-31T01:18:06+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d330/live/cd42ec20-fd42-11f1-846a-eb263a05727a.jpg",
-      "first_seen_ts": 1798680330.8395174,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798678825687299",
-      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo",
-      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-      "published": "2026-12-31T00:58:09+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00a9/live/f399af70-04af-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798680330.8395174,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
