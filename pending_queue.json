@@ -1,28 +1,55 @@
 {
-  "lenient": [],
-  "strict": [
+  "lenient": [
     {
-      "id": "1798719323141526",
+      "id": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo#1",
+      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo",
+      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+      "published": "2026-12-31T12:34:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2794/live/055fd330-0508-11f2-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1798721729.225665,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko#1",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "published": "2026-12-31T12:33:17+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a4f0/live/76616030-0512-11f2-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798721729.225665,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo#10",
       "title": "Who makes our pundits' Lions women XV?",
       "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
       "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo",
       "summary": "With 2027 bringing the first Lions women's tour to New Zealand, BBC Sport pundits and journalists give their picks of who should make the team for the first Test.",
       "published": "2026-12-31T11:55:47+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f641/live/f94ca230-043a-11f2-867a-3f6d23f2a099.png",
-      "first_seen_ts": 1798719933.667118,
-      "stage1_passed": true,
+      "first_seen_ts": 1798721729.225665,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
-    },
+    }
+  ],
+  "strict": [
     {
-      "id": "1798719323141525",
-      "title": "In pictures: Snowy end to 2026 for parts of Scotland",
-      "link": "https://www.bbc.co.uk/news/articles/cw1mme3xp2pko?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cw1mme3xp2pko",
-      "summary": "The Highlands and Perth and Kinross are among the places to experience the wintry weather.",
-      "published": "2026-12-31T11:53:34+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/620f/live/79ba4d00-0503-11f2-b979-8da7a3a83feb.jpg",
-      "first_seen_ts": 1798719933.667118,
+      "id": "1798720812813283",
+      "title": "What secured Calvin Harris a place in the Guinness Book of World Records?",
+      "link": "https://www.bbc.co.uk/news/articles/cmy55yn0p07zo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmy55yn0p07zo",
+      "summary": "The year in news stories for the south of Scotland - were you paying attention?",
+      "published": "2026-12-30T22:41:12+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c371/live/50a8cec0-04a2-11f2-86c3-c5a2ba69f4de.jpg",
+      "first_seen_ts": 1798721729.225665,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
