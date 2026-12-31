@@ -38,6 +38,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo#1",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "published": "2026-12-31T08:11:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+      "first_seen_ts": 1798705537.309995,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo#10",
+      "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo",
+      "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
+      "published": "2026-12-31T07:56:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png",
+      "first_seen_ts": 1798705537.309995,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
