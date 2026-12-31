@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo#10",
+      "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
+      "link": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo",
+      "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
+      "published": "2026-12-31T09:00:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fdd/live/799d2630-feaf-11f1-83aa-1be806eb3ef7.png",
+      "first_seen_ts": 1798709129.7466516,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o#1",
       "title": "Dozens feared dead after avalanche buries Kashmir village",
       "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
@@ -24,6 +37,32 @@
       "published": "2026-12-31T07:56:20+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png",
       "first_seen_ts": 1798707336.665491,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798708816939121",
+      "title": "Hibs' Elding linked with Bologna - gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cqy00xgp9l0zo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cqy00xgp9l0zo",
+      "summary": "Hibs forward linked with Italian club as Scottish Premiership clubs agree new TV deal.",
+      "published": "2026-12-31T09:18:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfa2/live/b54e89c0-0473-11f2-857b-116d6e26972c.png",
+      "first_seen_ts": 1798709129.7466516,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798708816939120",
+      "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
+      "link": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo",
+      "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
+      "published": "2026-12-31T09:00:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0fdd/live/799d2630-feaf-11f1-83aa-1be806eb3ef7.png",
+      "first_seen_ts": 1798709129.7466516,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
