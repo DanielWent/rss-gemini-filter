@@ -53,11 +53,52 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798752311466183",
+      "title": "'Ronnie O'Sullivan of racing' Loughnane caps record year with five-timer",
+      "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/horse-racing/articles/c52eewygdg4wo",
+      "summary": "Jockey Billy Loughnane caps off a remarkable 2026 with a stunning five-timer at Lingfield, extending his tally to 312 winners for the calendar year.",
+      "published": "2026-12-31T21:02:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a6a/live/95ae4100-0559-11f2-8cd0-b516bacf533e.jpg",
+      "first_seen_ts": 1798752329.5750394,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798750823704798",
+      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o",
+      "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
+      "published": "2026-12-31T20:39:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
+      "first_seen_ts": 1798752329.5750394,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [],
+  "glasgow_world": [
+    {
+      "id": "9534670",
+      "title": "Parkdean Resorts slashes up to 50% off 2027 UK holidays - four-night breaks from \u00a379",
+      "link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-2027-cheap-uk-caravan-holidays-parkdean-79-pound-breaks-uk-staycation-deals-2027-parkdean-25-pound-deposit-9534670",
+      "clean_link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-2027-cheap-uk-caravan-holidays-parkdean-79-pound-breaks-uk-staycation-deals-2027-parkdean-25-pound-deposit-9534670",
+      "summary": "<p>With the Parkdean Resorts sale running until 6 January, you can book a four-night UK break from \u00a379 or a full week in Cornwall, Devon or Scotland from \u00a3199  </p>",
+      "published": "2026-12-31T21:00:58+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/31/15/24/rb_beach_img_8042_edit_48578.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
+      "first_seen_ts": 1798752329.5750394,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
