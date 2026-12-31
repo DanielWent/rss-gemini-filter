@@ -1,6 +1,73 @@
 {
-  "lenient": [],
-  "strict": [],
+  "lenient": [
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o#1",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+      "summary": "The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says.",
+      "published": "2026-12-31T06:09:41+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
+      "first_seen_ts": 1798698333.6442435,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
+  "strict": [
+    {
+      "id": "1798698312660727",
+      "title": "Astronaut wants to inspire more girls into space",
+      "link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmgllx2g7x9lo",
+      "summary": "Dr Rosemary Coogan, who was raised in Brighton, is set for a space mission by 2030.",
+      "published": "2026-12-31T06:14:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2f4/live/cc0233c0-045e-11f2-b858-7d969661e661.jpg",
+      "first_seen_ts": 1798698333.6442435,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798698312660726",
+      "title": "What hit the headlines in Sussex this year?",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo",
+      "summary": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
+      "published": "2026-12-31T06:13:34+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaa6/live/7750f470-f45f-11f0-9d3e-19fc3cce7a2f.jpg",
+      "first_seen_ts": 1798698333.6442435,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798698312660725",
+      "title": "Why could more hot weather hurt our fish?",
+      "link": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo",
+      "summary": "More than half of fish deaths incidents are over the summer: what might more heat mean for them?",
+      "published": "2026-12-31T06:10:39+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34af/live/3b7e9070-fd4f-11f1-857b-116d6e26972c.png",
+      "first_seen_ts": 1798698333.6442435,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798698312660724",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o",
+      "summary": "The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says.",
+      "published": "2026-12-31T06:09:41+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
+      "first_seen_ts": 1798698333.6442435,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
