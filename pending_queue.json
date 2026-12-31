@@ -110,34 +110,7 @@
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9533811",
-      "title": "Hidden Tesco Mobile page offers 60GB data for \u00a38 a month - plus \u00a330 off a food shop",
-      "link": "https://www.glasgowworld.com/recommended/tesco-mobile-sim-only-deals-tesco-mobile-60gb-8-pounds-cheap-sim-only-deals-uk-2027-tesco-mobile-affiliate-offers-tesco-clubcard-mobile-deals-9533811",
-      "clean_link": "https://www.glasgowworld.com/recommended/tesco-mobile-sim-only-deals-tesco-mobile-60gb-8-pounds-cheap-sim-only-deals-uk-2027-tesco-mobile-affiliate-offers-tesco-clubcard-mobile-deals-9533811",
-      "summary": "<p>If your phone contract is up for renewal, Tesco Mobile's affiliate-only page is offering 60GB for \u00a38 a month, free EU roaming and a \u00a330 Clubcard bonus  </p>",
-      "published": "2026-12-31T15:00:45+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/22/15/46/gettyimages-1388943864.jpeg?width=1200&auto=webp&trim=0%2C9%2C7%2C0",
-      "first_seen_ts": 1798730730.1862643,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9516445",
-      "title": "London\u2019s 45-minute children\u2019s sightseeing tour has a 20% discount for the final weekend of the holidays",
-      "link": "https://www.glasgowworld.com/recommended/london-kids-bus-tour-original-tour-new-year-festive-discount-9516445",
-      "clean_link": "https://www.glasgowworld.com/recommended/london-kids-bus-tour-original-tour-new-year-festive-discount-9516445",
-      "summary": "<p>T he festive discount on individual children's and adults' tickets runs until January 3, subject to available departures.  </p>",
-      "published": "2026-12-31T16:30:18+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/04/12/26/original-tour-family-open-top-bus-ed36fe79.jpeg?width=1200&auto=webp&trim=0%2C3%2C0%2C3",
-      "first_seen_ts": 1798736129.4232006,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
