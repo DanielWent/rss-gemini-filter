@@ -1,6 +1,58 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo#3",
+      "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+      "link": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo",
+      "summary": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
+      "published": "2026-12-31T01:57:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c54/live/ec246910-fe1a-11f1-8a12-ff4890b186c7.jpg",
+      "first_seen_ts": 1798685701.6448221,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo#3",
+      "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+      "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo",
+      "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
+      "published": "2026-12-31T02:10:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa53/live/1ea5d200-045d-11f2-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798685701.6448221,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c8933pzyr930o#3",
+      "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+      "link": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c8933pzyr930o",
+      "summary": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
+      "published": "2026-12-30T23:00:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8375/live/de621a60-0451-11f2-b858-7d969661e661.jpg",
+      "first_seen_ts": 1798685701.6448221,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o#5",
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+      "published": "2026-12-31T01:52:39+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "first_seen_ts": 1798685701.6448221,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o#1",
       "title": "England's record-breaking coastal path facing rerouting in battle with sea",
       "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
@@ -27,25 +79,38 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
-  "grassroots_running": [],
-  "glasgow_times": [],
-  "glasgow_live": [],
-  "glasgow_world": [
+  "strict": [
     {
-      "id": "9532747",
-      "title": "East Kilbride ambulance worker who responded to Clutha disaster recognised with New Year Honour",
-      "link": "https://www.glasgowworld.com/news/east-kilbride-ambulance-worker-recognised-with-new-year-honour-9532747",
-      "clean_link": "https://www.glasgowworld.com/news/east-kilbride-ambulance-worker-recognised-with-new-year-honour-9532747",
-      "summary": "<p>Pat O'Meara, a Scottish Ambulance Service worker from East Kilbride, has been awarded an OBE in the New Year Honours List</p>",
-      "published": "2026-12-30T22:30:30+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/30/14/58/9476f3fddfab4040b362b756a0177b68.jpeg?width=1200&auto=webp&trim=29%2C0%2C594%2C2",
-      "first_seen_ts": 1798671333.766142,
-      "stage1_passed": false,
+      "id": "1798683312566590",
+      "title": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
+      "link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo",
+      "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
+      "published": "2026-12-31T02:10:25+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aa53/live/1ea5d200-045d-11f2-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798685701.6448221,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798683312566589",
+      "title": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
+      "link": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo",
+      "summary": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
+      "published": "2026-12-31T01:57:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c54/live/ec246910-fe1a-11f1-8a12-ff4890b186c7.jpg",
+      "first_seen_ts": 1798685701.6448221,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "grassroots_running": [],
+  "glasgow_times": [],
+  "glasgow_live": [],
+  "glasgow_world": [],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
