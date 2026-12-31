@@ -92,6 +92,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798687815809428",
+      "title": "The Papers: 'Risk of winter blackout' and 'Cracking news, Gromit'",
+      "link": "https://www.bbc.co.uk/news/articles/c60mm917zvlxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c60mm917zvlxo",
+      "summary": "The New Year Honours list dominates Thursday's papers, with Wallace &amp; Gromit creator Nick Park on many front pages.",
+      "published": "2026-12-31T03:00:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6db/live/f063a530-04c4-11f2-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798689335.897868,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
