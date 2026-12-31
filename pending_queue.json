@@ -66,7 +66,34 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798677311971080",
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o",
+      "summary": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+      "published": "2026-12-31T00:10:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d14/live/a1b81590-fd46-11f1-846a-eb263a05727a.jpg",
+      "first_seen_ts": 1798678550.9907706,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798677311971076",
+      "title": "Why Man Utd's January agenda hangs on Rashford's future",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo",
+      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+      "published": "2026-12-31T00:08:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e46a/live/75f34240-04a8-11f2-9322-abe92da59890.jpg",
+      "first_seen_ts": 1798678550.9907706,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
