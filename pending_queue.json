@@ -112,32 +112,6 @@
   "glasgow_live": [],
   "glasgow_world": [
     {
-      "id": "9511465",
-      "title": "Ninja soup maker cooks lunch in 20 minutes but its 1.7-litre jug has a smaller limit for soup (aff)",
-      "link": "https://www.glasgowworld.com/recommended/ninja-soup-maker-has-two-different-limits-for-one-jug-9511465",
-      "clean_link": "https://www.glasgowworld.com/recommended/ninja-soup-maker-has-two-different-limits-for-one-jug-9511465",
-      "summary": "<p>The same glass jug can turn out four bowls of hot soup or a larger batch of cold drinks.</p>",
-      "published": "2026-12-31T07:00:11+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/03/16/21/cs-6db86091-d12d-40c6-b6ef-fbcd75440aca.jpg?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1798701930.235929,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9533567",
-      "title": "Parkdean\u2019s New Year sale has \u00a399 UK coastal breaks for 2027 - and eight popular parks are in the mix",
-      "link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-2027-parkdean-99-pound-holidays-cheap-half-term-breaks-uk-2027-parkdean-february-half-term-deals-cheap-family-caravan-holidays-9533567",
-      "clean_link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-2027-parkdean-99-pound-holidays-cheap-half-term-breaks-uk-2027-parkdean-february-half-term-deals-cheap-family-caravan-holidays-9533567",
-      "summary": "<p>Families can lock in 2027 coastal breaks from just \u00a399 across Cornwall, East Sussex, Suffolk, Scotland and more before Parkdean's New Year sale wraps up on 6 January  </p>",
-      "published": "2026-12-31T08:31:43+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/24/14/19/rb_jumping-in-sand_img_7447_48186.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
-      "first_seen_ts": 1798707336.665491,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "9532845",
       "title": "Ecovacs Deebot X12S OmniCyclone review: The roller-mopping robot vacuum that pre-treats stains",
       "link": "https://www.glasgowworld.com/recommended/ecovacs-deebot-x12s-review-ecovacs-x12s-omnicyclone-uk-best-robot-vacuum-and-mop-2026-roller-mop-robot-vacuum-robot-vacuum-for-dogs-9532845",
@@ -146,33 +120,7 @@
       "published": "2026-12-31T09:31:35+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/30/15/07/imgi_43_061915_47742.jpeg?width=1200&auto=webp&trim=0%2C60%2C0%2C540",
       "first_seen_ts": 1798710933.0910673,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9517010",
-      "title": "Stars of 2027: How Scotstoun\u2019s rising squash talent with top-100 target mixes tour life with university studies",
-      "link": "https://www.glasgowworld.com/sport/stars-of-2027-how-scotstouns-rising-squash-talent-with-top-100-target-mixes-tour-life-with-university-studies-9517010",
-      "clean_link": "https://www.glasgowworld.com/sport/stars-of-2027-how-scotstouns-rising-squash-talent-with-top-100-target-mixes-tour-life-with-university-studies-9517010",
-      "summary": "<p>Balancing sports science studies at Heriot-Watt with global PSA tournaments, the Scotstoun-raised player is targeting a place in the world\u2019s top 100</p>",
-      "published": "2026-12-31T10:00:33+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/24/14/43/4b56f190-5ab0-4a8a-90f5-d3103073c7dd-(1).jpeg?width=1200&auto=webp&trim=0%2C11%2C0%2C16",
-      "first_seen_ts": 1798711929.6359973,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "9533693",
-      "title": "Woman, 32, charged over \u00a335,335 worth of stolen goods from Glasgow city centre shops",
-      "link": "https://www.glasgowworld.com/news/crime/glasgow-woman-charged-stolen-goods-9533693",
-      "clean_link": "https://www.glasgowworld.com/news/crime/glasgow-woman-charged-stolen-goods-9533693",
-      "summary": "<p>A 32-year-old woman has been arrested and charged after officers in Glasgow city centre recovered stolen goods valued at over \u00a335,000</p>",
-      "published": "2026-12-31T09:51:32+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/15/16/2026_12_15_16_32_27_195_15-12-2026-police%2520stock-sco-034.JPG?width=1200&auto=webp&crop=3%3A2",
-      "first_seen_ts": 1798711929.6359973,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
