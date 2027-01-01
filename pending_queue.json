@@ -1,60 +1,6 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo#1",
-      "title": "Nigel Farage marries long-term partner Laure Ferrari",
-      "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo",
-      "summary": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
-      "published": "2027-01-01T19:33:30+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72a4/live/aa5127d0-0612-11f2-9442-7bcd45367936.jpg",
-      "first_seen_ts": 1798833329.4063685,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1798839312295973",
-      "title": "Meet the 14-year-old, trailblazing tennis player",
-      "link": "https://www.bbc.co.uk/sport/tennis/articles/cr7887eggqwqo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/tennis/articles/cr7887eggqwqo",
-      "summary": "BBC Sport NI meets teenager Aryia Pringle-Quinn, who made history at the Irish Indoor Tennis Championships on New Year's Eve.",
-      "published": "2027-01-01T19:00:50+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a5e/live/43ef8cd0-0611-11f2-9442-7bcd45367936.jpg",
-      "first_seen_ts": 1798840529.0772245,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798842306936404",
-      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
-      "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
-      "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
-      "published": "2027-01-01T22:23:24+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7867/live/5b3e4890-04ef-11f2-b114-f7f97bf34b2c.jpg",
-      "first_seen_ts": 1798842327.2553055,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798840811770589",
-      "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
-      "link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o",
-      "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
-      "published": "2027-01-01T21:49:30+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e8db/live/a117f820-febe-11f1-b629-6b90790b66f4.jpg",
-      "first_seen_ts": 1798842327.2553055,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
+  "strict": [],
   "grassroots_running": [
     {
       "id": "1798837815334505",
@@ -73,21 +19,7 @@
   ],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9534489",
-      "title": "Lofree Flow Lite 2 84 review: A cracking compact mechanical deck",
-      "link": "https://www.glasgowworld.com/recommended/lofree-flow-lite-2-84-review-a-worthy-low-profile-upgrade-9534489",
-      "clean_link": "https://www.glasgowworld.com/recommended/lofree-flow-lite-2-84-review-a-worthy-low-profile-upgrade-9534489",
-      "summary": "<p>With a 50 per cent bigger battery, a refined flatter design, softer gasket-mounted typing and full VIA support, the Lofree Flow Lite 2 84 is a cracking compact keyboard  </p>",
-      "published": "2027-01-01T19:00:16+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/31/15/55/Gemini_Generated_Image_8afccd63ce8e27a9-(5).jpeg?width=1200&auto=webp&trim=0%2C243%2C6%2C191",
-      "first_seen_ts": 1798831530.9632337,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
