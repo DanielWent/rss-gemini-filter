@@ -1,58 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o#1",
-      "title": "Two arrested after man dies in Slough triple stabbing",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o",
-      "summary": "Another man is in hospital in a serious condition while a woman suffered injuries to an arm, police say.",
-      "published": "2027-01-01T06:07:09+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
-      "first_seen_ts": 1798784730.6893842,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o#1",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
-      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "published": "2027-01-01T06:13:43+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798788331.1116097,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmrly355k56ko#4",
-      "title": "Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?",
-      "link": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmrly355k56ko",
-      "summary": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
-      "published": "2026-12-31T23:01:49+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a0c/live/89193430-c301-11f1-9955-5d2e13ff2bea.jpg",
-      "first_seen_ts": 1798788331.1116097,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o#9",
-      "title": "Arsenal to rival Chelsea for Scott - Friday's gossip",
-      "link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c65yygw78387o",
-      "summary": "Arsenal to rival Chelsea for Alex Scott, RB Leipzig up asking price for Antonio Nusa and Bayern Munich officially inform Liverpool of Rio Ngumoha interest, plus more.",
-      "published": "2026-12-31T20:39:11+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1656/live/4ad72940-053f-11f2-b462-6bbda1ac84cb.png",
-      "first_seen_ts": 1798790131.444396,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo#9",
       "title": "The rising cost of running - are marathons worth it?",
       "link": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
@@ -61,39 +9,12 @@
       "published": "2027-01-01T08:45:41+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8117/live/f2038b00-f3d8-11f1-a11e-7d1d67700488.png",
       "first_seen_ts": 1798793728.0081522,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1798791312820699",
-      "title": "BBC Thrive - your new home for fitness, nutrition and wellbeing content",
-      "link": "https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo",
-      "summary": "The BBC is kicking off 2027 with the launch of BBC Thrive, helping audiences across the UK to get moving, eat well and feel good.",
-      "published": "2027-01-01T08:00:33+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76f5/live/107597d0-0519-11f2-8c99-63d4bb1b0bbe.jpg",
-      "first_seen_ts": 1798791928.101821,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798792817325643",
-      "title": "Can growing Dragons lose tag as Wales' bottom team?",
-      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cklyynjd2en6o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cklyynjd2en6o",
-      "summary": "Dragons aim to keep hitting milestones in their progress under Filo Tiatia in the United Rugby Championship (URC).",
-      "published": "2027-01-01T08:28:48+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/00bf/live/0d6bf1a0-0466-11f2-bf77-69cfcc2b6d8b.jpg",
-      "first_seen_ts": 1798793728.0081522,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
