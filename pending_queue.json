@@ -1,32 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo#1",
-      "title": "Stop young people being 'left behind', archbishop to say in new year speech",
-      "link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c6lyywgkd0jjo",
-      "summary": "Archbishop of Canterbury Dame Sarah Mullally will use her new year message to highlight problems facing young people, including loneliness and unemployment.",
-      "published": "2027-01-01T00:23:20+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc5/live/c3f183d0-0534-11f2-99bc-6bc8f8b395ce.jpg",
-      "first_seen_ts": 1798764929.7377748,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo#1",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo",
-      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "published": "2027-01-01T01:08:55+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
-      "first_seen_ts": 1798766750.4604936,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/cw0778394981o#1",
       "title": "At least 60 dead after avalanche buries Kashmir village",
       "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
@@ -35,46 +9,7 @@
       "published": "2027-01-01T01:43:18+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
       "first_seen_ts": 1798768539.6688735,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o#3",
-      "title": "Four things to consider as energy prices soar",
-      "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o",
-      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-      "published": "2027-01-01T01:34:37+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5f2/live/8b22ea40-ecab-11f1-aefe-a973a49fb758.jpg",
-      "first_seen_ts": 1798768539.6688735,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o#3",
-      "title": "Will I get the \u00a3100 energy payment and when will I receive it?",
-      "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o",
-      "summary": "Here is what you need to know about the payment that millions will receive from January.",
-      "published": "2027-01-01T01:36:19+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c06e/live/66b0c920-d2ed-11f1-8d86-83eebc838351.jpg",
-      "first_seen_ts": 1798768539.6688735,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo#1",
-      "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-      "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo",
-      "summary": "The 23 contestants also include a political assistant, an A&amp;E nurse, a bus driver, a farmer and a primary school teacher.",
-      "published": "2027-01-01T02:07:11+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9509/live/bf008420-053e-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798770331.017656,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     },
@@ -87,7 +22,7 @@
       "published": "2027-01-01T02:52:11+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
       "first_seen_ts": 1798773929.0617335,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
