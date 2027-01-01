@@ -1,6 +1,19 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo#1",
+      "title": "The Who to return with first album in nearly eight years in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo",
+      "summary": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
+      "published": "2027-01-01T09:40:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a71d/live/88e2b5a0-05c2-11f2-a0fd-d55129ceb920.jpg",
+      "first_seen_ts": 1798797345.8554623,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo#9",
       "title": "The rising cost of running - are marathons worth it?",
       "link": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
@@ -14,7 +27,60 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798797312532157",
+      "title": "The Who to return with first album in nearly eight years in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo",
+      "summary": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
+      "published": "2027-01-01T09:40:46+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a71d/live/88e2b5a0-05c2-11f2-a0fd-d55129ceb920.jpg",
+      "first_seen_ts": 1798797345.8554623,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798797312532156",
+      "title": "Davis joins Warriors as Green moves to Wizards in blockbuster deal",
+      "link": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo",
+      "summary": "Ten-time NBA All-Star Anthony Davis moves to the Golden State Warriors from the Washington Wizards as part of a trade that includes four-time NBA champion Draymond Green.",
+      "published": "2027-01-01T09:32:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a95/live/f7193230-05c0-11f2-a0fd-d55129ceb920.jpg",
+      "first_seen_ts": 1798797345.8554623,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798795820297777",
+      "title": "Bengals beat Ravens in overtime to make play-offs",
+      "link": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o",
+      "summary": "A Joe Burrow-inspired Cincinnati Bengals clinch an NFL play-off spot with victory in overtime against the Baltimore Ravens.",
+      "published": "2027-01-01T09:14:52+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3828/live/cffc6b80-05c1-11f2-a0fd-d55129ceb920.jpg",
+      "first_seen_ts": 1798797345.8554623,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798795820297776",
+      "title": "Celtic and Rangers players should join same 'all star' team, minister suggested",
+      "link": "https://www.bbc.co.uk/news/articles/crp334z7vk04o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/crp334z7vk04o",
+      "summary": "Fergus Ewing pitched the combined Celtic and Rangers team in a 2011 paper to the cabinet at a time when Scotland was struggling with sectarianism.",
+      "published": "2027-01-01T09:14:20+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/45d3f560-052e-11f2-99bc-6bc8f8b395ce.jpg",
+      "first_seen_ts": 1798797345.8554623,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
