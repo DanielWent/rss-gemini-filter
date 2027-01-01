@@ -12,6 +12,33 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o#9",
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o",
+      "summary": "David Moyes warned Everton fans to be \"careful what you wish for\" earlier this week after they voiced their frustration at the club's recent poor run of form \u2013 what is certain is that none of them wishing for the sort of performance produced at Elland Road on Friday.",
+      "published": "2027-01-01T23:51:39+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8e3b/live/d973e8d0-0627-11f2-9eb8-877b30e7c4ae.jpg",
+      "first_seen_ts": 1798847749.1332307,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false,
+      "embedded_fallback_text": "David Moyes warned Everton fans to be \"careful what you wish for\" earlier this week after they voiced their frustration at the club's recent poor run of form \u2013 what is certain is that none of them wishing for the sort of performance produced at Elland Road on Friday."
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo#9",
+      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
+      "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+      "published": "2027-01-01T23:17:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
+      "first_seen_ts": 1798847749.1332307,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -24,6 +51,32 @@
       "published": "2027-01-01T23:00:55+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
       "first_seen_ts": 1798845931.4142396,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798846815860298",
+      "title": "The Papers: 'Nigel weds in secret' and 'Power struggle over oil'",
+      "link": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cw4ggk8534dxo",
+      "summary": "Nigel Farage's nuptials and continuing concerns over the energy sector feature on many front pages.",
+      "published": "2027-01-01T23:21:41+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f86/live/4dbe5f40-0632-11f2-8d28-5bc5d2f98eb5.jpg",
+      "first_seen_ts": 1798847749.1332307,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798846815860297",
+      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo",
+      "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+      "published": "2027-01-01T23:17:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9757/live/74a17f60-0520-11f2-8926-5b8e201ee494.jpg",
+      "first_seen_ts": 1798847749.1332307,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
