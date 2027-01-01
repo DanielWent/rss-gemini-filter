@@ -53,6 +53,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o#1",
+      "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "published": "2027-01-01T11:03:29+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "first_seen_ts": 1798802732.7119617,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o#9",
+      "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
+      "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o",
+      "summary": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+      "published": "2027-01-01T11:01:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e498/live/0cabaa60-05d0-11f2-8bbd-7fc3ccdec2af.jpg",
+      "first_seen_ts": 1798802732.7119617,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo#9",
       "title": "The rising cost of running - are marathons worth it?",
       "link": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
@@ -76,6 +102,19 @@
       "published": "2027-01-01T09:41:17+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c01/live/f2401e20-feb5-11f1-83aa-1be806eb3ef7.jpg",
       "first_seen_ts": 1798800929.495857,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798801815889429",
+      "title": "Cheltenham's New Year's Day meet abandoned after rain and snow",
+      "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o",
+      "summary": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
+      "published": "2027-01-01T11:01:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e498/live/0cabaa60-05d0-11f2-8bbd-7fc3ccdec2af.jpg",
+      "first_seen_ts": 1798802732.7119617,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
@@ -107,6 +146,19 @@
       "published": "2027-01-01T09:54:09+00:00",
       "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjZkYjkzMjU2LWYwMmYtNGEyNC1iNmYxLTA2YzEyOWNlZTM1MDplZTNlNDcwNy1mYWQ3LTRiN2MtYTVkZi1kMDBkY2FjYjJlMjc=.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1798799133.050518,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9534408",
+      "title": "Boox Note Air6 C review: This colour E Ink tablet does something its rivals can\u2019t",
+      "link": "https://www.glasgowworld.com/recommended/boox-note-air6-c-review-boox-note-air-6-c-uk-colour-e-ink-tablet-2026-best-digital-notebook-kaleido-3-tablet-review-9534408",
+      "clean_link": "https://www.glasgowworld.com/recommended/boox-note-air6-c-review-boox-note-air-6-c-uk-colour-e-ink-tablet-2026-best-digital-notebook-kaleido-3-tablet-review-9534408",
+      "summary": "<p>Priced around \u00a3550 with a colour E Ink display, Android 16 and full Google Play access, the Boox Note Air6 C is a comprehensive digital notebook with plenty of tricks up its sleeve  </p>",
+      "published": "2027-01-01T11:00:54+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/31/13/02/Note_Air6C__01.jpeg?width=1200&auto=webp&trim=0%2C646%2C0%2C82",
+      "first_seen_ts": 1798802732.7119617,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
