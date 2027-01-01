@@ -64,6 +64,19 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o#4",
+      "title": "Truck explosion in New York City injures at least three",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+      "summary": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
+      "published": "2027-01-01T17:52:19+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+      "first_seen_ts": 1798827932.5481799,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -76,6 +89,32 @@
       "published": "2027-01-01T17:25:08+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
       "first_seen_ts": 1798826146.3538077,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798827317790373",
+      "title": "Truck explosion in New York City injures at least three",
+      "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o",
+      "summary": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
+      "published": "2027-01-01T17:52:19+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+      "first_seen_ts": 1798827932.5481799,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798827317790372",
+      "title": "In pictures: Swimmers brace chilly water for traditional new year dip",
+      "link": "https://www.bbc.co.uk/news/articles/cwe99v2gn40go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cwe99v2gn40go",
+      "summary": "The Loony Dook first started as a joke in 1987 when a group of friends went for a swim in the freezing waters on New Year's Day in a bid to cure their hangovers.",
+      "published": "2027-01-01T17:50:40+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8108/live/be773a60-0603-11f2-9482-1fe8b740ebf2.jpg",
+      "first_seen_ts": 1798827932.5481799,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
