@@ -12,9 +12,75 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o#1",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "published": "2027-01-01T06:13:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798788331.1116097,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmrly355k56ko#4",
+      "title": "Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?",
+      "link": "https://www.bbc.co.uk/news/articles/cmrly355k56ko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmrly355k56ko",
+      "summary": "Andrew Scott is gaining Oscar-buzz for his performance as the Edinburgh-born actor who died from a complication of Aids in 1990.",
+      "published": "2026-12-31T23:01:49+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a0c/live/89193430-c301-11f1-9955-5d2e13ff2bea.jpg",
+      "first_seen_ts": 1798788331.1116097,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798788307539020",
+      "title": "Trust hopes to return wild beavers to county in 2027",
+      "link": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o",
+      "summary": "The Nottinghamshire Wildlife Trust says the project is moving forward thanks to crucial funding.",
+      "published": "2027-01-01T07:14:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0af5/live/b2c33940-fad6-11f1-9a3b-5d1eca5dc5f4.png",
+      "first_seen_ts": 1798788331.1116097,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798788307539019",
+      "title": "Closed community hub premises could be sold",
+      "link": "https://www.bbc.co.uk/news/articles/ckx22wp10z0jo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckx22wp10z0jo",
+      "summary": "Administrators explore options for the sale and future use of Romney Marsh Community Hub in Kent.",
+      "published": "2027-01-01T07:04:26+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1634/live/70ca3440-0502-11f2-b979-8da7a3a83feb.png",
+      "first_seen_ts": 1798788331.1116097,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798786819085633",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "published": "2027-01-01T06:13:43+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+      "first_seen_ts": 1798788331.1116097,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
