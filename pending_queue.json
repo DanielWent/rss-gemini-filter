@@ -14,7 +14,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798839312295973",
+      "title": "Meet the 14-year-old, trailblazing tennis player",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/cr7887eggqwqo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/tennis/articles/cr7887eggqwqo",
+      "summary": "BBC Sport NI meets teenager Aryia Pringle-Quinn, who made history at the Irish Indoor Tennis Championships on New Year's Eve.",
+      "published": "2027-01-01T19:00:50+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a5e/live/43ef8cd0-0611-11f2-9442-7bcd45367936.jpg",
+      "first_seen_ts": 1798840529.0772245,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [
     {
       "id": "1798837815334505",
