@@ -53,6 +53,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798834810080983",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cre339210x1ko",
+      "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "published": "2027-01-01T19:52:32+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d297/live/04098230-05dd-11f2-8a05-a59d269f810f.jpg",
+      "first_seen_ts": 1798835133.9870648,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
