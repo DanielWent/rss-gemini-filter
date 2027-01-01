@@ -14,6 +14,45 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo#1",
+      "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
+      "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo",
+      "summary": "Drivers are being urged to consider whether their journeys are necessary before setting off.",
+      "published": "2027-01-01T10:15:18+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1741/live/bf419110-05c8-11f2-a0fd-d55129ceb920.jpg",
+      "first_seen_ts": 1798799133.050518,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo#9",
+      "title": "England face Ireland, France and Italy in World Cup warm-ups",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmdxxkl1kkwlo",
+      "summary": "England will face Ireland, France and Italy as they prepare for the 2027 Rugby World Cup in Australia.",
+      "published": "2027-01-01T10:00:07+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2c1/live/69c42740-05bc-11f2-86e8-45d32d4a2c92.jpg",
+      "first_seen_ts": 1798799133.050518,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o#9",
+      "title": "The surprise contenders in Europe's top leagues",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o",
+      "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
+      "published": "2027-01-01T09:50:10+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg",
+      "first_seen_ts": 1798799133.050518,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo#9",
       "title": "The rising cost of running - are marathons worth it?",
       "link": "https://www.bbc.co.uk/sport/athletics/articles/cm9q832ewq2qo?at_medium=RSS&at_campaign=rss",
@@ -27,60 +66,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798797312532157",
-      "title": "The Who to return with first album in nearly eight years in 2027",
-      "link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo",
-      "summary": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
-      "published": "2027-01-01T09:40:46+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a71d/live/88e2b5a0-05c2-11f2-a0fd-d55129ceb920.jpg",
-      "first_seen_ts": 1798797345.8554623,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798797312532156",
-      "title": "Davis joins Warriors as Green moves to Wizards in blockbuster deal",
-      "link": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo",
-      "summary": "Ten-time NBA All-Star Anthony Davis moves to the Golden State Warriors from the Washington Wizards as part of a trade that includes four-time NBA champion Draymond Green.",
-      "published": "2027-01-01T09:32:49+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a95/live/f7193230-05c0-11f2-a0fd-d55129ceb920.jpg",
-      "first_seen_ts": 1798797345.8554623,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798795820297777",
-      "title": "Bengals beat Ravens in overtime to make play-offs",
-      "link": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/american-football/articles/cqwyynl9z030o",
-      "summary": "A Joe Burrow-inspired Cincinnati Bengals clinch an NFL play-off spot with victory in overtime against the Baltimore Ravens.",
-      "published": "2027-01-01T09:14:52+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3828/live/cffc6b80-05c1-11f2-a0fd-d55129ceb920.jpg",
-      "first_seen_ts": 1798797345.8554623,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798795820297776",
-      "title": "Celtic and Rangers players should join same 'all star' team, minister suggested",
-      "link": "https://www.bbc.co.uk/news/articles/crp334z7vk04o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/crp334z7vk04o",
-      "summary": "Fergus Ewing pitched the combined Celtic and Rangers team in a 2011 paper to the cabinet at a time when Scotland was struggling with sectarianism.",
-      "published": "2027-01-01T09:14:20+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/811b/live/45d3f560-052e-11f2-99bc-6bc8f8b395ce.jpg",
-      "first_seen_ts": 1798797345.8554623,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
@@ -94,6 +80,19 @@
       "published": "2027-01-01T08:26:20+00:00",
       "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/17/07/v2-image-production-cf2873fca74fcd8fbc48089071867a5fY29udGVudHNlYXJjaGFwaSwxNzk3NTc3OTEw-2.85461810.jpg?width=1200&auto=webp&crop=3%3A2",
       "first_seen_ts": 1798793728.0081522,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "9535054",
+      "title": "Cannabis with \u00a385k street value seized by Glasgow cops in swoop",
+      "link": "https://www.glasgowworld.com/news/cannabis-cultivation-seized-glasgow-cop-9535054",
+      "clean_link": "https://www.glasgowworld.com/news/cannabis-cultivation-seized-glasgow-cop-9535054",
+      "summary": "<p>Police Scotland officers discovered the cannabis cultivation in a property on Buccleuch Street, Glasgow, with an estimated street value of around \u00a385,000</p>",
+      "published": "2027-01-01T09:54:09+00:00",
+      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjZkYjkzMjU2LWYwMmYtNGEyNC1iNmYxLTA2YzEyOWNlZTM1MDplZTNlNDcwNy1mYWQ3LTRiN2MtYTVkZi1kMDBkY2FjYjJlMjc=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1798799133.050518,
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
