@@ -27,6 +27,32 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798842306936404",
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o",
+      "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+      "published": "2027-01-01T22:23:24+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7867/live/5b3e4890-04ef-11f2-b114-f7f97bf34b2c.jpg",
+      "first_seen_ts": 1798842327.2553055,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798840811770589",
+      "title": "My best friend tried to be my surrogate three times after cancer left me infertile",
+      "link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqe9kepynk38o",
+      "summary": "Jordan went through three rounds of IVF to try and make her best friend's dream of having a child come true.",
+      "published": "2027-01-01T21:49:30+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e8db/live/a117f820-febe-11f1-b629-6b90790b66f4.jpg",
+      "first_seen_ts": 1798842327.2553055,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [
