@@ -118,6 +118,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798828816380215",
+      "title": "Forward struggles caught up with Wrexham - Parkinson",
+      "link": "https://www.bbc.co.uk/sport/football/articles/ck8dd1gmpqmlo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/ck8dd1gmpqmlo",
+      "summary": "Phil Parkinson rues the lack of forward options Wrexham currently have available after his side started 2027 with a loss to Bolton Wanderers.",
+      "published": "2027-01-01T18:20:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac37/live/a2bdb5b0-060d-11f2-a011-d96b57248f70.jpg",
+      "first_seen_ts": 1798829727.3566275,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
