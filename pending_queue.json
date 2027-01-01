@@ -51,9 +51,36 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no#4",
+      "title": "Brazilian footballer dies after suffering head injury in training",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
+      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "published": "2027-01-01T17:25:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+      "first_seen_ts": 1798826146.3538077,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798825814545740",
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no",
+      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "published": "2027-01-01T17:25:08+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+      "first_seen_ts": 1798826146.3538077,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
