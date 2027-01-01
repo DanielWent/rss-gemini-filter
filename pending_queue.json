@@ -51,13 +51,79 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o#1",
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "published": "2027-01-01T13:10:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798809932.1860926,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798809313544047",
+      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
+      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
+      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "published": "2027-01-01T13:10:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798809932.1860926,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798809313544046",
+      "title": "We discussed following legends - Maresca on Moyes chat",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o",
+      "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
+      "published": "2027-01-01T12:50:54+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
+      "first_seen_ts": 1798809932.1860926,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798809313544041",
+      "title": "'Christmas ruined' after woman's car locked in car park",
+      "link": "https://www.bbc.co.uk/news/articles/c9144xpyk8rjo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c9144xpyk8rjo",
+      "summary": "A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.",
+      "published": "2027-01-01T07:26:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36a4/live/798818a0-0533-11f2-99bc-6bc8f8b395ce.jpg",
+      "first_seen_ts": 1798809932.1860926,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
   "glasgow_world": [
+    {
+      "id": "9535308",
+      "title": "Police launch major investigation after teenager sexually assaulted in Paisley",
+      "link": "https://www.glasgowworld.com/news/crime/paisley-police-probe-sexual-serious-assault-9535308",
+      "clean_link": "https://www.glasgowworld.com/news/crime/paisley-police-probe-sexual-serious-assault-9535308",
+      "summary": "<p>The incident happened on Duke Street in Paisley in the early hours of Friday morning.</p>",
+      "published": "2027-01-01T12:56:50+00:00",
+      "image_url": "https://www.glasgowworld.com/jpim-static/image/2027/01/01/12/30/Screenshot-2027-01-01-125504.png?width=1200&auto=webp&trim=0%2C235%2C0%2C21",
+      "first_seen_ts": 1798809932.1860926,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
     {
       "id": "9534408",
       "title": "Boox Note Air6 C review: This colour E Ink tablet does something its rivals can\u2019t",
