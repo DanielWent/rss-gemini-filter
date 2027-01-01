@@ -64,6 +64,32 @@
       "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o#1",
+      "title": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o",
+      "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+      "published": "2027-01-01T13:48:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a784/live/b840a050-05d6-11f2-8284-810c579fb08b.jpg",
+      "first_seen_ts": 1798813531.9429667,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo#9",
+      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo",
+      "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+      "published": "2027-01-01T14:09:28+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5b4/live/1ea6b5f0-0519-11f2-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1798813531.9429667,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "strict": [
@@ -102,6 +128,19 @@
       "published": "2027-01-01T07:26:56+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36a4/live/798818a0-0533-11f2-99bc-6bc8f8b395ce.jpg",
       "first_seen_ts": 1798809932.1860926,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798812314360975",
+      "title": "Louie P\u00e9rez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+      "link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o",
+      "summary": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+      "published": "2027-01-01T13:48:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a784/live/b840a050-05d6-11f2-8284-810c579fb08b.jpg",
+      "first_seen_ts": 1798813531.9429667,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
