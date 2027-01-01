@@ -1,104 +1,10 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo#1",
-      "title": "Murder arrest as Battersea stab victim named",
-      "link": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cq8jje2vvj7xo",
-      "summary": "The victim has been named as Jason Ellington. He was found with stab wounds in  Battersea.",
-      "published": "2026-12-31T21:08:31+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg",
-      "first_seen_ts": 1798759081.5102122,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do#3",
-      "title": "The Papers: 'Eric the Dread' and '\u00a31,100 rise in living costs'",
-      "link": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do",
-      "summary": "A cold snap and rising household bills are among the stories on the New Year's Day front pages.",
-      "published": "2026-12-31T23:12:11+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3199/live/46f41eb0-056b-11f2-86bc-5f84e64d2081.jpg",
-      "first_seen_ts": 1798759081.5102122,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do#10",
-      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do",
-      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
-      "published": "2026-12-31T15:32:45+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png",
-      "first_seen_ts": 1798759081.5102122,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cxr556j571y1o#1",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "published": "2026-12-31T23:49:15+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-      "first_seen_ts": 1798761329.9927876,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
-  "strict": [
-    {
-      "id": "1798761310200046",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "published": "2026-12-31T23:49:15+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-      "first_seen_ts": 1798761329.9927876,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798759812555863",
-      "title": "The Papers: 'Eric the Dread' and '\u00a31,100 rise in living costs'",
-      "link": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do",
-      "summary": "A cold snap and rising household bills are among the stories on the New Year's Day front pages.",
-      "published": "2026-12-31T23:12:11+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3199/live/46f41eb0-056b-11f2-86bc-5f84e64d2081.jpg",
-      "first_seen_ts": 1798761329.9927876,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
-  "glasgow_world": [
-    {
-      "id": "9534670",
-      "title": "Parkdean Resorts slashes up to 50% off 2027 UK holidays - four-night breaks from \u00a379",
-      "link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-2027-cheap-uk-caravan-holidays-parkdean-79-pound-breaks-uk-staycation-deals-2027-parkdean-25-pound-deposit-9534670",
-      "clean_link": "https://www.glasgowworld.com/recommended/parkdean-resorts-sale-2027-cheap-uk-caravan-holidays-parkdean-79-pound-breaks-uk-staycation-deals-2027-parkdean-25-pound-deposit-9534670",
-      "summary": "<p>With the Parkdean Resorts sale running until 6 January, you can book a four-night UK break from \u00a379 or a full week in Cornwall, Devon or Scotland from \u00a3199  </p>",
-      "published": "2026-12-31T21:00:58+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2026/12/31/15/24/rb_beach_img_8042_edit_48578.png?width=1200&auto=webp&trim=0%2C3%2C2%2C0",
-      "first_seen_ts": 1798752329.5750394,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "glasgow_world": [],
   "runabc_scotland": [],
   "google": [],
   "google_sports": [],
