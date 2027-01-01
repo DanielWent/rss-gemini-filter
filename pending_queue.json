@@ -27,15 +27,28 @@
       "from_embedded_feed": false
     },
     {
-      "id": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o#1",
-      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o",
-      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "published": "2027-01-01T13:10:09+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dae0/live/4cb38f50-05cc-11f2-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798809932.1860926,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo#4",
+      "title": "Man arrested over attempted rape of girl, 14",
+      "link": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo",
+      "summary": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
+      "published": "2027-01-01T15:33:11+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/184a/live/b0d59df0-05f6-11f2-9482-1fe8b740ebf2.jpg",
+      "first_seen_ts": 1798822536.077825,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro#4",
+      "title": "New Year's Day parade brings colour to London",
+      "link": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c3dxxkr5780ro",
+      "summary": "Marching bands, samba dancers and the Teletubbies parade through central London on New Year's Day.",
+      "published": "2027-01-01T15:23:04+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b01/live/eb8408f0-05f2-11f2-a858-81abf425c28e.jpg",
+      "first_seen_ts": 1798822536.077825,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
@@ -66,6 +79,19 @@
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
+    },
+    {
+      "id": "1798821313541744",
+      "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o",
+      "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
+      "published": "2027-01-01T16:12:40+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72e4/live/d33d39a0-05f8-11f2-9482-1fe8b740ebf2.jpg",
+      "first_seen_ts": 1798822536.077825,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
     }
   ],
   "grassroots_running": [],
@@ -73,15 +99,15 @@
   "glasgow_live": [],
   "glasgow_world": [
     {
-      "id": "9535308",
-      "title": "Police launch major investigation after teenager sexually assaulted in Paisley",
-      "link": "https://www.glasgowworld.com/news/crime/paisley-police-probe-sexual-serious-assault-9535308",
-      "clean_link": "https://www.glasgowworld.com/news/crime/paisley-police-probe-sexual-serious-assault-9535308",
-      "summary": "<p>The incident happened on Duke Street in Paisley in the early hours of Friday morning.</p>",
-      "published": "2027-01-01T12:56:50+00:00",
-      "image_url": "https://www.glasgowworld.com/jpim-static/image/2027/01/01/12/30/Screenshot-2027-01-01-125504.png?width=1200&auto=webp&trim=0%2C235%2C0%2C21",
-      "first_seen_ts": 1798809932.1860926,
-      "stage1_passed": false,
+      "id": "9516478",
+      "title": "The ear-worn gadget that comes with very different restrictions from a fitness tracker",
+      "link": "https://www.glasgowworld.com/recommended/nurosym-wearable-electrical-stimulation-safety-contraindications-9516478",
+      "clean_link": "https://www.glasgowworld.com/recommended/nurosym-wearable-electrical-stimulation-safety-contraindications-9516478",
+      "summary": "<p>Nurosym uses electrical stimulation rather than recording activity, and its manufacturer identifies circumstances in which the device is unsuitable.</p>",
+      "published": "2027-01-01T16:30:20+00:00",
+      "image_url": "https://www.glasgowworld.com/webimg/b25lY21zOjVmNjhmOGQ0LTlmNjItNDZiNC1hNzJiLTAzZDYxMzQ3MWZhZTpiMmRlZTljMi03OGQyLTQwMGItODNiNi1mMGRiMjFmYjNiMDI=.jpg?width=1200&auto=webp&crop=3%3A2",
+      "first_seen_ts": 1798822536.077825,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
