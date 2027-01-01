@@ -53,47 +53,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798818308847237",
-      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-      "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o",
-      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-      "published": "2027-01-01T15:21:46+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3d90/live/c634cef0-05f6-11f2-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1798818928.7357254,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798819815948484",
-      "title": "BBC Sport NI's A to Z guide for 2027",
-      "link": "https://www.bbc.co.uk/sport/articles/cqvgg9r349k2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/articles/cqvgg9r349k2o",
-      "summary": "As we move in 2027, here is BBC Sport NI's A to Z guide for 2027.",
-      "published": "2027-01-01T15:56:58+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/12d5/live/3f29ed40-05f7-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798820729.677651,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798821313541744",
-      "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-      "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o",
-      "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-      "published": "2027-01-01T16:12:40+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72e4/live/d33d39a0-05f8-11f2-9482-1fe8b740ebf2.jpg",
-      "first_seen_ts": 1798822536.077825,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
