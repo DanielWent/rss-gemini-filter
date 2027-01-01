@@ -53,7 +53,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798791312820699",
+      "title": "BBC Thrive - your new home for fitness, nutrition and wellbeing content",
+      "link": "https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/articles/cmd77vznd8eeo",
+      "summary": "The BBC is kicking off 2027 with the launch of BBC Thrive, helping audiences across the UK to get moving, eat well and feel good.",
+      "published": "2027-01-01T08:00:33+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76f5/live/107597d0-0519-11f2-8c99-63d4bb1b0bbe.jpg",
+      "first_seen_ts": 1798791928.101821,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
