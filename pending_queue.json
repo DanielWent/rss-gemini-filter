@@ -66,7 +66,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798800316038292",
+      "title": "Is this really a 'weak ATP era'?",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c6rmym3djmvpo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/tennis/articles/c6rmym3djmvpo",
+      "summary": "Going into the 2027 season, the quality of the ATP top 10 and Alexander Zverev's status as world number one remains under question - so is this a weak era?",
+      "published": "2027-01-01T09:41:17+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c01/live/f2401e20-feb5-11f1-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798800929.495857,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
