@@ -1,20 +1,20 @@
 {
-  "lenient": [],
-  "strict": [
+  "lenient": [
     {
-      "id": "1798773309554036",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "published": "2027-01-01T02:52:11+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
-      "first_seen_ts": 1798773929.0617335,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o#1",
+      "title": "Two arrested after man dies in Slough triple stabbing",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o",
+      "summary": "Another man is in hospital in a serious condition while a woman suffered injuries to an arm, police say.",
+      "published": "2027-01-01T06:07:09+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
+      "first_seen_ts": 1798784730.6893842,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
