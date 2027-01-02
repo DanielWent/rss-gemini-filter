@@ -14,6 +14,32 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo#1",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "published": "2027-01-02T03:28:53+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
+      "first_seen_ts": 1798863925.6275613,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do#1",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "published": "2027-01-02T03:30:48+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798863925.6275613,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo#2",
       "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
       "link": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
