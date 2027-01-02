@@ -53,6 +53,19 @@
       "from_embedded_feed": false
     },
     {
+      "id": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o#2",
+      "title": "New snow and ice warnings issued as cold weather continues to grip UK",
+      "link": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o",
+      "summary": "Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.",
+      "published": "2027-01-02T12:10:21+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/75d7/live/1f1166e0-0693-11f2-8018-9be350f8c68e.jpg",
+      "first_seen_ts": 1798892730.069323,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o#2",
       "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
       "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
@@ -66,7 +79,21 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [],
+  "strict": [
+    {
+      "id": "1798891515432388",
+      "title": "Man dies after car crashes off motorway down embankment",
+      "link": "https://www.bbc.co.uk/news/articles/cmdxxkp5ge2eo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmdxxkp5ge2eo",
+      "summary": "Emergency services were called to the scene near Polmont, in the Falkirk Council area, at 09:25 on New Year's Day.",
+      "published": "2027-01-02T11:48:14+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d55e/live/c4dec8b0-06a2-11f2-b95c-3b742ce37f43.png",
+      "first_seen_ts": 1798892730.069323,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    }
+  ],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
