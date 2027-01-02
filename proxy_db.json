@@ -5,6 +5,18 @@
     "description": "AI Filtered BBC News.",
     "articles": [
       {
+        "id": "1798882511875248",
+        "title": "Zircon: The spy satellite story that brought police to BBC Scotland",
+        "link": "https://www.bbc.co.uk/news/articles/c60732v8z0jmo",
+        "description": "Forty years on, journalist Duncan Campbell remembers the reaction when he revealed the existence of a secret spy satellite.",
+        "dedup_excerpt": "- Published It was a Saturday morning in January 1987 when the security team at BBC Scotland's headquarters in Glasgow called John McCormick to say Special Branch had turned up to seize an untransmitted programme. At the time, McCormick was BBC Scotland's head of corporate affairs. The months leading up to that morning had seen the corporation come under increasing pressure from Margaret Thatcher'",
+        "published": "2027-01-02T09:28:57+00:00",
+        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/443c/live/f02cec60-e1a7-11f1-8ee3-23d0d09d2796.jpg",
+        "substance_score": 7,
+        "thumbnail_checked": true,
+        "published_to_rss": true
+      },
+      {
         "id": "1798611312716976",
         "title": "'The space mission that's kept me awake at night'",
         "link": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo",
@@ -959,15 +971,6 @@
         "description": "Stephanie Case makes history by becoming the first woman to complete extreme 100-mile race in Antarctica.",
         "published": "Tue, 10 Nov 2026 06:20:04 GMT",
         "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0705/live/c4462280-dc6e-11f1-a36b-c52bf1cef2c5.jpg",
-        "published_to_rss": true
-      },
-      {
-        "id": "1794289515456280",
-        "title": "Australia considers criminal penalties for rogue AI in wake of OpenAI hack",
-        "link": "https://www.bbc.co.uk/news/articles/cmp3g37l566po?at_medium=RSS&at_campaign=rss",
-        "description": "AI safety regulator will also be created after a rogue OpenAI agent hacked government websites.",
-        "published": "Tue, 10 Nov 2026 06:22:39 +0100",
-        "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c11d/live/472ca6e0-dcc6-11f1-a594-d13718d7f889.jpg",
         "published_to_rss": true
       }
     ],
