@@ -1,71 +1,5 @@
 {
-  "lenient": [
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo#4",
-      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
-      "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo",
-      "summary": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
-      "published": "2027-01-02T02:33:52+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0362/live/e5cdcf30-05d5-11f2-8284-810c579fb08b.jpg",
-      "first_seen_ts": 1798862128.5438364,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo#1",
-      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo",
-      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
-      "published": "2027-01-02T03:28:53+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f81d/live/ce8722a0-065b-11f2-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1798863925.6275613,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do#1",
-      "title": "What we know about US and Israel's latest strikes on Iran",
-      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do",
-      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-      "published": "2027-01-02T03:30:48+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
-      "first_seen_ts": 1798863925.6275613,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o#2",
-      "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
-      "link": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c90kk3nxrxl5o",
-      "summary": "The opener of the latest series has attracted positive reviews from critics.",
-      "published": "2027-01-02T05:27:29+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df0e/live/74773660-0665-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798869332.33675,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/cr8661pglw9go#2",
-      "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
-      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
-      "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
-      "published": "2027-01-02T06:01:22+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/289b/live/a7918010-0669-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798871128.563446,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "lenient": [],
   "strict": [
     {
       "id": "1798870813024006",
@@ -76,6 +10,19 @@
       "published": "2027-01-02T06:01:22+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/289b/live/a7918010-0669-11f2-857b-116d6e26972c.jpg",
       "first_seen_ts": 1798871128.563446,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798872311801323",
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o",
+      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+      "published": "2027-01-02T06:33:31+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg",
+      "first_seen_ts": 1798872941.107634,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
