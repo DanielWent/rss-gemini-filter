@@ -1,6 +1,58 @@
 {
   "lenient": [
     {
+      "id": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o#1",
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o",
+      "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
+      "published": "2027-01-02T10:51:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
+      "first_seen_ts": 1798889131.691882,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c9144kmm5emyo#2",
+      "title": "Dangerous drivers who kill could face lifetime driving ban",
+      "link": "https://www.bbc.co.uk/news/articles/c9144kmm5emyo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c9144kmm5emyo",
+      "summary": "Transport Secretary Heidi Alexander says while causing death by dangerous driving can carry a heavy prison sentence, it is \"simply not right or fair\" those convicted can drive again under existing laws.",
+      "published": "2027-01-02T11:11:36+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6dc/live/bbf40d50-0684-11f2-83aa-1be806eb3ef7.jpg",
+      "first_seen_ts": 1798889131.691882,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/news/articles/c674483yey3go#5",
+      "title": "Boreen: A cog in the rise of daily quizzing",
+      "link": "https://www.bbc.co.uk/news/articles/c674483yey3go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c674483yey3go",
+      "summary": "Game creator Ois\u00edn McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.",
+      "published": "2027-01-02T06:47:21+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f912/live/aabaa800-fe0f-11f1-946f-6352b676968a.jpg",
+      "first_seen_ts": 1798889131.691882,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o#10",
+      "title": "Benitez appointed new Ipswich boss",
+      "link": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o",
+      "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+      "published": "2027-01-02T11:19:28+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d68/live/bfda3ed0-069d-11f2-b95c-3b742ce37f43.jpg",
+      "first_seen_ts": 1798889131.691882,
+      "stage1_passed": false,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
       "id": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o#2",
       "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
       "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
@@ -37,6 +89,32 @@
       "published": "2027-01-02T10:00:35+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4667/live/3830d430-0693-11f2-b462-6bbda1ac84cb.jpg",
       "first_seen_ts": 1798885526.018739,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798888511968029",
+      "title": "Middle East conflict could tip world closer to recession, economist warns",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o",
+      "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
+      "published": "2027-01-02T10:51:56+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
+      "first_seen_ts": 1798889131.691882,
+      "stage1_passed": true,
+      "scrape_attempts": 0,
+      "from_embedded_feed": false
+    },
+    {
+      "id": "1798888511968026",
+      "title": "Boreen: A cog in the rise of daily quizzing",
+      "link": "https://www.bbc.co.uk/news/articles/c674483yey3go?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/news/articles/c674483yey3go",
+      "summary": "Game creator Ois\u00edn McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.",
+      "published": "2027-01-02T06:47:21+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f912/live/aabaa800-fe0f-11f1-946f-6352b676968a.jpg",
+      "first_seen_ts": 1798889131.691882,
       "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
