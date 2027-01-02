@@ -1,19 +1,6 @@
 {
   "lenient": [
     {
-      "id": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo#9",
-      "title": "Raducanu helps GB win on her return from injury",
-      "link": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo",
-      "summary": "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
-      "published": "2027-01-02T06:59:27+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e4d/live/c7c68ab0-0673-11f2-8334-2d8acdd504d0.jpg",
-      "first_seen_ts": 1798874738.2837052,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
       "id": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o#2",
       "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
       "link": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
@@ -22,20 +9,7 @@
       "published": "2027-01-01T22:23:24+00:00",
       "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ead6/live/a381fb50-04f5-11f2-b114-f7f97bf34b2c.jpg",
       "first_seen_ts": 1798883732.4216247,
-      "stage1_passed": false,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po#5",
-      "title": "Arrests after 52 dogs stolen from research site",
-      "link": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po",
-      "summary": "Police detain seven people after dogs are taken from a company that breeds beagles for testing.",
-      "published": "2027-01-02T09:15:18+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e2f/live/b1e01ef0-068c-11f2-8018-9be350f8c68e.jpg",
-      "first_seen_ts": 1798883732.4216247,
-      "stage1_passed": false,
+      "stage1_passed": true,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
