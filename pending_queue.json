@@ -66,60 +66,7 @@
       "from_embedded_feed": false
     }
   ],
-  "strict": [
-    {
-      "id": "1798885511409348",
-      "title": "What lies ahead in the 2027 GAA inter-county season?",
-      "link": "https://www.bbc.co.uk/sport/articles/ckn8897lqqx1o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/articles/ckn8897lqqx1o",
-      "summary": "As the GAA's inter-county season returns, BBC Sport NI looks at some of the talking points before the action begins.",
-      "published": "2027-01-02T10:12:17+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ed/live/8ff83810-02fc-11f2-996e-cb8d17a9da07.png",
-      "first_seen_ts": 1798885526.018739,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798885511409347",
-      "title": "Scotland's papers: AI cheating boom and Trump's new 'blitz' on Iran",
-      "link": "https://www.bbc.co.uk/news/articles/cx3008r7le5yo?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cx3008r7le5yo",
-      "summary": "A review of the front page stories from the daily newspapers in Scotland.",
-      "published": "2027-01-02T10:00:35+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4667/live/3830d430-0693-11f2-b462-6bbda1ac84cb.jpg",
-      "first_seen_ts": 1798885526.018739,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798888511968029",
-      "title": "Middle East conflict could tip world closer to recession, economist warns",
-      "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o",
-      "summary": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says",
-      "published": "2027-01-02T10:51:56+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9479/live/21f521b0-069a-11f2-b95c-3b742ce37f43.jpg",
-      "first_seen_ts": 1798889131.691882,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798888511968026",
-      "title": "Boreen: A cog in the rise of daily quizzing",
-      "link": "https://www.bbc.co.uk/news/articles/c674483yey3go?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/c674483yey3go",
-      "summary": "Game creator Ois\u00edn McKnight said it was originally created for his friends to play but has since been played hundreds of thousands of daily players.",
-      "published": "2027-01-02T06:47:21+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f912/live/aabaa800-fe0f-11f1-946f-6352b676968a.jpg",
-      "first_seen_ts": 1798889131.691882,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    }
-  ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
