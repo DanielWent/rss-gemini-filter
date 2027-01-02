@@ -1,33 +1,20 @@
 {
-  "lenient": [],
-  "strict": [
+  "lenient": [
     {
-      "id": "1798870813024006",
-      "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
-      "link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/news/articles/cr8661pglw9go",
-      "summary": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
-      "published": "2027-01-02T06:01:22+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/289b/live/a7918010-0669-11f2-857b-116d6e26972c.jpg",
-      "first_seen_ts": 1798871128.563446,
-      "stage1_passed": true,
-      "scrape_attempts": 0,
-      "from_embedded_feed": false
-    },
-    {
-      "id": "1798872311801323",
-      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
-      "clean_link": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o",
-      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
-      "published": "2027-01-02T06:33:31+00:00",
-      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg",
-      "first_seen_ts": 1798872941.107634,
-      "stage1_passed": true,
+      "id": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo#9",
+      "title": "Raducanu helps GB win on her return from injury",
+      "link": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo?at_medium=RSS&at_campaign=rss",
+      "clean_link": "https://www.bbc.co.uk/sport/tennis/articles/c9gkkd86ddmxo",
+      "summary": "Emma Raducanu returns from a near-seven month injury lay-off to help Great Britain start their United Cup campaign with a clean sweep against France.",
+      "published": "2027-01-02T06:59:27+00:00",
+      "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e4d/live/c7c68ab0-0673-11f2-8334-2d8acdd504d0.jpg",
+      "first_seen_ts": 1798874738.2837052,
+      "stage1_passed": false,
       "scrape_attempts": 0,
       "from_embedded_feed": false
     }
   ],
+  "strict": [],
   "grassroots_running": [],
   "glasgow_times": [],
   "glasgow_live": [],
